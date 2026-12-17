@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-17T13:08:21+00:00",
+  "asOf": "2026-12-17T14:33:02+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-16",
-      "fetchedAt": "2026-12-17T13:06:01+00:00",
+      "fetchedAt": "2026-12-17T14:32:52+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -17,7 +17,7 @@
         "real10y": 2.81,
         "dxyDate": "2026-12-16",
         "treasuryDate": "2026-12-16",
-        "fxSource": "https://api.frankfurter.app/latest?from=USD&to=EUR,JPY,GBP,CAD,SEK,CHF",
+        "fxSource": "https://api.frankfurter.dev/v1/latest?from=USD&to=EUR,JPY,GBP,CAD,SEK,CHF",
         "treasurySource": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
         "staleFields": [],
         "errors": []
@@ -26,7 +26,7 @@
     "positioning": {
       "status": "ok",
       "asOf": "2026-12-16",
-      "fetchedAt": "2026-12-17T13:07:28+00:00",
+      "fetchedAt": "2026-12-17T14:32:55+00:00",
       "source": "CFTC COT (weekly) + SPDR GLD (daily)",
       "frequency": "weekly+daily",
       "note": "COT 周度、GLD 日度，均有滞后；无公开实时全市场多空仓位。失败保留上次值并标 stale。",
@@ -1080,49 +1080,11 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-17T13:45:00",
+      "asOf": "2026-12-17T14:33:02+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
-      "items": [
-        {
-          "timestamp": "2026-12-17T13:45:00",
-          "key": "evt:2026-12-17:13:15:其他:POST",
-          "severity": "INFO",
-          "category": "EVENT_POST",
-          "message": "EU Economic Summit（其他）刚发布 30 分钟。若价格正在单边急变，先人工确认，不要追单/补仓；事件级暂停需要单独回测验证。",
-          "level": null,
-          "surge": null,
-          "spread": null,
-          "eventWindow": {
-            "date": "2026-12-17",
-            "time": "13:15",
-            "event": "EU Economic Summit",
-            "type": "其他",
-            "importance": 2,
-            "minutesToEvent": -30.0,
-            "phase": "post"
-          }
-        },
-        {
-          "timestamp": "2026-12-17T13:45:00",
-          "key": "evt:2026-12-17:14:00:央行:T15",
-          "severity": "CRITICAL",
-          "category": "EVENT",
-          "message": "Monetary Policy Summary；MPC Official Bank Rate Votes；Official Bank Rate；BOE Inflation Letter（央行，2026-12-17 14:00 server / 2026-12-17 20:00 北京） 还有 15 分钟。高影响事件前后不要新开篮子/继续加仓；检查层数、浮亏，重仓提前人工处理。",
-          "level": null,
-          "surge": null,
-          "spread": null,
-          "eventWindow": {
-            "date": "2026-12-17",
-            "time": "14:00",
-            "event": "Monetary Policy Summary；MPC Official Bank Rate Votes；Official Bank Rate；BOE Inflation Letter",
-            "type": "央行",
-            "importance": 3,
-            "minutesToEvent": 15.0,
-            "phase": "pre"
-          }
-        }
-      ]
+      "items": []
     }
-  }
+  },
+  "publishedAt": "2026-12-17T14:33:02+00:00"
 }
