@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-17T16:15:03+00:00",
+  "asOf": "2026-12-17T16:30:03+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-17",
-      "fetchedAt": "2026-12-17T16:15:01+00:00",
+      "fetchedAt": "2026-12-17T16:30:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-17T16:15:03+00:00",
+      "asOf": "2026-12-17T16:30:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-17T16:15:03+00:00",
-      "fetchedAt": "2026-12-17T16:15:03+00:00",
+      "asOf": "2026-12-17T16:30:03+00:00",
+      "fetchedAt": "2026-12-17T16:30:03+00:00",
       "source": "ForexFactory calendar_fetch.py",
       "frequency": "event-calendar",
       "note": "多币种/央行事件，北京时间；只做事件窗口提醒，不参与自动计分、不自动开平仓。",
@@ -1476,5 +1476,5 @@
       }
     }
   },
-  "publishedAt": "2026-12-17T16:15:04+00:00"
+  "publishedAt": "2026-12-17T16:30:03+00:00"
 }
