@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-17T15:30:03+00:00",
+  "asOf": "2026-12-17T15:45:03+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
-      "asOf": "2026-12-16",
-      "fetchedAt": "2026-12-17T15:30:01+00:00",
+      "asOf": "2026-12-17",
+      "fetchedAt": "2026-12-17T15:45:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
       "data": {
-        "dxy": 106.31,
+        "dxy": 106.15,
         "us10y": 4.9,
         "real10y": 2.81,
-        "dxyDate": "2026-12-16",
+        "dxyDate": "2026-12-17",
         "treasuryDate": "2026-12-16",
         "fxSource": "https://api.frankfurter.dev/v1/latest?from=USD&to=EUR,JPY,GBP,CAD,SEK,CHF",
         "treasurySource": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
@@ -1080,11 +1080,11 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-17T15:30:03+00:00",
+      "asOf": "2026-12-17T15:45:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     }
   },
-  "publishedAt": "2026-12-17T15:30:03+00:00"
+  "publishedAt": "2026-12-17T15:45:03+00:00"
 }
