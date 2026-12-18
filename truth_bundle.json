@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-18T06:00:03+00:00",
+  "asOf": "2026-12-18T06:15:03+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-17",
-      "fetchedAt": "2026-12-18T06:00:01+00:00",
+      "fetchedAt": "2026-12-18T06:15:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,35 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-18T06:00:03+00:00",
+      "asOf": "2026-12-18T08:15:03",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
-      "items": []
+      "items": [
+        {
+          "timestamp": "2026-12-18T08:15:03",
+          "key": "evt:2026-12-18:08:30:央行:T15",
+          "severity": "CRITICAL",
+          "category": "EVENT",
+          "message": "BOJ Press Conference（央行，2026-12-18 08:30 server / 2026-12-18 14:30 北京） 还有 15 分钟。高影响事件前后不要新开篮子/继续加仓；检查层数、浮亏，重仓提前人工处理。",
+          "level": null,
+          "surge": null,
+          "spread": null,
+          "eventWindow": {
+            "date": "2026-12-18",
+            "time": "08:30",
+            "event": "BOJ Press Conference",
+            "type": "央行",
+            "importance": 3,
+            "minutesToEvent": 14.9,
+            "phase": "pre"
+          }
+        }
+      ]
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-18T06:00:03+00:00",
-      "fetchedAt": "2026-12-18T06:00:03+00:00",
+      "asOf": "2026-12-18T06:15:03+00:00",
+      "fetchedAt": "2026-12-18T06:15:03+00:00",
       "source": "ForexFactory calendar_fetch.py",
       "frequency": "event-calendar",
       "note": "多币种/央行事件，北京时间；只做事件窗口提醒，不参与自动计分、不自动开平仓。",
@@ -1476,5 +1496,5 @@
       }
     }
   },
-  "publishedAt": "2026-12-18T06:00:03+00:00"
+  "publishedAt": "2026-12-18T06:15:03+00:00"
 }
