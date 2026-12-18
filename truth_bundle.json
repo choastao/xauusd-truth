@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-18T03:30:02+00:00",
+  "asOf": "2026-12-18T03:45:02+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-17",
-      "fetchedAt": "2026-12-18T03:30:01+00:00",
+      "fetchedAt": "2026-12-18T03:45:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,35 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-18T05:30:02",
+      "asOf": "2026-12-18T03:45:02+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
-      "items": [
-        {
-          "timestamp": "2026-12-18T05:30:02",
-          "key": "evt:2026-12-18:05:30:央行:POST",
-          "severity": "WARN",
-          "category": "EVENT_POST",
-          "message": "BOJ Policy Rate；Monetary Policy Statement（央行）刚发布 0 分钟。若价格正在单边急变，先人工确认，不要追单/补仓；事件级暂停需要单独回测验证。",
-          "level": null,
-          "surge": null,
-          "spread": null,
-          "eventWindow": {
-            "date": "2026-12-18",
-            "time": "05:30",
-            "event": "BOJ Policy Rate；Monetary Policy Statement",
-            "type": "央行",
-            "importance": 3,
-            "minutesToEvent": -0.0,
-            "phase": "post"
-          }
-        }
-      ]
+      "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-18T03:30:02+00:00",
-      "fetchedAt": "2026-12-18T03:30:02+00:00",
+      "asOf": "2026-12-18T03:45:02+00:00",
+      "fetchedAt": "2026-12-18T03:45:02+00:00",
       "source": "ForexFactory calendar_fetch.py",
       "frequency": "event-calendar",
       "note": "多币种/央行事件，北京时间；只做事件窗口提醒，不参与自动计分、不自动开平仓。",
@@ -1414,9 +1394,9 @@
           },
           {
             "date": "2026-12-18",
-            "time": "11:30",
-            "timeLocal": "2026-12-18 11:30",
-            "timeServer": "05:30",
+            "time": "10:53",
+            "timeLocal": "2026-12-18 10:53",
+            "timeServer": "04:53",
             "country": "JPY",
             "importance": 3,
             "type": "央行",
@@ -1426,7 +1406,7 @@
             "forecast": "<1.50%",
             "previous": "<1.25%",
             "source": "ff",
-            "uid": "ff:JPY:202612172230:BOJ Policy Rate"
+            "uid": "ff:JPY:202612172153:BOJ Policy Rate"
           },
           {
             "date": "2026-12-18",
@@ -1496,5 +1476,5 @@
       }
     }
   },
-  "publishedAt": "2026-12-18T03:30:02+00:00"
+  "publishedAt": "2026-12-18T03:45:03+00:00"
 }
