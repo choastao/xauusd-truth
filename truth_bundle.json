@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-18T21:15:17+00:00",
+  "asOf": "2026-12-18T21:45:36+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-18",
-      "fetchedAt": "2026-12-18T21:15:01+00:00",
+      "fetchedAt": "2026-12-18T21:45:02+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
       "data": {
-        "dxy": 106.15,
+        "dxy": 106.18,
         "us10y": 4.98,
         "real10y": 2.84,
-        "dxyDate": "2026-12-17",
+        "dxyDate": "2026-12-18",
         "treasuryDate": "2026-12-18",
         "fxSource": "https://api.frankfurter.dev/v1/latest?from=USD&to=EUR,JPY,GBP,CAD,SEK,CHF",
         "treasurySource": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
@@ -26,38 +26,55 @@
     "positioning": {
       "status": "ok",
       "asOf": "2026-12-17",
-      "fetchedAt": "2026-12-18T15:15:03+00:00",
+      "fetchedAt": "2026-12-18T21:45:03+00:00",
       "source": "CFTC COT (weekly) + SPDR GLD (daily)",
       "frequency": "weekly+daily",
       "note": "COT 周度、GLD 日度，均有滞后；无公开实时全市场多空仓位。失败保留上次值并标 stale。",
       "data": {
         "cotGold": {
           "status": "ok",
-          "asOf": "2026-12-14",
+          "asOf": "2026-12-16",
           "frequency": "weekly",
           "source": "CFTC Disaggregated Futures Only (72hh-3qpy), contract 088691",
           "sourceUrl": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json",
-          "lagDays": 4,
+          "lagDays": 2,
           "lagNote": "COT 为周度数据（通常周二持仓、周五 15:30 ET 发布），约 3 天滞后；仅作拥挤度/背景，不是实时仓位。",
           "data": {
             "latest": {
-              "date": "2026-12-14",
-              "openInterest": 364820,
-              "managedMoneyLong": 132002,
-              "managedMoneyShort": 24373,
-              "managedMoneyNet": 107629,
-              "managedMoneyNetPctOI": 29.5,
-              "swapLong": 22431,
-              "swapShort": 211103,
-              "prodMercLong": 12828,
-              "prodMercShort": 13549,
-              "nonReptLong": 41751,
-              "nonReptShort": 20071,
-              "changeManagedMoneyLong": 7664,
-              "changeManagedMoneyShort": -1114,
-              "changeOpenInterest": 12295
+              "date": "2026-12-16",
+              "openInterest": 365321,
+              "managedMoneyLong": 131231,
+              "managedMoneyShort": 24321,
+              "managedMoneyNet": 106910,
+              "managedMoneyNetPctOI": 29.26,
+              "swapLong": 21714,
+              "swapShort": 211937,
+              "prodMercLong": 13314,
+              "prodMercShort": 13466,
+              "nonReptLong": 41371,
+              "nonReptShort": 19553,
+              "changeManagedMoneyLong": -771,
+              "changeManagedMoneyShort": -52,
+              "changeOpenInterest": 501
             },
             "history": [
+              {
+                "date": "2026-12-16",
+                "openInterest": 365321,
+                "managedMoneyLong": 131231,
+                "managedMoneyShort": 24321,
+                "managedMoneyNet": 106910,
+                "managedMoneyNetPctOI": 29.26,
+                "swapLong": 21714,
+                "swapShort": 211937,
+                "prodMercLong": 13314,
+                "prodMercShort": 13466,
+                "nonReptLong": 41371,
+                "nonReptShort": 19553,
+                "changeManagedMoneyLong": -771,
+                "changeManagedMoneyShort": -52,
+                "changeOpenInterest": 501
+              },
               {
                 "date": "2026-12-14",
                 "openInterest": 364820,
@@ -924,26 +941,9 @@
                 "changeManagedMoneyLong": -11939,
                 "changeManagedMoneyShort": -1709,
                 "changeOpenInterest": -10237
-              },
-              {
-                "date": "2025-12-23",
-                "openInterest": 492103,
-                "managedMoneyLong": 160581,
-                "managedMoneyShort": 24311,
-                "managedMoneyNet": 136270,
-                "managedMoneyNetPctOI": 27.69,
-                "swapLong": 30143,
-                "swapShort": 262385,
-                "prodMercLong": 17158,
-                "prodMercShort": 68442,
-                "nonReptLong": 62268,
-                "nonReptShort": 19442,
-                "changeManagedMoneyLong": 7708,
-                "changeManagedMoneyShort": 4034,
-                "changeOpenInterest": 21010
               }
             ],
-            "netPercentile": 28.8,
+            "netPercentile": 26.9,
             "netPercentileSample": 156,
             "positioningLabel": "中性",
             "weeksReturned": 156
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-18T21:15:03+00:00",
+      "asOf": "2026-12-18T21:45:08+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-18T21:15:03+00:00",
-      "fetchedAt": "2026-12-18T21:15:03+00:00",
+      "asOf": "2026-12-18T21:45:08+00:00",
+      "fetchedAt": "2026-12-18T21:45:08+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -5738,7 +5738,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-18T21:15:03+00:00",
+      "asOf": "2026-12-18T21:45:08+00:00",
       "stance": "偏空",
       "strength": "弱",
       "confidence": "中",
@@ -5899,8 +5899,8 @@
           "star": 3.0
         }
       ],
-      "spot": 3653.620117,
-      "spotAt": "2026-12-18T21:14:40Z",
+      "spot": 3654.100098,
+      "spotAt": "2026-12-18T21:44:40Z",
       "nextEvent": {
         "date": "2026-12-23",
         "time": "21:30",
@@ -6055,7 +6055,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 404097
+          "countdownSeconds": 402292
         },
         {
           "date": "2026-12-23",
@@ -6121,7 +6121,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 404097
+          "countdownSeconds": 402292
         },
         {
           "date": "2026-12-24",
@@ -6146,7 +6146,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 490497
+          "countdownSeconds": 488692
         }
       ],
       "lookbackHours": 120,
@@ -6155,5 +6155,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-18T21:15:17+00:00"
+  "publishedAt": "2026-12-18T21:45:36+00:00"
 }
