@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-18T02:30:03+00:00",
+  "asOf": "2026-12-18T02:45:21+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-17",
-      "fetchedAt": "2026-12-18T02:30:02+00:00",
+      "fetchedAt": "2026-12-18T02:45:02+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -19,14 +19,18 @@
         "treasuryDate": "2026-12-17",
         "fxSource": "https://api.frankfurter.dev/v1/latest?from=USD&to=EUR,JPY,GBP,CAD,SEK,CHF",
         "treasurySource": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-        "staleFields": [],
-        "errors": []
+        "staleFields": [
+          "us10y"
+        ],
+        "errors": [
+          "US10Y: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily: <urlopen error [Errno 104] Connection reset by peer>; https://api.allorigins.win/raw?url=https%3A%2F%2Fhome.treasury.gov%2Fresource-ce: HTTP Error 520: <none>; https://api.codetabs.com/v1/proxy?quest=https%3A%2F%2Fhome.treasury.gov%2Fresour: HTTP Error 521: <none>"
+        ]
       }
     },
     "positioning": {
       "status": "ok",
-      "asOf": "2026-12-16",
-      "fetchedAt": "2026-12-17T20:45:02+00:00",
+      "asOf": "2026-12-17",
+      "fetchedAt": "2026-12-18T02:45:17+00:00",
       "source": "CFTC COT (weekly) + SPDR GLD (daily)",
       "frequency": "weekly+daily",
       "note": "COT 周度、GLD 日度，均有滞后；无公开实时全市场多空仓位。失败保留上次值并标 stale。",
@@ -37,7 +41,7 @@
           "frequency": "weekly",
           "source": "CFTC Disaggregated Futures Only (72hh-3qpy), contract 088691",
           "sourceUrl": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json",
-          "lagDays": 3,
+          "lagDays": 4,
           "lagNote": "COT 为周度数据（通常周二持仓、周五 15:30 ET 发布），约 3 天滞后；仅作拥挤度/背景，不是实时仓位。",
           "data": {
             "latest": {
@@ -951,23 +955,33 @@
         },
         "gld": {
           "status": "ok",
-          "asOf": "2026-12-16",
+          "asOf": "2026-12-17",
           "frequency": "daily",
           "source": "World Gold Trust Services, SPDR Gold Shares historical data",
           "sourceUrl": "https://gateway.pipeworx.io/v1/tools/gld_holdings",
           "lagNote": "GLD 持仓为赞助商每交易日披露（通常在下一交易日早晨更新），日频、非实时；仅作配置资金背景。",
           "data": {
             "latest": {
-              "date": "2026-12-16",
-              "tonnes": 1028.74,
-              "ounces": 33074867,
-              "nav_per_share": 332.8637,
-              "closing_price": 335.09,
-              "premium_discount": 0.1102,
-              "share_volume": 8245622,
-              "total_nav_usd": 120130524627
+              "date": "2026-12-17",
+              "tonnes": 1024.96,
+              "ounces": 32953499,
+              "nav_per_share": 335.3574,
+              "closing_price": 339.19,
+              "premium_discount": -0.0053,
+              "share_volume": 7766519,
+              "total_nav_usd": 120628059493
             },
             "rows": [
+              {
+                "date": "2026-12-17",
+                "tonnes": 1024.96,
+                "ounces": 32953499,
+                "nav_per_share": 335.3574,
+                "closing_price": 339.19,
+                "premium_discount": -0.0053,
+                "share_volume": 7766519,
+                "total_nav_usd": 120628059493
+              },
               {
                 "date": "2026-12-16",
                 "tonnes": 1028.74,
@@ -1057,21 +1071,11 @@
                 "premium_discount": 0.0401,
                 "share_volume": 13340670,
                 "total_nav_usd": 123858958341
-              },
-              {
-                "date": "2026-12-03",
-                "tonnes": 1032.72,
-                "ounces": 33203101,
-                "nav_per_share": 344.9224,
-                "closing_price": 342.82,
-                "premium_discount": -0.0545,
-                "share_volume": 14344675,
-                "total_nav_usd": 124965393844
               }
             ],
-            "tonnesChangeOverWindow": -3.98,
-            "windowNote": "Tonnes at 2026-12-16 minus tonnes at 2026-12-03; negative means net redemptions.",
-            "latestDatePublished": "2026-12-16",
+            "tonnesChangeOverWindow": -9.47,
+            "windowNote": "Tonnes at 2026-12-17 minus tonnes at 2026-12-04; negative means net redemptions.",
+            "latestDatePublished": "2026-12-17",
             "firstDatePublished": "2004-11-18"
           }
         },
@@ -1080,35 +1084,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-18T04:30:03",
+      "asOf": "2026-12-18T02:45:21+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
-      "items": [
-        {
-          "timestamp": "2026-12-18T04:30:03",
-          "key": "evt:2026-12-18:05:30:央行:T60",
-          "severity": "WARN",
-          "category": "EVENT",
-          "message": "BOJ Policy Rate；Monetary Policy Statement（央行，2026-12-18 05:30 server / 2026-12-18 11:30 北京） 还有 60 分钟。高影响事件前后不要新开篮子/继续加仓；检查层数、浮亏，重仓提前人工处理。",
-          "level": null,
-          "surge": null,
-          "spread": null,
-          "eventWindow": {
-            "date": "2026-12-18",
-            "time": "05:30",
-            "event": "BOJ Policy Rate；Monetary Policy Statement",
-            "type": "央行",
-            "importance": 3,
-            "minutesToEvent": 59.9,
-            "phase": "pre"
-          }
-        }
-      ]
+      "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-18T02:30:03+00:00",
-      "fetchedAt": "2026-12-18T02:30:03+00:00",
+      "asOf": "2026-12-18T02:45:21+00:00",
+      "fetchedAt": "2026-12-18T02:45:21+00:00",
       "source": "ForexFactory calendar_fetch.py",
       "frequency": "event-calendar",
       "note": "多币种/央行事件，北京时间；只做事件窗口提醒，不参与自动计分、不自动开平仓。",
@@ -1496,5 +1480,5 @@
       }
     }
   },
-  "publishedAt": "2026-12-18T02:30:03+00:00"
+  "publishedAt": "2026-12-18T02:45:21+00:00"
 }
