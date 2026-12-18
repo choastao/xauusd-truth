@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-18T02:45:21+00:00",
+  "asOf": "2026-12-18T03:00:03+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-17",
-      "fetchedAt": "2026-12-18T02:45:02+00:00",
+      "fetchedAt": "2026-12-18T03:00:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -19,12 +19,8 @@
         "treasuryDate": "2026-12-17",
         "fxSource": "https://api.frankfurter.dev/v1/latest?from=USD&to=EUR,JPY,GBP,CAD,SEK,CHF",
         "treasurySource": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
-        "staleFields": [
-          "us10y"
-        ],
-        "errors": [
-          "US10Y: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily: <urlopen error [Errno 104] Connection reset by peer>; https://api.allorigins.win/raw?url=https%3A%2F%2Fhome.treasury.gov%2Fresource-ce: HTTP Error 520: <none>; https://api.codetabs.com/v1/proxy?quest=https%3A%2F%2Fhome.treasury.gov%2Fresour: HTTP Error 521: <none>"
-        ]
+        "staleFields": [],
+        "errors": []
       }
     },
     "positioning": {
@@ -1084,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-18T02:45:21+00:00",
+      "asOf": "2026-12-18T03:00:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-18T02:45:21+00:00",
-      "fetchedAt": "2026-12-18T02:45:21+00:00",
+      "asOf": "2026-12-18T03:00:02+00:00",
+      "fetchedAt": "2026-12-18T03:00:02+00:00",
       "source": "ForexFactory calendar_fetch.py",
       "frequency": "event-calendar",
       "note": "多币种/央行事件，北京时间；只做事件窗口提醒，不参与自动计分、不自动开平仓。",
@@ -1480,5 +1476,5 @@
       }
     }
   },
-  "publishedAt": "2026-12-18T02:45:21+00:00"
+  "publishedAt": "2026-12-18T03:00:03+00:00"
 }
