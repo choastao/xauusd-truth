@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-19T13:31:21+00:00",
+  "asOf": "2026-12-19T13:45:26+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-18",
-      "fetchedAt": "2026-12-19T13:30:01+00:00",
+      "fetchedAt": "2026-12-19T13:45:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-19T13:30:03+00:00",
+      "asOf": "2026-12-19T13:45:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-19T13:30:03+00:00",
-      "fetchedAt": "2026-12-19T13:30:03+00:00",
+      "asOf": "2026-12-19T13:45:03+00:00",
+      "fetchedAt": "2026-12-19T13:45:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1129,7 +1129,7 @@
           "ff": 9,
           "wscnOk": true,
           "counts": {
-            "wscnTotal": 538,
+            "wscnTotal": 544,
             "wscnKept": 64,
             "ffKept": 9
           }
@@ -3382,7 +3382,7 @@
             "cb": "",
             "cbDecision": false,
             "event": "12月一年期贷款市场报价利率(LPR)",
-            "forecast": "3",
+            "forecast": "",
             "previous": "3",
             "actual": "",
             "unit": "%",
@@ -3408,7 +3408,7 @@
             "watch": "看实际值相对预期的偏离幅度与美元/实际利率的反应。",
             "scoreEligible": false,
             "ratingLabel": "B",
-            "forecastRaw": "3",
+            "forecastRaw": "",
             "previousRaw": "3",
             "actualRaw": "",
             "scenarios": [],
@@ -3430,7 +3430,7 @@
             "cb": "",
             "cbDecision": false,
             "event": "12月五年期贷款市场报价利率(LPR)",
-            "forecast": "3.5",
+            "forecast": "",
             "previous": "3.5",
             "actual": "",
             "unit": "%",
@@ -3456,7 +3456,7 @@
             "watch": "看实际值相对预期的偏离幅度与美元/实际利率的反应。",
             "scoreEligible": false,
             "ratingLabel": "B",
-            "forecastRaw": "3.5",
+            "forecastRaw": "",
             "previousRaw": "3.5",
             "actualRaw": "",
             "scenarios": [],
@@ -3478,7 +3478,7 @@
             "cb": "",
             "cbDecision": false,
             "event": "谘商会消费者信心",
-            "forecast": "102",
+            "forecast": "101.8",
             "previous": "103.3",
             "actual": "",
             "unit": "",
@@ -3504,18 +3504,18 @@
             "watch": "结合就业难获得指数与预期指数。",
             "scoreEligible": true,
             "ratingLabel": "B",
-            "forecastRaw": "102",
+            "forecastRaw": "101.8",
             "previousRaw": "103.3",
             "actualRaw": "",
             "scenarios": [
               {
                 "when": "below",
                 "label": "低于预期",
-                "condition": "实际 < 100",
+                "condition": "实际 < 99.8",
                 "direction": "利多",
                 "bias": "利多",
                 "dir": "利多",
-                "text": "低于 100 → 利多。实际弱于预期→降息预期升温。",
+                "text": "低于 99.8 → 利多。实际弱于预期→降息预期升温。",
                 "level": "3,740",
                 "levels": [
                   3740
@@ -3524,11 +3524,11 @@
               {
                 "when": "inline",
                 "label": "符合/带内",
-                "condition": "100 – 104",
+                "condition": "99.8 – 103.8",
                 "direction": "中性",
                 "bias": "中性",
                 "dir": "中性",
-                "text": "带内（100–104）→ 影响有限，偏中性/震荡。",
+                "text": "带内（99.8–103.8）→ 影响有限，偏中性/震荡。",
                 "level": "3,740 / 3,656",
                 "levels": [
                   3740,
@@ -3538,11 +3538,11 @@
               {
                 "when": "above",
                 "label": "高于预期",
-                "condition": "实际 > 104",
+                "condition": "实际 > 103.8",
                 "direction": "利空",
                 "bias": "利空",
                 "dir": "利空",
-                "text": "高于 104 → 利空。实际强于预期→美元与利率偏强。",
+                "text": "高于 103.8 → 利空。实际强于预期→美元与利率偏强。",
                 "level": "3,656",
                 "levels": [
                   3656
@@ -3745,7 +3745,7 @@
             "cb": "",
             "cbDecision": false,
             "event": "PCE月率",
-            "forecast": "0.1",
+            "forecast": "0",
             "previous": "0.3",
             "actual": "",
             "unit": "%",
@@ -3771,18 +3771,18 @@
             "watch": "重点仍看核心月率。",
             "scoreEligible": true,
             "ratingLabel": "B",
-            "forecastRaw": "0.1",
+            "forecastRaw": "0",
             "previousRaw": "0.3",
             "actualRaw": "",
             "scenarios": [
               {
                 "when": "below",
                 "label": "低于预期",
-                "condition": "实际 < 0%",
+                "condition": "实际 < -0.1%",
                 "direction": "利多",
                 "bias": "利多",
                 "dir": "利多",
-                "text": "低于 0% → 利多。实际弱于预期→降息预期升温。",
+                "text": "低于 -0.1% → 利多。实际弱于预期→降息预期升温。",
                 "level": "3,740",
                 "levels": [
                   3740
@@ -3791,11 +3791,11 @@
               {
                 "when": "inline",
                 "label": "符合/带内",
-                "condition": "0% – 0.2%",
+                "condition": "-0.1% – 0.1%",
                 "direction": "中性",
                 "bias": "中性",
                 "dir": "中性",
-                "text": "带内（0%–0.2%）→ 影响有限，偏中性/震荡。",
+                "text": "带内（-0.1%–0.1%）→ 影响有限，偏中性/震荡。",
                 "level": "3,740 / 3,656",
                 "levels": [
                   3740,
@@ -3805,11 +3805,11 @@
               {
                 "when": "above",
                 "label": "高于预期",
-                "condition": "实际 > 0.2%",
+                "condition": "实际 > 0.1%",
                 "direction": "利空",
                 "bias": "利空",
                 "dir": "利空",
-                "text": "高于 0.2% → 利空。实际强于预期→美元与利率偏强。",
+                "text": "高于 0.1% → 利空。实际强于预期→美元与利率偏强。",
                 "level": "3,656",
                 "levels": [
                   3656
@@ -4012,7 +4012,7 @@
             "cb": "",
             "cbDecision": false,
             "event": "核心资本品订单",
-            "forecast": "0.5",
+            "forecast": "0.6",
             "previous": "1.2",
             "actual": "",
             "unit": "%",
@@ -4038,18 +4038,18 @@
             "watch": "飞机订单会扭曲整体耐用品数据。",
             "scoreEligible": true,
             "ratingLabel": "B",
-            "forecastRaw": "0.5",
+            "forecastRaw": "0.6",
             "previousRaw": "1.2",
             "actualRaw": "",
             "scenarios": [
               {
                 "when": "below",
                 "label": "低于预期",
-                "condition": "实际 < 0.2%",
+                "condition": "实际 < 0.3%",
                 "direction": "利多",
                 "bias": "利多",
                 "dir": "利多",
-                "text": "低于 0.2% → 利多。实际弱于预期→降息预期升温。",
+                "text": "低于 0.3% → 利多。实际弱于预期→降息预期升温。",
                 "level": "3,740",
                 "levels": [
                   3740
@@ -4058,11 +4058,11 @@
               {
                 "when": "inline",
                 "label": "符合/带内",
-                "condition": "0.2% – 0.8%",
+                "condition": "0.3% – 0.9%",
                 "direction": "中性",
                 "bias": "中性",
                 "dir": "中性",
-                "text": "带内（0.2%–0.8%）→ 影响有限，偏中性/震荡。",
+                "text": "带内（0.3%–0.9%）→ 影响有限，偏中性/震荡。",
                 "level": "3,740 / 3,656",
                 "levels": [
                   3740,
@@ -4072,11 +4072,11 @@
               {
                 "when": "above",
                 "label": "高于预期",
-                "condition": "实际 > 0.8%",
+                "condition": "实际 > 0.9%",
                 "direction": "利空",
                 "bias": "利空",
                 "dir": "利空",
-                "text": "高于 0.8% → 利空。实际强于预期→美元与利率偏强。",
+                "text": "高于 0.9% → 利空。实际强于预期→美元与利率偏强。",
                 "level": "3,656",
                 "levels": [
                   3656
@@ -4616,7 +4616,7 @@
             "cbDecision": false,
             "event": "制造业PMI",
             "forecast": "",
-            "previous": "",
+            "previous": "52.1",
             "actual": "",
             "unit": "",
             "source": "wscn",
@@ -4642,7 +4642,7 @@
             "scoreEligible": false,
             "ratingLabel": "B",
             "forecastRaw": "",
-            "previousRaw": "",
+            "previousRaw": "52.1",
             "actualRaw": "",
             "scenarios": [],
             "goldBias": "方向有歧义/待确认",
@@ -4664,7 +4664,7 @@
             "cbDecision": false,
             "event": "标普全球制造业PMI",
             "forecast": "",
-            "previous": "",
+            "previous": "52.2",
             "actual": "",
             "unit": "",
             "source": "wscn",
@@ -4690,7 +4690,7 @@
             "scoreEligible": false,
             "ratingLabel": "C",
             "forecastRaw": "",
-            "previousRaw": "",
+            "previousRaw": "52.2",
             "actualRaw": "",
             "scenarios": [],
             "goldBias": "高于预期→利空金价",
@@ -4856,7 +4856,7 @@
             "cbDecision": false,
             "event": "标普全球服务业PMI",
             "forecast": "",
-            "previous": "",
+            "previous": "51.7",
             "actual": "",
             "unit": "",
             "source": "wscn",
@@ -4882,7 +4882,7 @@
             "scoreEligible": false,
             "ratingLabel": "C",
             "forecastRaw": "",
-            "previousRaw": "",
+            "previousRaw": "51.7",
             "actualRaw": "",
             "scenarios": [],
             "goldBias": "高于预期→利空金价",
@@ -5603,7 +5603,7 @@
             "cbDecision": false,
             "event": "12月M2货币供应同比",
             "forecast": "",
-            "previous": "",
+            "previous": "7.1",
             "actual": "",
             "unit": "%",
             "source": "wscn",
@@ -5629,7 +5629,7 @@
             "scoreEligible": false,
             "ratingLabel": "B",
             "forecastRaw": "",
-            "previousRaw": "",
+            "previousRaw": "7.1",
             "actualRaw": "",
             "scenarios": [],
             "goldBias": "方向有歧义/待确认",
@@ -5651,7 +5651,7 @@
             "cbDecision": false,
             "event": "1至12月新增人民币贷款(亿人民币)",
             "forecast": "",
-            "previous": "",
+            "previous": "116400",
             "actual": "",
             "unit": "亿人民币",
             "source": "wscn",
@@ -5677,7 +5677,7 @@
             "scoreEligible": false,
             "ratingLabel": "B",
             "forecastRaw": "",
-            "previousRaw": "",
+            "previousRaw": "116400",
             "actualRaw": "",
             "scenarios": [],
             "goldBias": "方向有歧义/待确认",
@@ -5699,7 +5699,7 @@
             "cbDecision": false,
             "event": "1至12月社会融资规模增量(亿人民币)",
             "forecast": "",
-            "previous": "",
+            "previous": "302100",
             "actual": "",
             "unit": "亿人民币",
             "source": "wscn",
@@ -5725,7 +5725,7 @@
             "scoreEligible": false,
             "ratingLabel": "B",
             "forecastRaw": "",
-            "previousRaw": "",
+            "previousRaw": "302100",
             "actualRaw": "",
             "scenarios": [],
             "goldBias": "方向有歧义/待确认",
@@ -5738,7 +5738,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-19T13:30:03+00:00",
+      "asOf": "2026-12-19T13:45:03+00:00",
       "stance": "偏空",
       "strength": "弱",
       "confidence": "中",
@@ -5900,7 +5900,7 @@
         }
       ],
       "spot": 3657.75,
-      "spotAt": "2026-12-19T13:29:41Z",
+      "spotAt": "2026-12-19T13:44:41Z",
       "nextEvent": {
         "date": "2026-12-23",
         "time": "21:30",
@@ -5976,7 +5976,7 @@
         "tier": "B",
         "tierLabel": "B · 关注",
         "importance": 3,
-        "forecast": "3",
+        "forecast": "",
         "previous": "3",
         "actual": "",
         "unit": "%",
@@ -6055,7 +6055,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 345597
+          "countdownSeconds": 344697
         },
         {
           "date": "2026-12-23",
@@ -6121,7 +6121,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 345597
+          "countdownSeconds": 344697
         },
         {
           "date": "2026-12-24",
@@ -6146,7 +6146,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 431997
+          "countdownSeconds": 431097
         }
       ],
       "lookbackHours": 120,
@@ -6155,5 +6155,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-19T13:31:21+00:00"
+  "publishedAt": "2026-12-19T13:45:26+00:00"
 }
