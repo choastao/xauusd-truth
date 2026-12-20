@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-20T00:30:42+00:00",
+  "asOf": "2026-12-20T00:45:19+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "partial",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-18",
-      "fetchedAt": "2026-12-20T00:30:01+00:00",
+      "fetchedAt": "2026-12-20T00:45:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1083,15 +1083,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-20T00:30:03+00:00",
+      "asOf": "2026-12-20T00:45:02+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-20T00:30:03+00:00",
-      "fetchedAt": "2026-12-20T00:30:03+00:00",
+      "asOf": "2026-12-20T00:45:03+00:00",
+      "fetchedAt": "2026-12-20T00:45:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1132,7 +1132,7 @@
           "ff": 9,
           "wscnOk": true,
           "counts": {
-            "wscnTotal": 547,
+            "wscnTotal": 552,
             "wscnKept": 64,
             "ffKept": 9
           }
@@ -5741,7 +5741,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-20T00:30:03+00:00",
+      "asOf": "2026-12-20T00:45:03+00:00",
       "stance": "偏空",
       "strength": "弱",
       "confidence": "中",
@@ -5903,7 +5903,7 @@
         }
       ],
       "spot": 3657.75,
-      "spotAt": "2026-12-20T00:30:00Z",
+      "spotAt": "2026-12-20T00:45:01Z",
       "nextEvent": {
         "date": "2026-12-23",
         "time": "21:30",
@@ -6058,7 +6058,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 305997
+          "countdownSeconds": 305097
         },
         {
           "date": "2026-12-23",
@@ -6124,7 +6124,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 305997
+          "countdownSeconds": 305097
         },
         {
           "date": "2026-12-24",
@@ -6149,7 +6149,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 392397
+          "countdownSeconds": 391497
         }
       ],
       "lookbackHours": 120,
@@ -6158,5 +6158,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-20T00:30:42+00:00"
+  "publishedAt": "2026-12-20T00:45:19+00:00"
 }
