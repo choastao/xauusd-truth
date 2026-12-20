@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-20T01:00:55+00:00",
+  "asOf": "2026-12-20T01:15:30+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "partial",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-18",
-      "fetchedAt": "2026-12-20T01:00:01+00:00",
+      "fetchedAt": "2026-12-20T01:15:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1083,15 +1083,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-20T01:00:03+00:00",
+      "asOf": "2026-12-20T01:15:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-20T01:00:03+00:00",
-      "fetchedAt": "2026-12-20T01:00:03+00:00",
+      "asOf": "2026-12-20T01:15:03+00:00",
+      "fetchedAt": "2026-12-20T01:15:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1114,7 +1114,7 @@
           "start": "2026-12-13 00:00",
           "end": "2027-01-11 00:00"
         },
-        "upcomingCount": 39,
+        "upcomingCount": 41,
         "upcomingFeaturedCount": 13,
         "nextEventAt": "2026-12-21 09:00",
         "nextFeaturedEvent": {
@@ -1128,12 +1128,12 @@
           "unit": "%"
         },
         "sources": {
-          "wscn": 64,
+          "wscn": 66,
           "ff": 9,
           "wscnOk": true,
           "counts": {
-            "wscnTotal": 552,
-            "wscnKept": 64,
+            "wscnTotal": 554,
+            "wscnKept": 66,
             "ffKept": 9
           }
         },
@@ -3666,7 +3666,7 @@
             "source": "wscn",
             "uid": "wscn:US111033:1798032600",
             "titleRaw": "11月PCE物价指数同比",
-            "rawImportance": 2,
+            "rawImportance": 4,
             "revised": "",
             "forecastSource": "wscn",
             "actualSource": "",
@@ -3755,7 +3755,7 @@
             "source": "wscn",
             "uid": "wscn:US111046:1798032600",
             "titleRaw": "11月PCE物价指数环比",
-            "rawImportance": 2,
+            "rawImportance": 4,
             "revised": "",
             "forecastSource": "wscn",
             "actualSource": "",
@@ -4361,6 +4361,102 @@
             "actualRaw": "",
             "scenarios": [],
             "goldBias": "高于预期→利多金价",
+            "expectedMove": "未校准（样本不足）",
+            "confidence": "规则推演/未校准",
+            "confidenceNote": "规则推演/未校准"
+          },
+          {
+            "date": "2026-12-25",
+            "time": "07:30",
+            "timeLocal": "2026-12-25 07:30",
+            "timeServer": "01:30",
+            "dateServer": "2026-12-25",
+            "epoch": 1798155000,
+            "country": "JPY",
+            "importance": 3,
+            "type": "通胀",
+            "cb": "",
+            "cbDecision": false,
+            "event": "12月东京CPI同比",
+            "forecast": "3.1",
+            "previous": "2.8",
+            "actual": "",
+            "unit": "%",
+            "source": "wscn",
+            "uid": "wscn:JP111739:1798155000",
+            "titleRaw": "12月东京CPI同比",
+            "rawImportance": 3,
+            "revised": "",
+            "forecastSource": "wscn",
+            "actualSource": "",
+            "sourceUrl": "https://wallstreetcn.com/calendar/JP111739/overview",
+            "origin": "wscn",
+            "ticker": "JP111739",
+            "observationDate": "2026-12-01",
+            "period": "月",
+            "id": "wscn_1600208",
+            "tier": "B",
+            "tierLabel": "B · 关注",
+            "star": 3,
+            "higher": "neutral",
+            "threshold": null,
+            "read": "这条数据不是金价的主要驱动；只有明显偏离预期时才值得关注，强于预期通常推升美元与利率、压制金价，弱于预期相反。",
+            "watch": "看实际值相对预期的偏离幅度与美元/实际利率的反应。",
+            "scoreEligible": false,
+            "ratingLabel": "B",
+            "forecastRaw": "3.1",
+            "previousRaw": "2.8",
+            "actualRaw": "",
+            "scenarios": [],
+            "goldBias": "方向有歧义/待确认",
+            "expectedMove": "未校准（样本不足）",
+            "confidence": "规则推演/未校准",
+            "confidenceNote": "规则推演/未校准"
+          },
+          {
+            "date": "2026-12-27",
+            "time": "09:30",
+            "timeLocal": "2026-12-27 09:30",
+            "timeServer": "03:30",
+            "dateServer": "2026-12-27",
+            "epoch": 1798335000,
+            "country": "CNY",
+            "importance": 3,
+            "type": "其他",
+            "cb": "",
+            "cbDecision": false,
+            "event": "11月规模以上工业企业利润同比",
+            "forecast": "",
+            "previous": "20.1",
+            "actual": "",
+            "unit": "%",
+            "source": "wscn",
+            "uid": "wscn:CN141328:1798335000",
+            "titleRaw": "11月规模以上工业企业利润同比",
+            "rawImportance": 3,
+            "revised": "",
+            "forecastSource": "wscn",
+            "actualSource": "",
+            "sourceUrl": "https://wallstreetcn.com/calendar/CN141328/overview",
+            "origin": "wscn",
+            "ticker": "CN141328",
+            "observationDate": "2026-11-01",
+            "period": "月",
+            "id": "wscn_1600216",
+            "tier": "B",
+            "tierLabel": "B · 关注",
+            "star": 3,
+            "higher": "neutral",
+            "threshold": null,
+            "read": "这条数据不是金价的主要驱动；只有明显偏离预期时才值得关注，强于预期通常推升美元与利率、压制金价，弱于预期相反。",
+            "watch": "看实际值相对预期的偏离幅度与美元/实际利率的反应。",
+            "scoreEligible": false,
+            "ratingLabel": "B",
+            "forecastRaw": "",
+            "previousRaw": "20.1",
+            "actualRaw": "",
+            "scenarios": [],
+            "goldBias": "方向有歧义/待确认",
             "expectedMove": "未校准（样本不足）",
             "confidence": "规则推演/未校准",
             "confidenceNote": "规则推演/未校准"
@@ -5741,7 +5837,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-20T01:00:03+00:00",
+      "asOf": "2026-12-20T01:15:03+00:00",
       "stance": "偏空",
       "strength": "弱",
       "confidence": "中",
@@ -5903,7 +5999,7 @@
         }
       ],
       "spot": 3657.75,
-      "spotAt": "2026-12-20T01:00:01Z",
+      "spotAt": "2026-12-20T01:15:00Z",
       "nextEvent": {
         "date": "2026-12-23",
         "time": "21:30",
@@ -6058,7 +6154,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 304197
+          "countdownSeconds": 303297
         },
         {
           "date": "2026-12-23",
@@ -6124,7 +6220,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 304197
+          "countdownSeconds": 303297
         },
         {
           "date": "2026-12-24",
@@ -6149,7 +6245,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 390597
+          "countdownSeconds": 389697
         }
       ],
       "lookbackHours": 120,
@@ -6158,5 +6254,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-20T01:00:55+00:00"
+  "publishedAt": "2026-12-20T01:15:30+00:00"
 }
