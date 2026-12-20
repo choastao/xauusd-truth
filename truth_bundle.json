@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-20T13:16:58+00:00",
+  "asOf": "2026-12-20T13:45:59+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-18",
-      "fetchedAt": "2026-12-20T13:15:01+00:00",
+      "fetchedAt": "2026-12-20T13:45:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-20T13:15:03+00:00",
+      "asOf": "2026-12-20T13:45:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-20T13:15:03+00:00",
-      "fetchedAt": "2026-12-20T13:15:03+00:00",
+      "asOf": "2026-12-20T13:45:03+00:00",
+      "fetchedAt": "2026-12-20T13:45:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -5033,14 +5033,14 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-20T13:15:03+00:00",
-      "stance": "偏空",
-      "strength": "弱",
-      "confidence": "中",
-      "headline": "偏空（弱） · 置信度中",
-      "why": "最近 5 个交易日已自动核对 10 条可计分数据。主要拖累：初请失业金 18.1万人（预期 19.5万人，利空）；核心PPI月率 0.4%（预期 0.2%，利空）。主要支撑：营建许可 119.1万户（预期 131万户，利多）；新屋开工 119.1万户（预期 125万户，利多）。",
-      "how": "以反弹遇阻、不追空为主。下一场重点：12/23 21:30 核心PCE月率（预期 0.2%）。实际 < 0.1%→利多；0.1% – 0.3%→中性；实际 > 0.3%→利空。关注位：上方 3,740 / 下方 3,656。",
-      "action": "以反弹遇阻、不追空为主。",
+      "asOf": "2026-12-20T13:45:03+00:00",
+      "stance": "中性震荡",
+      "strength": "—",
+      "confidence": "低",
+      "headline": "中性震荡 · 置信度低",
+      "why": "最近 5 个交易日已自动核对 8 条可计分数据。主要拖累：初请失业金 18.1万人（预期 19.5万人，利空）；核心零售月率 0.7%（预期 0.4%，利空）。主要支撑：营建许可 119.1万户（预期 131万户，利多）；新屋开工 119.1万户（预期 125万户，利多）。",
+      "how": "依据不足，先观望、不追方向。下一场重点：12/23 21:30 核心PCE月率（预期 0.2%）。实际 < 0.1%→利多；0.1% – 0.3%→中性；实际 > 0.3%→利空。关注位：上方 3,740 / 下方 3,656。当前数据不足，不把规则得分当作概率。",
+      "action": "依据不足，先观望、不追方向。",
       "levels": {
         "above": 3740,
         "below": 3656,
@@ -5049,9 +5049,9 @@
           3740
         ]
       },
-      "invalidate": "若金价站稳 3,740 上方，或后续核心数据明显低于预期，则当前“偏空”判断作废/降级。",
-      "score": -2.75,
-      "scoredCount": 10,
+      "invalidate": "若有效站上 3,740 或跌破 3,656，则当前震荡判断作废。",
+      "score": 1.25,
+      "scoredCount": 8,
       "evidence": [
         {
           "event": "营建许可",
@@ -5075,20 +5075,6 @@
           "forecast": 19.5,
           "unit": "万人",
           "deviation": -1.4,
-          "level": "有效偏离",
-          "direction": "利空",
-          "score": -4.0,
-          "tier": "A",
-          "star": 4.0
-        },
-        {
-          "event": "核心PPI月率",
-          "date": "2026-12-15",
-          "time": "21:30",
-          "actual": 0.4,
-          "forecast": 0.2,
-          "unit": "%",
-          "deviation": 0.2,
           "level": "有效偏离",
           "direction": "利空",
           "score": -4.0,
@@ -5178,24 +5164,10 @@
           "score": 0.0,
           "tier": "A",
           "star": 4.0
-        },
-        {
-          "event": "PPI月率",
-          "date": "2026-12-15",
-          "time": "21:30",
-          "actual": -0.1,
-          "forecast": -0.1,
-          "unit": "%",
-          "deviation": 0.0,
-          "level": "噪音区",
-          "direction": "中性",
-          "score": 0.0,
-          "tier": "B",
-          "star": 3.0
         }
       ],
       "spot": 3657.75,
-      "spotAt": "2026-12-20T13:15:02Z",
+      "spotAt": "2026-12-20T13:45:02Z",
       "nextEvent": {
         "date": "2026-12-23",
         "time": "21:30",
@@ -5391,7 +5363,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 260097
+          "countdownSeconds": 258297
         },
         {
           "date": "2026-12-23",
@@ -5457,7 +5429,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 260097
+          "countdownSeconds": 258297
         },
         {
           "date": "2026-12-31",
@@ -5482,7 +5454,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 951297
+          "countdownSeconds": 949497
         }
       ],
       "lookbackHours": 120,
@@ -5491,5 +5463,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-20T13:16:58+00:00"
+  "publishedAt": "2026-12-20T13:45:59+00:00"
 }
