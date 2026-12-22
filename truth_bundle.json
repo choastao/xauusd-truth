@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-22T04:45:07+00:00",
+  "asOf": "2026-12-22T05:15:05+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-21",
-      "fetchedAt": "2026-12-22T04:45:01+00:00",
+      "fetchedAt": "2026-12-22T05:15:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,16 +1080,16 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-22T06:45:02",
+      "asOf": "2026-12-22T07:15:03",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": [
         {
-          "timestamp": "2026-12-22T06:45:02",
-          "key": "evt:2026-12-22:07:00:通胀:T30",
+          "timestamp": "2026-12-22T07:15:03",
+          "key": "evt:2026-12-22:07:00:通胀:POST",
           "severity": "INFO",
-          "category": "EVENT",
-          "message": "BOJ Core CPI y/y（通胀，2026-12-22 07:00 server / 2026-12-22 13:00 北京） 还有 15 分钟。高影响事件前后不要新开篮子/继续加仓；检查层数、浮亏，重仓提前人工处理。",
+          "category": "EVENT_POST",
+          "message": "BOJ Core CPI y/y（通胀）刚发布 15 分钟。若价格正在单边急变，先人工确认，不要追单/补仓；事件级暂停需要单独回测验证。",
           "level": null,
           "surge": null,
           "spread": null,
@@ -1099,16 +1099,16 @@
             "event": "BOJ Core CPI y/y",
             "type": "通胀",
             "importance": 2,
-            "minutesToEvent": 15.0,
-            "phase": "pre"
+            "minutesToEvent": -15.1,
+            "phase": "post"
           }
         }
       ]
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-22T04:45:02+00:00",
-      "fetchedAt": "2026-12-22T04:45:02+00:00",
+      "asOf": "2026-12-22T05:15:03+00:00",
+      "fetchedAt": "2026-12-22T05:15:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1131,9 +1131,9 @@
           "start": "2026-12-15 00:00",
           "end": "2027-01-13 00:00"
         },
-        "upcomingCount": 44,
+        "upcomingCount": 43,
         "upcomingFeaturedCount": 14,
-        "nextEventAt": "2026-12-22 13:00",
+        "nextEventAt": "2026-12-22 23:00",
         "nextFeaturedEvent": {
           "date": "2026-12-23",
           "time": "07:50",
@@ -5502,7 +5502,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-22T04:45:02+00:00",
+      "asOf": "2026-12-22T05:15:03+00:00",
       "stance": "偏多",
       "strength": "中",
       "confidence": "中",
@@ -5593,8 +5593,8 @@
           "star": 3.0
         }
       ],
-      "spot": 3595.350098,
-      "spotAt": "2026-12-22T04:44:35Z",
+      "spot": 3602.409912,
+      "spotAt": "2026-12-22T05:14:36Z",
       "nextEvent": {
         "date": "2026-12-23",
         "time": "21:30",
@@ -5662,26 +5662,67 @@
       },
       "nextAnyEvent": {
         "date": "2026-12-22",
-        "time": "13:00",
-        "timeLocal": "2026-12-22 13:00",
-        "epoch": 1797915600,
-        "country": "JPY",
-        "event": "BOJ Core CPI y/y",
-        "tier": "C",
-        "tierLabel": "C · 次要",
-        "importance": 1,
-        "forecast": "",
-        "previous": "2.3%",
+        "time": "23:00",
+        "timeLocal": "2026-12-22 23:00",
+        "epoch": 1797951600,
+        "country": "USD",
+        "event": "谘商会消费者信心",
+        "tier": "B",
+        "tierLabel": "B · 关注",
+        "importance": 2,
+        "forecast": "101.8",
+        "previous": "103.3",
         "actual": "",
         "unit": "",
-        "type": "通胀",
-        "cb": "BOJ",
+        "type": "景气/需求",
+        "cb": "",
         "cbDecision": false,
-        "id": "ff_boj_1797915600",
-        "source": "ff",
-        "read": "央行官员讲话/会议纪要：看措辞鹰鸽对利率路径的影响，通常没有可直接量化的阈值，主要影响事件前后的波动。",
-        "watch": "关注是否改变市场对下一次利率决定的定价；不猜方向，等美元与实际利率反应确认。",
-        "scenarios": [],
+        "id": "consumer_conf",
+        "source": "wscn",
+        "read": "信心强→消费和增长预期偏强→利空金价；大幅回落才利多。",
+        "watch": "结合就业难获得指数与预期指数。",
+        "scenarios": [
+          {
+            "when": "below",
+            "label": "低于预期",
+            "condition": "实际 < 99.8",
+            "direction": "利多",
+            "bias": "利多",
+            "dir": "利多",
+            "text": "低于 99.8 → 利多。实际弱于预期→降息预期升温。",
+            "level": "3,631",
+            "levels": [
+              3631
+            ]
+          },
+          {
+            "when": "inline",
+            "label": "符合/带内",
+            "condition": "99.8 – 103.8",
+            "direction": "中性",
+            "bias": "中性",
+            "dir": "中性",
+            "text": "带内（99.8–103.8）→ 影响有限，偏中性/震荡。",
+            "level": "3,631 / 3,571",
+            "levels": [
+              3631,
+              3571
+            ]
+          },
+          {
+            "when": "above",
+            "label": "高于预期",
+            "condition": "实际 > 103.8",
+            "direction": "利空",
+            "bias": "利空",
+            "dir": "利空",
+            "text": "高于 103.8 → 利空。实际强于预期→美元与利率偏强。",
+            "level": "3,571",
+            "levels": [
+              3571
+            ]
+          }
+        ],
         "expectedMove": "未校准（样本不足）"
       },
       "nextEvents": [
@@ -5749,7 +5790,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 117898
+          "countdownSeconds": 116097
         },
         {
           "date": "2026-12-23",
@@ -5815,7 +5856,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 117898
+          "countdownSeconds": 116097
         },
         {
           "date": "2026-12-24",
@@ -5840,7 +5881,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 204298
+          "countdownSeconds": 202497
         }
       ],
       "lookbackHours": 120,
@@ -5849,5 +5890,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-22T04:45:07+00:00"
+  "publishedAt": "2026-12-22T05:15:06+00:00"
 }
