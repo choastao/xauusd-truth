@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-23T20:45:06+00:00",
+  "asOf": "2026-12-23T21:00:09+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-23",
-      "fetchedAt": "2026-12-23T20:45:02+00:00",
+      "fetchedAt": "2026-12-23T21:00:02+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
       "data": {
         "dxy": 106.32,
-        "us10y": 5.02,
+        "us10y": 5.03,
         "real10y": 2.86,
         "dxyDate": "2026-12-23",
-        "treasuryDate": "2026-12-22",
+        "treasuryDate": "2026-12-23",
         "fxSource": "https://api.frankfurter.dev/v1/latest?from=USD&to=EUR,JPY,GBP,CAD,SEK,CHF",
         "treasurySource": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
         "staleFields": [],
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-23T20:45:03+00:00",
+      "asOf": "2026-12-23T21:00:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-23T20:45:03+00:00",
-      "fetchedAt": "2026-12-23T20:45:03+00:00",
+      "asOf": "2026-12-23T21:00:03+00:00",
+      "fetchedAt": "2026-12-23T21:00:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -5051,7 +5051,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-23T20:45:03+00:00",
+      "asOf": "2026-12-23T21:00:03+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
@@ -5198,8 +5198,8 @@
           "star": 5.0
         }
       ],
-      "spot": 3615.719971,
-      "spotAt": "2026-12-23T20:44:39Z",
+      "spot": 3619.840088,
+      "spotAt": "2026-12-23T20:59:39Z",
       "nextEvent": {
         "date": "2026-12-24",
         "time": "21:30",
@@ -5272,7 +5272,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 60297
+          "countdownSeconds": 59397
         },
         {
           "date": "2026-12-31",
@@ -5297,7 +5297,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 665097
+          "countdownSeconds": 664197
         },
         {
           "date": "2027-01-05",
@@ -5322,7 +5322,7 @@
           "watch": "看新订单与物价支付指数，不只看headline。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 1102497
+          "countdownSeconds": 1101597
         }
       ],
       "lookbackHours": 120,
@@ -5331,5 +5331,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-23T20:45:06+00:00"
+  "publishedAt": "2026-12-23T21:00:09+00:00"
 }
