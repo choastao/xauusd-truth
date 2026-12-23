@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-23T12:15:07+00:00",
+  "asOf": "2026-12-23T12:30:07+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-22",
-      "fetchedAt": "2026-12-23T12:15:01+00:00",
+      "fetchedAt": "2026-12-23T12:30:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,35 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-23T12:15:03+00:00",
+      "asOf": "2026-12-23T14:30:02",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
-      "items": []
+      "items": [
+        {
+          "timestamp": "2026-12-23T14:30:02",
+          "key": "evt:2026-12-23:15:30:通胀/需求:T60",
+          "severity": "WARN",
+          "category": "EVENT",
+          "message": "Core PCE Price Index m/m；Final GDP q/q；Final GDP Price Index q/q（通胀/需求，2026-12-23 15:30 server / 2026-12-23 21:30 北京） 还有 60 分钟。高影响事件前后不要新开篮子/继续加仓；检查层数、浮亏，重仓提前人工处理。",
+          "level": null,
+          "surge": null,
+          "spread": null,
+          "eventWindow": {
+            "date": "2026-12-23",
+            "time": "15:30",
+            "event": "Core PCE Price Index m/m；Final GDP q/q；Final GDP Price Index q/q",
+            "type": "通胀/需求",
+            "importance": 3,
+            "minutesToEvent": 60.0,
+            "phase": "pre"
+          }
+        }
+      ]
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-23T12:15:03+00:00",
-      "fetchedAt": "2026-12-23T12:15:03+00:00",
+      "asOf": "2026-12-23T12:30:02+00:00",
+      "fetchedAt": "2026-12-23T12:30:02+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -5352,7 +5372,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-23T12:15:03+00:00",
+      "asOf": "2026-12-23T12:30:02+00:00",
       "stance": "偏多",
       "strength": "中",
       "confidence": "低",
@@ -5401,8 +5421,8 @@
           "star": 3.0
         }
       ],
-      "spot": 3603.899902,
-      "spotAt": "2026-12-23T12:14:38Z",
+      "spot": 3604.0,
+      "spotAt": "2026-12-23T12:29:38Z",
       "nextEvent": {
         "date": "2026-12-23",
         "time": "21:30",
@@ -5598,7 +5618,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 4497
+          "countdownSeconds": 3598
         },
         {
           "date": "2026-12-23",
@@ -5664,7 +5684,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 4497
+          "countdownSeconds": 3598
         },
         {
           "date": "2026-12-24",
@@ -5689,7 +5709,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 90897
+          "countdownSeconds": 89998
         }
       ],
       "lookbackHours": 120,
@@ -5698,5 +5718,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-23T12:15:07+00:00"
+  "publishedAt": "2026-12-23T12:30:07+00:00"
 }
