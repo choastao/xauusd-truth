@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-23T13:30:13+00:00",
+  "asOf": "2026-12-23T13:32:08+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
@@ -1107,8 +1107,8 @@
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-23T13:30:03+00:00",
-      "fetchedAt": "2026-12-23T13:30:03+00:00",
+      "asOf": "2026-12-23T13:32:01+00:00",
+      "fetchedAt": "2026-12-23T13:32:01+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -2870,7 +2870,7 @@
             "event": "PCE年率",
             "forecast": "3.7",
             "previous": "3.8",
-            "actual": "",
+            "actual": "3.8",
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US111033:1798032600",
@@ -2878,7 +2878,7 @@
             "rawImportance": 4,
             "revised": "",
             "forecastSource": "wscn",
-            "actualSource": "",
+            "actualSource": "wscn",
             "sourceUrl": "https://wallstreetcn.com/calendar/US111033/overview",
             "origin": "wscn",
             "ticker": "US111033",
@@ -2896,7 +2896,7 @@
             "ratingLabel": "B",
             "forecastRaw": "3.7",
             "previousRaw": "3.8",
-            "actualRaw": "",
+            "actualRaw": "3.8",
             "scenarios": [
               {
                 "when": "below",
@@ -2959,7 +2959,7 @@
             "event": "PCE月率",
             "forecast": "0",
             "previous": "0.3",
-            "actual": "",
+            "actual": "0.1",
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US111046:1798032600",
@@ -2967,7 +2967,7 @@
             "rawImportance": 4,
             "revised": "",
             "forecastSource": "wscn",
-            "actualSource": "",
+            "actualSource": "wscn",
             "sourceUrl": "https://wallstreetcn.com/calendar/US111046/overview",
             "origin": "wscn",
             "ticker": "US111046",
@@ -2985,7 +2985,7 @@
             "ratingLabel": "B",
             "forecastRaw": "0",
             "previousRaw": "0.3",
-            "actualRaw": "",
+            "actualRaw": "0.1",
             "scenarios": [
               {
                 "when": "below",
@@ -3048,7 +3048,7 @@
             "event": "核心PCE年率",
             "forecast": "3.3",
             "previous": "3.3",
-            "actual": "",
+            "actual": "3.41",
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US111034:1798032600",
@@ -3056,7 +3056,7 @@
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
-            "actualSource": "",
+            "actualSource": "wscn",
             "sourceUrl": "https://wallstreetcn.com/calendar/US111034/overview",
             "origin": "wscn",
             "ticker": "US111034",
@@ -3074,7 +3074,7 @@
             "ratingLabel": "A",
             "forecastRaw": "3.3",
             "previousRaw": "3.3",
-            "actualRaw": "",
+            "actualRaw": "3.41",
             "scenarios": [
               {
                 "when": "below",
@@ -3137,7 +3137,7 @@
             "event": "核心PCE月率",
             "forecast": "0.2",
             "previous": "0.3",
-            "actual": "",
+            "actual": "0.2",
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US111047:1798032600",
@@ -3145,7 +3145,7 @@
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
-            "actualSource": "",
+            "actualSource": "wscn",
             "sourceUrl": "https://wallstreetcn.com/calendar/US111047/overview",
             "origin": "wscn",
             "ticker": "US111047",
@@ -3163,7 +3163,7 @@
             "ratingLabel": "S",
             "forecastRaw": "0.2",
             "previousRaw": "0.3",
-            "actualRaw": "",
+            "actualRaw": "0.2",
             "scenarios": [
               {
                 "when": "below",
@@ -5372,12 +5372,12 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-23T13:30:03+00:00",
+      "asOf": "2026-12-23T13:32:01+00:00",
       "stance": "明显偏多",
       "strength": "强",
-      "confidence": "中",
-      "headline": "明显偏多（强） · 置信度中",
-      "why": "最近 5 个交易日已自动核对 5 条可计分数据。主要拖累：密歇根消费者信心 56.4（预期 55.8，利空）。主要支撑：核心资本品订单 -1.5%（预期 0.7%，利多）；耐用品订单月率 -1.6%（预期 -0.7%，利多）。",
+      "confidence": "中高",
+      "headline": "明显偏多（强） · 置信度中高",
+      "why": "最近 5 个交易日已自动核对 9 条可计分数据。主要拖累：核心PCE年率 3.41%（预期 3.3%，利空）；PCE年率 3.8%（预期 3.7%，利空）。主要支撑：核心资本品订单 -1.5%（预期 0.7%，利多）；耐用品订单月率 -1.6%（预期 -0.7%，利多）。",
       "how": "以回调支撑、不追多为主。下一场重点：12/24 21:30 初请失业金（预期未公布，公布后自动解读）。关注位：上方 3,631 / 下方 3,571。",
       "action": "以回调支撑、不追多为主。",
       "levels": {
@@ -5389,8 +5389,8 @@
         ]
       },
       "invalidate": "若金价跌破 3,571，或后续核心数据明显强于预期，则当前“明显偏多”判断作废/降级。",
-      "score": 17.25,
-      "scoredCount": 5,
+      "score": 11.75,
+      "scoredCount": 9,
       "evidence": [
         {
           "event": "核心资本品订单",
@@ -5435,6 +5435,48 @@
           "star": 3.0
         },
         {
+          "event": "核心PCE年率",
+          "date": "2026-12-23",
+          "time": "21:30",
+          "actual": 3.41,
+          "forecast": 3.3,
+          "unit": "%",
+          "deviation": 0.11,
+          "level": "有效偏离",
+          "direction": "利空",
+          "score": -4.0,
+          "tier": "A",
+          "star": 4.0
+        },
+        {
+          "event": "PCE年率",
+          "date": "2026-12-23",
+          "time": "21:30",
+          "actual": 3.8,
+          "forecast": 3.7,
+          "unit": "%",
+          "deviation": 0.1,
+          "level": "噪音区",
+          "direction": "利空",
+          "score": -0.75,
+          "tier": "B",
+          "star": 3.0
+        },
+        {
+          "event": "PCE月率",
+          "date": "2026-12-23",
+          "time": "21:30",
+          "actual": 0.1,
+          "forecast": 0.0,
+          "unit": "%",
+          "deviation": 0.1,
+          "level": "噪音区",
+          "direction": "利空",
+          "score": -0.75,
+          "tier": "B",
+          "star": 3.0
+        },
+        {
           "event": "密歇根消费者信心",
           "date": "2026-12-18",
           "time": "23:00",
@@ -5461,10 +5503,24 @@
           "score": 0.0,
           "tier": "B",
           "star": 3.0
+        },
+        {
+          "event": "核心PCE月率",
+          "date": "2026-12-23",
+          "time": "21:30",
+          "actual": 0.2,
+          "forecast": 0.2,
+          "unit": "%",
+          "deviation": 0.0,
+          "level": "噪音区",
+          "direction": "中性",
+          "score": 0.0,
+          "tier": "S",
+          "star": 5.0
         }
       ],
-      "spot": 3601.899902,
-      "spotAt": "2026-12-23T13:29:38Z",
+      "spot": 3606.070068,
+      "spotAt": "2026-12-23T13:31:38Z",
       "nextEvent": {
         "date": "2026-12-24",
         "time": "21:30",
@@ -5578,7 +5634,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 86397
+          "countdownSeconds": 86279
         },
         {
           "date": "2026-12-31",
@@ -5603,7 +5659,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 691197
+          "countdownSeconds": 691079
         },
         {
           "date": "2027-01-05",
@@ -5628,7 +5684,7 @@
           "watch": "看新订单与物价支付指数，不只看headline。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 1128597
+          "countdownSeconds": 1128479
         }
       ],
       "lookbackHours": 120,
@@ -5637,5 +5693,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-23T13:30:13+00:00"
+  "publishedAt": "2026-12-23T13:32:08+00:00"
 }
