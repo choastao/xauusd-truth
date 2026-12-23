@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-23T13:24:04+00:00",
+  "asOf": "2026-12-23T13:26:05+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
@@ -1107,8 +1107,8 @@
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-23T13:24:01+00:00",
-      "fetchedAt": "2026-12-23T13:24:01+00:00",
+      "asOf": "2026-12-23T13:26:01+00:00",
+      "fetchedAt": "2026-12-23T13:26:01+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -5372,7 +5372,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-23T13:24:01+00:00",
+      "asOf": "2026-12-23T13:26:01+00:00",
       "stance": "偏多",
       "strength": "中",
       "confidence": "低",
@@ -5421,8 +5421,8 @@
           "star": 3.0
         }
       ],
-      "spot": 3601.800049,
-      "spotAt": "2026-12-23T13:23:38Z",
+      "spot": 3601.360107,
+      "spotAt": "2026-12-23T13:25:38Z",
       "nextEvent": {
         "date": "2026-12-23",
         "time": "21:30",
@@ -5618,7 +5618,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 359
+          "countdownSeconds": 239
         },
         {
           "date": "2026-12-23",
@@ -5684,7 +5684,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 359
+          "countdownSeconds": 239
         },
         {
           "date": "2026-12-24",
@@ -5709,7 +5709,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 86759
+          "countdownSeconds": 86639
         }
       ],
       "lookbackHours": 120,
@@ -5718,5 +5718,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-23T13:24:04+00:00"
+  "publishedAt": "2026-12-23T13:26:05+00:00"
 }
