@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-23T14:45:06+00:00",
+  "asOf": "2026-12-23T15:15:06+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-22",
-      "fetchedAt": "2026-12-23T14:45:01+00:00",
+      "fetchedAt": "2026-12-23T15:15:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-23T14:45:03+00:00",
+      "asOf": "2026-12-23T15:15:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-23T14:45:03+00:00",
-      "fetchedAt": "2026-12-23T14:45:03+00:00",
+      "asOf": "2026-12-23T15:15:03+00:00",
+      "fetchedAt": "2026-12-23T15:15:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1111,9 +1111,9 @@
           "start": "2026-12-16 00:00",
           "end": "2027-01-14 00:00"
         },
-        "upcomingCount": 38,
+        "upcomingCount": 37,
         "upcomingFeaturedCount": 15,
-        "nextEventAt": "2026-12-23 23:00",
+        "nextEventAt": "2026-12-24 09:05",
         "nextFeaturedEvent": {
           "date": "2026-12-24",
           "time": "21:30",
@@ -3384,7 +3384,7 @@
             "event": "新屋销售",
             "forecast": "65",
             "previous": "70.1",
-            "actual": "",
+            "actual": "56.2",
             "unit": "万户",
             "source": "wscn",
             "uid": "wscn:US161169:1798038000",
@@ -3392,7 +3392,7 @@
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
-            "actualSource": "",
+            "actualSource": "wscn",
             "sourceUrl": "https://wallstreetcn.com/calendar/US161169/overview",
             "origin": "wscn",
             "ticker": "US161169",
@@ -3410,7 +3410,7 @@
             "ratingLabel": "B",
             "forecastRaw": "65",
             "previousRaw": "70.1",
-            "actualRaw": "",
+            "actualRaw": "56.2",
             "scenarios": [
               {
                 "when": "below",
@@ -5352,12 +5352,12 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-23T14:45:03+00:00",
+      "asOf": "2026-12-23T15:15:03+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
       "headline": "明显偏多（强） · 置信度中高",
-      "why": "最近 5 个交易日已自动核对 9 条可计分数据。主要拖累：核心PCE年率 3.41%（预期 3.3%，利空）；PCE年率 3.8%（预期 3.7%，利空）。主要支撑：核心资本品订单 -1.5%（预期 0.7%，利多）；耐用品订单月率 -1.6%（预期 -0.7%，利多）。",
+      "why": "最近 5 个交易日已自动核对 9 条可计分数据。主要拖累：核心PCE年率 3.41%（预期 3.3%，利空）；PCE年率 3.8%（预期 3.7%，利空）。主要支撑：新屋销售 56.2万户（预期 65万户，利多）；核心资本品订单 -1.5%（预期 0.7%，利多）。",
       "how": "以回调支撑、不追多为主。下一场重点：12/24 21:30 初请失业金（预期未公布，公布后自动解读）。关注位：上方 3,631 / 下方 3,571。",
       "action": "以回调支撑、不追多为主。",
       "levels": {
@@ -5369,9 +5369,23 @@
         ]
       },
       "invalidate": "若金价跌破 3,571，或后续核心数据明显强于预期，则当前“明显偏多”判断作废/降级。",
-      "score": 11.75,
+      "score": 18.5,
       "scoredCount": 9,
       "evidence": [
+        {
+          "event": "新屋销售",
+          "date": "2026-12-23",
+          "time": "23:00",
+          "actual": 56.2,
+          "forecast": 65.0,
+          "unit": "万户",
+          "deviation": -8.8,
+          "level": "冲击级",
+          "direction": "利多",
+          "score": 6.0,
+          "tier": "B",
+          "star": 3.0
+        },
         {
           "event": "核心资本品订单",
           "date": "2026-12-23",
@@ -5457,20 +5471,6 @@
           "star": 3.0
         },
         {
-          "event": "密歇根消费者信心",
-          "date": "2026-12-18",
-          "time": "23:00",
-          "actual": 56.4,
-          "forecast": 55.8,
-          "unit": "",
-          "deviation": 0.6,
-          "level": "噪音区",
-          "direction": "利空",
-          "score": -0.75,
-          "tier": "B",
-          "star": 3.0
-        },
-        {
           "event": "GDP(季环比)",
           "date": "2026-12-23",
           "time": "21:30",
@@ -5499,8 +5499,8 @@
           "star": 5.0
         }
       ],
-      "spot": 3592.699951,
-      "spotAt": "2026-12-23T14:44:38Z",
+      "spot": 3575.620117,
+      "spotAt": "2026-12-23T15:14:38Z",
       "nextEvent": {
         "date": "2026-12-24",
         "time": "21:30",
@@ -5526,68 +5526,27 @@
         "expectedMove": "未校准（样本不足）"
       },
       "nextAnyEvent": {
-        "date": "2026-12-23",
-        "time": "23:00",
-        "timeLocal": "2026-12-23 23:00",
-        "epoch": 1798038000,
-        "country": "USD",
-        "event": "新屋销售",
-        "tier": "B",
-        "tierLabel": "B · 关注",
-        "importance": 2,
-        "forecast": "65",
-        "previous": "70.1",
+        "date": "2026-12-24",
+        "time": "09:05",
+        "timeLocal": "2026-12-24 09:05",
+        "epoch": 1798074300,
+        "country": "JPY",
+        "event": "BOJ Gov Ueda Speaks",
+        "tier": "C",
+        "tierLabel": "C · 次要",
+        "importance": 1,
+        "forecast": "",
+        "previous": "",
         "actual": "",
-        "unit": "万户",
-        "type": "景气/需求",
-        "cb": "",
+        "unit": "",
+        "type": "政策",
+        "cb": "BOJ",
         "cbDecision": false,
-        "id": "new_home_sales",
-        "source": "wscn",
-        "read": "新屋销售强→住房需求稳→利率预期偏强→略利空金价。",
-        "watch": "看环比与南部地区库存。",
-        "scenarios": [
-          {
-            "when": "below",
-            "label": "低于预期",
-            "condition": "实际 < 63万户",
-            "direction": "利多",
-            "bias": "利多",
-            "dir": "利多",
-            "text": "低于 63万户 → 利多。实际弱于预期→降息预期升温。",
-            "level": "3,631",
-            "levels": [
-              3631
-            ]
-          },
-          {
-            "when": "inline",
-            "label": "符合/带内",
-            "condition": "63万户 – 67万户",
-            "direction": "中性",
-            "bias": "中性",
-            "dir": "中性",
-            "text": "带内（63万户–67万户）→ 影响有限，偏中性/震荡。",
-            "level": "3,631 / 3,571",
-            "levels": [
-              3631,
-              3571
-            ]
-          },
-          {
-            "when": "above",
-            "label": "高于预期",
-            "condition": "实际 > 67万户",
-            "direction": "利空",
-            "bias": "利空",
-            "dir": "利空",
-            "text": "高于 67万户 → 利空。实际强于预期→美元与利率偏强。",
-            "level": "3,571",
-            "levels": [
-              3571
-            ]
-          }
-        ],
+        "id": "ff_boj_1798074300",
+        "source": "ff",
+        "read": "央行官员讲话/会议纪要：看措辞鹰鸽对利率路径的影响，通常没有可直接量化的阈值，主要影响事件前后的波动。",
+        "watch": "关注是否改变市场对下一次利率决定的定价；不猜方向，等美元与实际利率反应确认。",
+        "scenarios": [],
         "expectedMove": "未校准（样本不足）"
       },
       "nextEvents": [
@@ -5614,7 +5573,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 81897
+          "countdownSeconds": 80097
         },
         {
           "date": "2026-12-31",
@@ -5639,7 +5598,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 686697
+          "countdownSeconds": 684897
         },
         {
           "date": "2027-01-05",
@@ -5664,7 +5623,7 @@
           "watch": "看新订单与物价支付指数，不只看headline。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 1124097
+          "countdownSeconds": 1122297
         }
       ],
       "lookbackHours": 120,
@@ -5673,5 +5632,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-23T14:45:06+00:00"
+  "publishedAt": "2026-12-23T15:15:06+00:00"
 }
