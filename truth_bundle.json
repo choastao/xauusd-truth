@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-23T13:38:04+00:00",
+  "asOf": "2026-12-23T13:40:05+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
@@ -1107,8 +1107,8 @@
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-23T13:38:02+00:00",
-      "fetchedAt": "2026-12-23T13:38:02+00:00",
+      "asOf": "2026-12-23T13:40:01+00:00",
+      "fetchedAt": "2026-12-23T13:40:01+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -5372,7 +5372,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-23T13:38:02+00:00",
+      "asOf": "2026-12-23T13:40:01+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
@@ -5519,8 +5519,8 @@
           "star": 5.0
         }
       ],
-      "spot": 3593.189941,
-      "spotAt": "2026-12-23T13:37:38Z",
+      "spot": 3598.570068,
+      "spotAt": "2026-12-23T13:39:38Z",
       "nextEvent": {
         "date": "2026-12-24",
         "time": "21:30",
@@ -5634,7 +5634,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 85918
+          "countdownSeconds": 85799
         },
         {
           "date": "2026-12-31",
@@ -5659,7 +5659,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 690718
+          "countdownSeconds": 690599
         },
         {
           "date": "2027-01-05",
@@ -5684,7 +5684,7 @@
           "watch": "看新订单与物价支付指数，不只看headline。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 1128118
+          "countdownSeconds": 1127999
         }
       ],
       "lookbackHours": 120,
@@ -5693,5 +5693,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-23T13:38:04+00:00"
+  "publishedAt": "2026-12-23T13:40:05+00:00"
 }
