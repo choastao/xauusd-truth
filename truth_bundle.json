@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-23T13:28:04+00:00",
+  "asOf": "2026-12-23T13:30:13+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-22",
-      "fetchedAt": "2026-12-23T13:15:01+00:00",
+      "fetchedAt": "2026-12-23T13:30:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,16 +1080,16 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-23T15:15:02",
+      "asOf": "2026-12-23T15:30:03",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": [
         {
-          "timestamp": "2026-12-23T15:15:02",
-          "key": "evt:2026-12-23:15:30:通胀/需求:T15",
-          "severity": "CRITICAL",
-          "category": "EVENT",
-          "message": "Core PCE Price Index m/m；Final GDP q/q；Final GDP Price Index q/q（通胀/需求，2026-12-23 15:30 server / 2026-12-23 21:30 北京） 还有 15 分钟。高影响事件前后不要新开篮子/继续加仓；检查层数、浮亏，重仓提前人工处理。",
+          "timestamp": "2026-12-23T15:30:03",
+          "key": "evt:2026-12-23:15:30:通胀/需求:POST",
+          "severity": "WARN",
+          "category": "EVENT_POST",
+          "message": "Core PCE Price Index m/m；Final GDP q/q；Final GDP Price Index q/q（通胀/需求）刚发布 0 分钟。若价格正在单边急变，先人工确认，不要追单/补仓；事件级暂停需要单独回测验证。",
           "level": null,
           "surge": null,
           "spread": null,
@@ -1099,16 +1099,16 @@
             "event": "Core PCE Price Index m/m；Final GDP q/q；Final GDP Price Index q/q",
             "type": "通胀/需求",
             "importance": 3,
-            "minutesToEvent": 15.0,
-            "phase": "pre"
+            "minutesToEvent": -0.1,
+            "phase": "post"
           }
         }
       ]
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-23T13:28:01+00:00",
-      "fetchedAt": "2026-12-23T13:28:01+00:00",
+      "asOf": "2026-12-23T13:30:03+00:00",
+      "fetchedAt": "2026-12-23T13:30:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1131,18 +1131,18 @@
           "start": "2026-12-16 00:00",
           "end": "2027-01-14 00:00"
         },
-        "upcomingCount": 45,
-        "upcomingFeaturedCount": 17,
-        "nextEventAt": "2026-12-23 21:30",
+        "upcomingCount": 38,
+        "upcomingFeaturedCount": 15,
+        "nextEventAt": "2026-12-23 23:00",
         "nextFeaturedEvent": {
-          "date": "2026-12-23",
+          "date": "2026-12-24",
           "time": "21:30",
           "country": "USD",
-          "event": "核心PCE月率",
-          "tier": "S",
-          "forecast": "0.2",
-          "previous": "0.3",
-          "unit": "%"
+          "event": "初请失业金",
+          "tier": "A",
+          "forecast": "",
+          "previous": "",
+          "unit": "万人"
         },
         "sources": {
           "wscn": 64,
@@ -2781,7 +2781,7 @@
             "event": "GDP(季环比)",
             "forecast": "4.3",
             "previous": "4.3",
-            "actual": "",
+            "actual": "4.3",
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US101000:1798032600",
@@ -2789,7 +2789,7 @@
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
-            "actualSource": "",
+            "actualSource": "wscn",
             "sourceUrl": "https://wallstreetcn.com/calendar/US101000/overview",
             "origin": "wscn",
             "ticker": "US101000",
@@ -2807,7 +2807,7 @@
             "ratingLabel": "B",
             "forecastRaw": "4.3",
             "previousRaw": "4.3",
-            "actualRaw": "",
+            "actualRaw": "4.3",
             "scenarios": [
               {
                 "when": "below",
@@ -3226,7 +3226,7 @@
             "event": "核心资本品订单",
             "forecast": "0.7",
             "previous": "1.2",
-            "actual": "",
+            "actual": "-1.5",
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US141109:1798032600",
@@ -3234,7 +3234,7 @@
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
-            "actualSource": "",
+            "actualSource": "wscn",
             "sourceUrl": "https://wallstreetcn.com/calendar/US141109/overview",
             "origin": "wscn",
             "ticker": "US141109",
@@ -3252,7 +3252,7 @@
             "ratingLabel": "B",
             "forecastRaw": "0.7",
             "previousRaw": "1.2",
-            "actualRaw": "",
+            "actualRaw": "-1.5",
             "scenarios": [
               {
                 "when": "below",
@@ -3315,7 +3315,7 @@
             "event": "耐用品订单月率",
             "forecast": "-0.7",
             "previous": "0.2",
-            "actual": "",
+            "actual": "-1.6",
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US141104:1798032600",
@@ -3323,7 +3323,7 @@
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
-            "actualSource": "",
+            "actualSource": "wscn",
             "sourceUrl": "https://wallstreetcn.com/calendar/US141104/overview",
             "origin": "wscn",
             "ticker": "US141104",
@@ -3341,7 +3341,7 @@
             "ratingLabel": "B",
             "forecastRaw": "-0.7",
             "previousRaw": "0.2",
-            "actualRaw": "",
+            "actualRaw": "-1.6",
             "scenarios": [
               {
                 "when": "below",
@@ -5372,14 +5372,14 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-23T13:28:01+00:00",
-      "stance": "偏多",
-      "strength": "中",
-      "confidence": "低",
-      "headline": "偏多（中） · 置信度低",
-      "why": "最近 5 个交易日已自动核对 2 条可计分数据。主要拖累：密歇根消费者信心 56.4（预期 55.8，利空）。主要支撑：谘商会消费者信心 92.2（预期 101.8，利多）。",
-      "how": "依据不足，先观望、不追方向。下一场重点：12/23 21:30 核心PCE月率（预期 0.2%）。实际 < 0.1%→利多；0.1% – 0.3%→中性；实际 > 0.3%→利空。关注位：上方 3,631 / 下方 3,571。当前数据不足，不把规则得分当作概率。",
-      "action": "依据不足，先观望、不追方向。",
+      "asOf": "2026-12-23T13:30:03+00:00",
+      "stance": "明显偏多",
+      "strength": "强",
+      "confidence": "中",
+      "headline": "明显偏多（强） · 置信度中",
+      "why": "最近 5 个交易日已自动核对 5 条可计分数据。主要拖累：密歇根消费者信心 56.4（预期 55.8，利空）。主要支撑：核心资本品订单 -1.5%（预期 0.7%，利多）；耐用品订单月率 -1.6%（预期 -0.7%，利多）。",
+      "how": "以回调支撑、不追多为主。下一场重点：12/24 21:30 初请失业金（预期未公布，公布后自动解读）。关注位：上方 3,631 / 下方 3,571。",
+      "action": "以回调支撑、不追多为主。",
       "levels": {
         "above": 3631,
         "below": 3571,
@@ -5388,10 +5388,38 @@
           3631
         ]
       },
-      "invalidate": "若金价跌破 3,571，或后续核心数据明显强于预期，则当前“偏多”判断作废/降级。",
-      "score": 5.25,
-      "scoredCount": 2,
+      "invalidate": "若金价跌破 3,571，或后续核心数据明显强于预期，则当前“明显偏多”判断作废/降级。",
+      "score": 17.25,
+      "scoredCount": 5,
       "evidence": [
+        {
+          "event": "核心资本品订单",
+          "date": "2026-12-23",
+          "time": "21:30",
+          "actual": -1.5,
+          "forecast": 0.7,
+          "unit": "%",
+          "deviation": -2.2,
+          "level": "冲击级",
+          "direction": "利多",
+          "score": 6.0,
+          "tier": "B",
+          "star": 3.0
+        },
+        {
+          "event": "耐用品订单月率",
+          "date": "2026-12-23",
+          "time": "21:30",
+          "actual": -1.6,
+          "forecast": -0.7,
+          "unit": "%",
+          "deviation": -0.9,
+          "level": "冲击级",
+          "direction": "利多",
+          "score": 6.0,
+          "tier": "B",
+          "star": 3.0
+        },
         {
           "event": "谘商会消费者信心",
           "date": "2026-12-22",
@@ -5419,105 +5447,78 @@
           "score": -0.75,
           "tier": "B",
           "star": 3.0
+        },
+        {
+          "event": "GDP(季环比)",
+          "date": "2026-12-23",
+          "time": "21:30",
+          "actual": 4.3,
+          "forecast": 4.3,
+          "unit": "%",
+          "deviation": 0.0,
+          "level": "噪音区",
+          "direction": "中性",
+          "score": 0.0,
+          "tier": "B",
+          "star": 3.0
         }
       ],
-      "spot": 3601.169922,
-      "spotAt": "2026-12-23T13:27:38Z",
+      "spot": 3601.899902,
+      "spotAt": "2026-12-23T13:29:38Z",
       "nextEvent": {
-        "date": "2026-12-23",
+        "date": "2026-12-24",
         "time": "21:30",
-        "timeLocal": "2026-12-23 21:30",
-        "epoch": 1798032600,
+        "timeLocal": "2026-12-24 21:30",
+        "epoch": 1798119000,
         "country": "USD",
-        "event": "核心PCE月率",
-        "tier": "S",
-        "tierLabel": "S · 核心",
+        "event": "初请失业金",
+        "tier": "A",
+        "tierLabel": "A · 重点",
         "importance": 3,
-        "forecast": "0.2",
-        "previous": "0.3",
+        "forecast": "",
+        "previous": "",
         "actual": "",
-        "unit": "%",
-        "type": "通胀",
+        "unit": "万人",
+        "type": "就业",
         "cb": "",
         "cbDecision": false,
-        "id": "pce_core_mm",
+        "id": "initial_claims",
         "source": "wscn",
-        "read": "美联储最看重的通胀指标。高于预期→降息更远→利空金价；低于预期→利多。月率比年率更重要。",
-        "watch": "看月率及前值修正；同时留意个人支出与PCE年率。",
-        "scenarios": [
-          {
-            "when": "below",
-            "label": "低于预期",
-            "condition": "实际 < 0.1%",
-            "direction": "利多",
-            "bias": "利多",
-            "dir": "利多",
-            "text": "低于 0.1% → 利多。实际弱于预期→降息预期升温。",
-            "level": "3,631",
-            "levels": [
-              3631
-            ]
-          },
-          {
-            "when": "inline",
-            "label": "符合/带内",
-            "condition": "0.1% – 0.3%",
-            "direction": "中性",
-            "bias": "中性",
-            "dir": "中性",
-            "text": "带内（0.1%–0.3%）→ 影响有限，偏中性/震荡。",
-            "level": "3,631 / 3,571",
-            "levels": [
-              3631,
-              3571
-            ]
-          },
-          {
-            "when": "above",
-            "label": "高于预期",
-            "condition": "实际 > 0.3%",
-            "direction": "利空",
-            "bias": "利空",
-            "dir": "利空",
-            "text": "高于 0.3% → 利空。实际强于预期→美元与利率偏强。",
-            "level": "3,571",
-            "levels": [
-              3571
-            ]
-          }
-        ],
+        "read": "初请高于预期→就业转弱→降息预期前移→利多金价；低于预期（更强就业）→利空金价。",
+        "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
+        "scenarios": [],
         "expectedMove": "未校准（样本不足）"
       },
       "nextAnyEvent": {
         "date": "2026-12-23",
-        "time": "21:30",
-        "timeLocal": "2026-12-23 21:30",
-        "epoch": 1798032600,
+        "time": "23:00",
+        "timeLocal": "2026-12-23 23:00",
+        "epoch": 1798038000,
         "country": "USD",
-        "event": "核心PCE月率",
-        "tier": "S",
-        "tierLabel": "S · 核心",
-        "importance": 3,
-        "forecast": "0.2",
-        "previous": "0.3",
+        "event": "新屋销售",
+        "tier": "B",
+        "tierLabel": "B · 关注",
+        "importance": 2,
+        "forecast": "65",
+        "previous": "70.1",
         "actual": "",
-        "unit": "%",
-        "type": "通胀",
+        "unit": "万户",
+        "type": "景气/需求",
         "cb": "",
         "cbDecision": false,
-        "id": "pce_core_mm",
+        "id": "new_home_sales",
         "source": "wscn",
-        "read": "美联储最看重的通胀指标。高于预期→降息更远→利空金价；低于预期→利多。月率比年率更重要。",
-        "watch": "看月率及前值修正；同时留意个人支出与PCE年率。",
+        "read": "新屋销售强→住房需求稳→利率预期偏强→略利空金价。",
+        "watch": "看环比与南部地区库存。",
         "scenarios": [
           {
             "when": "below",
             "label": "低于预期",
-            "condition": "实际 < 0.1%",
+            "condition": "实际 < 63万户",
             "direction": "利多",
             "bias": "利多",
             "dir": "利多",
-            "text": "低于 0.1% → 利多。实际弱于预期→降息预期升温。",
+            "text": "低于 63万户 → 利多。实际弱于预期→降息预期升温。",
             "level": "3,631",
             "levels": [
               3631
@@ -5526,11 +5527,11 @@
           {
             "when": "inline",
             "label": "符合/带内",
-            "condition": "0.1% – 0.3%",
+            "condition": "63万户 – 67万户",
             "direction": "中性",
             "bias": "中性",
             "dir": "中性",
-            "text": "带内（0.1%–0.3%）→ 影响有限，偏中性/震荡。",
+            "text": "带内（63万户–67万户）→ 影响有限，偏中性/震荡。",
             "level": "3,631 / 3,571",
             "levels": [
               3631,
@@ -5540,11 +5541,11 @@
           {
             "when": "above",
             "label": "高于预期",
-            "condition": "实际 > 0.3%",
+            "condition": "实际 > 67万户",
             "direction": "利空",
             "bias": "利空",
             "dir": "利空",
-            "text": "高于 0.3% → 利空。实际强于预期→美元与利率偏强。",
+            "text": "高于 67万户 → 利空。实际强于预期→美元与利率偏强。",
             "level": "3,571",
             "levels": [
               3571
@@ -5554,138 +5555,6 @@
         "expectedMove": "未校准（样本不足）"
       },
       "nextEvents": [
-        {
-          "date": "2026-12-23",
-          "time": "21:30",
-          "timeLocal": "2026-12-23 21:30",
-          "epoch": 1798032600,
-          "country": "USD",
-          "event": "核心PCE月率",
-          "tier": "S",
-          "tierLabel": "S · 核心",
-          "importance": 3,
-          "forecast": "0.2",
-          "previous": "0.3",
-          "actual": "",
-          "unit": "%",
-          "type": "通胀",
-          "cb": "",
-          "cbDecision": false,
-          "id": "pce_core_mm",
-          "source": "wscn",
-          "read": "美联储最看重的通胀指标。高于预期→降息更远→利空金价；低于预期→利多。月率比年率更重要。",
-          "watch": "看月率及前值修正；同时留意个人支出与PCE年率。",
-          "scenarios": [
-            {
-              "when": "below",
-              "label": "低于预期",
-              "condition": "实际 < 0.1%",
-              "direction": "利多",
-              "bias": "利多",
-              "dir": "利多",
-              "text": "低于 0.1% → 利多。实际弱于预期→降息预期升温。",
-              "level": "3,631",
-              "levels": [
-                3631
-              ]
-            },
-            {
-              "when": "inline",
-              "label": "符合/带内",
-              "condition": "0.1% – 0.3%",
-              "direction": "中性",
-              "bias": "中性",
-              "dir": "中性",
-              "text": "带内（0.1%–0.3%）→ 影响有限，偏中性/震荡。",
-              "level": "3,631 / 3,571",
-              "levels": [
-                3631,
-                3571
-              ]
-            },
-            {
-              "when": "above",
-              "label": "高于预期",
-              "condition": "实际 > 0.3%",
-              "direction": "利空",
-              "bias": "利空",
-              "dir": "利空",
-              "text": "高于 0.3% → 利空。实际强于预期→美元与利率偏强。",
-              "level": "3,571",
-              "levels": [
-                3571
-              ]
-            }
-          ],
-          "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 119
-        },
-        {
-          "date": "2026-12-23",
-          "time": "21:30",
-          "timeLocal": "2026-12-23 21:30",
-          "epoch": 1798032600,
-          "country": "USD",
-          "event": "核心PCE年率",
-          "tier": "A",
-          "tierLabel": "A · 重点",
-          "importance": 3,
-          "forecast": "3.3",
-          "previous": "3.3",
-          "actual": "",
-          "unit": "%",
-          "type": "通胀",
-          "cb": "",
-          "cbDecision": false,
-          "id": "pce_core_yy",
-          "source": "wscn",
-          "read": "核心通胀的年度读数，偏高会强化“高利率更久”，偏低才有利率回落空间。",
-          "watch": "看年率与月率是否同向。",
-          "scenarios": [
-            {
-              "when": "below",
-              "label": "低于预期",
-              "condition": "实际 < 3.2%",
-              "direction": "利多",
-              "bias": "利多",
-              "dir": "利多",
-              "text": "低于 3.2% → 利多。实际弱于预期→降息预期升温。",
-              "level": "3,631",
-              "levels": [
-                3631
-              ]
-            },
-            {
-              "when": "inline",
-              "label": "符合/带内",
-              "condition": "3.2% – 3.4%",
-              "direction": "中性",
-              "bias": "中性",
-              "dir": "中性",
-              "text": "带内（3.2%–3.4%）→ 影响有限，偏中性/震荡。",
-              "level": "3,631 / 3,571",
-              "levels": [
-                3631,
-                3571
-              ]
-            },
-            {
-              "when": "above",
-              "label": "高于预期",
-              "condition": "实际 > 3.4%",
-              "direction": "利空",
-              "bias": "利空",
-              "dir": "利空",
-              "text": "高于 3.4% → 利空。实际强于预期→美元与利率偏强。",
-              "level": "3,571",
-              "levels": [
-                3571
-              ]
-            }
-          ],
-          "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 119
-        },
         {
           "date": "2026-12-24",
           "time": "21:30",
@@ -5709,7 +5578,57 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 86519
+          "countdownSeconds": 86397
+        },
+        {
+          "date": "2026-12-31",
+          "time": "21:30",
+          "timeLocal": "2026-12-31 21:30",
+          "epoch": 1798723800,
+          "country": "USD",
+          "event": "初请失业金",
+          "tier": "A",
+          "tierLabel": "A · 重点",
+          "importance": 3,
+          "forecast": "",
+          "previous": "",
+          "actual": "",
+          "unit": "万人",
+          "type": "就业",
+          "cb": "",
+          "cbDecision": false,
+          "id": "initial_claims",
+          "source": "wscn",
+          "read": "初请高于预期→就业转弱→降息预期前移→利多金价；低于预期（更强就业）→利空金价。",
+          "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
+          "scenarios": [],
+          "expectedMove": "未校准（样本不足）",
+          "countdownSeconds": 691197
+        },
+        {
+          "date": "2027-01-05",
+          "time": "23:00",
+          "timeLocal": "2027-01-05 23:00",
+          "epoch": 1799161200,
+          "country": "USD",
+          "event": "ISM制造业PMI",
+          "tier": "A",
+          "tierLabel": "A · 重点",
+          "importance": 3,
+          "forecast": "",
+          "previous": "55.4",
+          "actual": "",
+          "unit": "",
+          "type": "景气/需求",
+          "cb": "",
+          "cbDecision": false,
+          "id": "ism_mfg",
+          "source": "wscn",
+          "read": "制造业景气高于预期→增长和利率偏强→利空金价；低于荣枯线且走弱→偏多。",
+          "watch": "看新订单与物价支付指数，不只看headline。",
+          "scenarios": [],
+          "expectedMove": "未校准（样本不足）",
+          "countdownSeconds": 1128597
         }
       ],
       "lookbackHours": 120,
@@ -5718,5 +5637,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-23T13:28:04+00:00"
+  "publishedAt": "2026-12-23T13:30:13+00:00"
 }
