@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-24T23:15:07+00:00",
+  "asOf": "2026-12-24T23:45:11+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-24",
-      "fetchedAt": "2026-12-24T23:15:02+00:00",
+      "fetchedAt": "2026-12-24T23:45:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -26,7 +26,7 @@
     "positioning": {
       "status": "ok",
       "asOf": "2026-12-23",
-      "fetchedAt": "2026-12-24T17:15:03+00:00",
+      "fetchedAt": "2026-12-24T23:45:03+00:00",
       "source": "CFTC COT (weekly) + SPDR GLD (daily)",
       "frequency": "weekly+daily",
       "note": "COT 周度、GLD 日度，均有滞后；无公开实时全市场多空仓位。失败保留上次值并标 stale。",
@@ -1080,15 +1080,35 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-24T23:15:03+00:00",
+      "asOf": "2026-12-25T01:45:08",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
-      "items": []
+      "items": [
+        {
+          "timestamp": "2026-12-25T01:45:08",
+          "key": "evt:2026-12-25:01:30:通胀:POST",
+          "severity": "INFO",
+          "category": "EVENT_POST",
+          "message": "Tokyo Core CPI y/y（通胀）刚发布 15 分钟。若价格正在单边急变，先人工确认，不要追单/补仓；事件级暂停需要单独回测验证。",
+          "level": null,
+          "surge": null,
+          "spread": null,
+          "eventWindow": {
+            "date": "2026-12-25",
+            "time": "01:30",
+            "event": "Tokyo Core CPI y/y",
+            "type": "通胀",
+            "importance": 2,
+            "minutesToEvent": -15.1,
+            "phase": "post"
+          }
+        }
+      ]
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-24T23:15:03+00:00",
-      "fetchedAt": "2026-12-24T23:15:03+00:00",
+      "asOf": "2026-12-24T23:45:08+00:00",
+      "fetchedAt": "2026-12-24T23:45:08+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1111,9 +1131,9 @@
           "start": "2026-12-18 00:00",
           "end": "2027-01-16 00:00"
         },
-        "upcomingCount": 41,
+        "upcomingCount": 40,
         "upcomingFeaturedCount": 17,
-        "nextEventAt": "2026-12-25 07:30",
+        "nextEventAt": "2026-12-27 09:30",
         "nextFeaturedEvent": {
           "date": "2026-12-31",
           "time": "21:30",
@@ -2566,7 +2586,7 @@
             "event": "12月东京CPI同比",
             "forecast": "3.1",
             "previous": "2.8",
-            "actual": "",
+            "actual": "3.1",
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:JP111739:1798155000",
@@ -2574,7 +2594,7 @@
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
-            "actualSource": "",
+            "actualSource": "wscn",
             "sourceUrl": "https://wallstreetcn.com/calendar/JP111739/overview",
             "origin": "wscn",
             "ticker": "JP111739",
@@ -2592,7 +2612,7 @@
             "ratingLabel": "B",
             "forecastRaw": "3.1",
             "previousRaw": "2.8",
-            "actualRaw": "",
+            "actualRaw": "3.1",
             "scenarios": [],
             "goldBias": "方向有歧义/待确认",
             "expectedMove": "未校准（样本不足）",
@@ -4647,7 +4667,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-24T23:15:03+00:00",
+      "asOf": "2026-12-24T23:45:08+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
@@ -4795,7 +4815,7 @@
         }
       ],
       "spot": 3636.98999,
-      "spotAt": "2026-12-24T23:14:41Z",
+      "spotAt": "2026-12-24T23:44:41Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "21:30",
@@ -4821,23 +4841,23 @@
         "expectedMove": "未校准（样本不足）"
       },
       "nextAnyEvent": {
-        "date": "2026-12-25",
-        "time": "07:30",
-        "timeLocal": "2026-12-25 07:30",
-        "epoch": 1798155000,
-        "country": "JPY",
-        "event": "12月东京CPI同比",
+        "date": "2026-12-27",
+        "time": "09:30",
+        "timeLocal": "2026-12-27 09:30",
+        "epoch": 1798335000,
+        "country": "CNY",
+        "event": "11月规模以上工业企业利润同比",
         "tier": "B",
         "tierLabel": "B · 关注",
         "importance": 3,
-        "forecast": "3.1",
-        "previous": "2.8",
+        "forecast": "",
+        "previous": "20.1",
         "actual": "",
         "unit": "%",
-        "type": "通胀",
+        "type": "其他",
         "cb": "",
         "cbDecision": false,
-        "id": "wscn_1600208",
+        "id": "wscn_1600216",
         "source": "wscn",
         "read": "这条数据不是金价的主要驱动；只有明显偏离预期时才值得关注，强于预期通常推升美元与利率、压制金价，弱于预期相反。",
         "watch": "看实际值相对预期的偏离幅度与美元/实际利率的反应。",
@@ -4868,7 +4888,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 569697
+          "countdownSeconds": 567892
         },
         {
           "date": "2027-01-05",
@@ -4893,7 +4913,7 @@
           "watch": "看新订单与物价支付指数，不只看headline。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 1007097
+          "countdownSeconds": 1005292
         },
         {
           "date": "2027-01-05",
@@ -4918,7 +4938,7 @@
           "watch": "同时看职位空缺/失业人数比。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 1007097
+          "countdownSeconds": 1005292
         }
       ],
       "lookbackHours": 120,
@@ -4927,5 +4947,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-24T23:15:07+00:00"
+  "publishedAt": "2026-12-24T23:45:11+00:00"
 }
