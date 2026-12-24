@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-24T04:30:12+00:00",
+  "asOf": "2026-12-24T04:45:07+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-23",
-      "fetchedAt": "2026-12-24T04:30:01+00:00",
+      "fetchedAt": "2026-12-24T04:45:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,35 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-24T06:30:07",
+      "asOf": "2026-12-24T04:45:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
-      "items": [
-        {
-          "timestamp": "2026-12-24T06:30:07",
-          "key": "evt:2026-12-24:06:35:政策:T15",
-          "severity": "CRITICAL",
-          "category": "EVENT",
-          "message": "BOJ Gov Ueda Speaks（政策，2026-12-24 06:35 server / 2026-12-24 12:35 北京） 还有 5 分钟。高影响事件前后不要新开篮子/继续加仓；检查层数、浮亏，重仓提前人工处理。",
-          "level": null,
-          "surge": null,
-          "spread": null,
-          "eventWindow": {
-            "date": "2026-12-24",
-            "time": "06:35",
-            "event": "BOJ Gov Ueda Speaks",
-            "type": "政策",
-            "importance": 3,
-            "minutesToEvent": 4.9,
-            "phase": "pre"
-          }
-        }
-      ]
+      "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-24T04:30:08+00:00",
-      "fetchedAt": "2026-12-24T04:30:08+00:00",
+      "asOf": "2026-12-24T04:45:03+00:00",
+      "fetchedAt": "2026-12-24T04:45:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1131,9 +1111,9 @@
           "start": "2026-12-17 00:00",
           "end": "2027-01-15 00:00"
         },
-        "upcomingCount": 41,
+        "upcomingCount": 40,
         "upcomingFeaturedCount": 17,
-        "nextEventAt": "2026-12-24 12:35",
+        "nextEventAt": "2026-12-24 21:30",
         "nextFeaturedEvent": {
           "date": "2026-12-24",
           "time": "21:30",
@@ -2987,11 +2967,11 @@
           },
           {
             "date": "2026-12-24",
-            "time": "12:35",
-            "timeLocal": "2026-12-24 12:35",
-            "timeServer": "06:35",
+            "time": "11:44",
+            "timeLocal": "2026-12-24 11:44",
+            "timeServer": "05:44",
             "dateServer": "2026-12-24",
-            "epoch": 1798086900,
+            "epoch": 1798083840,
             "country": "JPY",
             "importance": 1,
             "type": "政策",
@@ -3003,10 +2983,10 @@
             "actual": "",
             "unit": "",
             "source": "ff",
-            "uid": "ff:JPY:202612232335:BOJ Gov Ueda Speaks",
+            "uid": "ff:JPY:202612232244:BOJ Gov Ueda Speaks",
             "origin": "ff",
             "titleRaw": "BOJ Gov Ueda Speaks",
-            "id": "ff_boj_1798086900",
+            "id": "ff_boj_1798083840",
             "tier": "C",
             "tierLabel": "C · 次要",
             "star": 2,
@@ -5071,7 +5051,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-24T04:30:08+00:00",
+      "asOf": "2026-12-24T04:45:03+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
@@ -5218,8 +5198,8 @@
           "star": 5.0
         }
       ],
-      "spot": 3639.560059,
-      "spotAt": "2026-12-24T04:29:39Z",
+      "spot": 3639.219971,
+      "spotAt": "2026-12-24T04:44:39Z",
       "nextEvent": {
         "date": "2026-12-24",
         "time": "21:30",
@@ -5246,25 +5226,25 @@
       },
       "nextAnyEvent": {
         "date": "2026-12-24",
-        "time": "12:35",
-        "timeLocal": "2026-12-24 12:35",
-        "epoch": 1798086900,
-        "country": "JPY",
-        "event": "BOJ Gov Ueda Speaks",
-        "tier": "C",
-        "tierLabel": "C · 次要",
-        "importance": 1,
+        "time": "21:30",
+        "timeLocal": "2026-12-24 21:30",
+        "epoch": 1798119000,
+        "country": "USD",
+        "event": "初请失业金",
+        "tier": "A",
+        "tierLabel": "A · 重点",
+        "importance": 3,
         "forecast": "",
         "previous": "",
         "actual": "",
-        "unit": "",
-        "type": "政策",
-        "cb": "BOJ",
+        "unit": "万人",
+        "type": "就业",
+        "cb": "",
         "cbDecision": false,
-        "id": "ff_boj_1798086900",
-        "source": "ff",
-        "read": "央行官员讲话/会议纪要：看措辞鹰鸽对利率路径的影响，通常没有可直接量化的阈值，主要影响事件前后的波动。",
-        "watch": "关注是否改变市场对下一次利率决定的定价；不猜方向，等美元与实际利率反应确认。",
+        "id": "initial_claims",
+        "source": "wscn",
+        "read": "初请高于预期→就业转弱→降息预期前移→利多金价；低于预期（更强就业）→利空金价。",
+        "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
         "scenarios": [],
         "expectedMove": "未校准（样本不足）"
       },
@@ -5292,7 +5272,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 32392
+          "countdownSeconds": 31497
         },
         {
           "date": "2026-12-31",
@@ -5317,7 +5297,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 637192
+          "countdownSeconds": 636297
         },
         {
           "date": "2027-01-05",
@@ -5342,7 +5322,7 @@
           "watch": "看新订单与物价支付指数，不只看headline。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 1074592
+          "countdownSeconds": 1073697
         }
       ],
       "lookbackHours": 120,
@@ -5351,5 +5331,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-24T04:30:12+00:00"
+  "publishedAt": "2026-12-24T04:45:07+00:00"
 }
