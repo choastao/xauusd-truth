@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-24T04:15:05+00:00",
+  "asOf": "2026-12-24T04:30:12+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-23",
-      "fetchedAt": "2026-12-24T04:15:01+00:00",
+      "fetchedAt": "2026-12-24T04:30:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -25,8 +25,8 @@
     },
     "positioning": {
       "status": "ok",
-      "asOf": "2026-12-22",
-      "fetchedAt": "2026-12-23T22:15:02+00:00",
+      "asOf": "2026-12-23",
+      "fetchedAt": "2026-12-24T04:30:03+00:00",
       "source": "CFTC COT (weekly) + SPDR GLD (daily)",
       "frequency": "weekly+daily",
       "note": "COT 周度、GLD 日度，均有滞后；无公开实时全市场多空仓位。失败保留上次值并标 stale。",
@@ -37,7 +37,7 @@
           "frequency": "weekly",
           "source": "CFTC Disaggregated Futures Only (72hh-3qpy), contract 088691",
           "sourceUrl": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json",
-          "lagDays": 2,
+          "lagDays": 3,
           "lagNote": "COT 为周度数据（通常周二持仓、周五 15:30 ET 发布），约 3 天滞后；仅作拥挤度/背景，不是实时仓位。",
           "data": {
             "latest": {
@@ -951,23 +951,33 @@
         },
         "gld": {
           "status": "ok",
-          "asOf": "2026-12-22",
+          "asOf": "2026-12-23",
           "frequency": "daily",
           "source": "World Gold Trust Services, SPDR Gold Shares historical data",
           "sourceUrl": "https://gateway.pipeworx.io/v1/tools/gld_holdings",
           "lagNote": "GLD 持仓为赞助商每交易日披露（通常在下一交易日早晨更新），日频、非实时；仅作配置资金背景。",
           "data": {
             "latest": {
-              "date": "2026-12-22",
-              "tonnes": 1037.78,
-              "ounces": 33365680,
-              "nav_per_share": 330.4241,
-              "closing_price": 329.68,
-              "premium_discount": 0.0258,
-              "share_volume": 6386198,
-              "total_nav_usd": 120340475174
+              "date": "2026-12-23",
+              "tonnes": 1036.93,
+              "ounces": 33338203,
+              "nav_per_share": 328.0523,
+              "closing_price": 331.31,
+              "premium_discount": -0.1802,
+              "share_volume": 5253862,
+              "total_nav_usd": 119378247304
             },
             "rows": [
+              {
+                "date": "2026-12-23",
+                "tonnes": 1036.93,
+                "ounces": 33338203,
+                "nav_per_share": 328.0523,
+                "closing_price": 331.31,
+                "premium_discount": -0.1802,
+                "share_volume": 5253862,
+                "total_nav_usd": 119378247304
+              },
               {
                 "date": "2026-12-22",
                 "tonnes": 1037.78,
@@ -1057,21 +1067,11 @@
                 "premium_discount": -0.057,
                 "share_volume": 11060493,
                 "total_nav_usd": 124437745581
-              },
-              {
-                "date": "2026-12-09",
-                "tonnes": 1034.43,
-                "ounces": 33258067,
-                "nav_per_share": 347.3146,
-                "closing_price": 352.71,
-                "premium_discount": 0.134,
-                "share_volume": 13710944,
-                "total_nav_usd": 126040485201
               }
             ],
-            "tonnesChangeOverWindow": 3.35,
-            "windowNote": "Tonnes at 2026-12-22 minus tonnes at 2026-12-09; negative means net redemptions.",
-            "latestDatePublished": "2026-12-22",
+            "tonnesChangeOverWindow": 2.5,
+            "windowNote": "Tonnes at 2026-12-23 minus tonnes at 2026-12-10; negative means net redemptions.",
+            "latestDatePublished": "2026-12-23",
             "firstDatePublished": "2004-11-18"
           }
         },
@@ -1080,15 +1080,35 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-24T04:15:02+00:00",
+      "asOf": "2026-12-24T06:30:07",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
-      "items": []
+      "items": [
+        {
+          "timestamp": "2026-12-24T06:30:07",
+          "key": "evt:2026-12-24:06:35:政策:T15",
+          "severity": "CRITICAL",
+          "category": "EVENT",
+          "message": "BOJ Gov Ueda Speaks（政策，2026-12-24 06:35 server / 2026-12-24 12:35 北京） 还有 5 分钟。高影响事件前后不要新开篮子/继续加仓；检查层数、浮亏，重仓提前人工处理。",
+          "level": null,
+          "surge": null,
+          "spread": null,
+          "eventWindow": {
+            "date": "2026-12-24",
+            "time": "06:35",
+            "event": "BOJ Gov Ueda Speaks",
+            "type": "政策",
+            "importance": 3,
+            "minutesToEvent": 4.9,
+            "phase": "pre"
+          }
+        }
+      ]
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-24T04:15:02+00:00",
-      "fetchedAt": "2026-12-24T04:15:02+00:00",
+      "asOf": "2026-12-24T04:30:08+00:00",
+      "fetchedAt": "2026-12-24T04:30:08+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -5051,7 +5071,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-24T04:15:02+00:00",
+      "asOf": "2026-12-24T04:30:08+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
@@ -5198,8 +5218,8 @@
           "star": 5.0
         }
       ],
-      "spot": 3634.879883,
-      "spotAt": "2026-12-24T04:14:39Z",
+      "spot": 3639.560059,
+      "spotAt": "2026-12-24T04:29:39Z",
       "nextEvent": {
         "date": "2026-12-24",
         "time": "21:30",
@@ -5272,7 +5292,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 33298
+          "countdownSeconds": 32392
         },
         {
           "date": "2026-12-31",
@@ -5297,7 +5317,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 638098
+          "countdownSeconds": 637192
         },
         {
           "date": "2027-01-05",
@@ -5322,7 +5342,7 @@
           "watch": "看新订单与物价支付指数，不只看headline。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 1075498
+          "countdownSeconds": 1074592
         }
       ],
       "lookbackHours": 120,
@@ -5331,5 +5351,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-24T04:15:06+00:00"
+  "publishedAt": "2026-12-24T04:30:12+00:00"
 }
