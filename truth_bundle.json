@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-25T00:15:06+00:00",
+  "asOf": "2026-12-25T00:45:05+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-24",
-      "fetchedAt": "2026-12-25T00:15:01+00:00",
+      "fetchedAt": "2026-12-25T00:45:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-25T00:15:02+00:00",
+      "asOf": "2026-12-25T00:45:02+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-25T00:15:02+00:00",
-      "fetchedAt": "2026-12-25T00:15:02+00:00",
+      "asOf": "2026-12-25T00:45:02+00:00",
+      "fetchedAt": "2026-12-25T00:45:02+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1129,7 +1129,7 @@
           "ff": 3,
           "wscnOk": true,
           "counts": {
-            "wscnTotal": 463,
+            "wscnTotal": 464,
             "wscnKept": 57,
             "ffKept": 3
           }
@@ -3859,16 +3859,16 @@
             "cb": "",
             "cbDecision": false,
             "event": "非农就业人数",
-            "forecast": "7.5",
-            "previous": "-0.6",
+            "forecast": "6.0",
+            "previous": "",
             "actual": "",
             "unit": "万人",
             "source": "wscn",
             "uid": "wscn:US121058:1799415000",
-            "titleRaw": "非农就业人口变动(万人)",
-            "rawImportance": 3,
+            "titleRaw": "12月非农就业人口变动(万人)",
+            "rawImportance": 4,
             "revised": "",
-            "forecastSource": "wscn",
+            "forecastSource": "static-fallback",
             "actualSource": "",
             "sourceUrl": "https://wallstreetcn.com/calendar/US121058/overview",
             "origin": "wscn",
@@ -3885,18 +3885,18 @@
             "watch": "先看前两个月修正，再看失业率和平均时薪。",
             "scoreEligible": true,
             "ratingLabel": "S",
-            "forecastRaw": "7.5",
-            "previousRaw": "-0.6",
+            "forecastRaw": "",
+            "previousRaw": "",
             "actualRaw": "",
             "scenarios": [
               {
                 "when": "below",
                 "label": "低于预期",
-                "condition": "实际 < 2.5万人",
+                "condition": "实际 < 1万人",
                 "direction": "利多",
                 "bias": "利多",
                 "dir": "利多",
-                "text": "低于 2.5万人 → 利多。实际弱于预期→降息预期升温。",
+                "text": "低于 1万人 → 利多。实际弱于预期→降息预期升温。",
                 "level": "3,656",
                 "levels": [
                   3656
@@ -3905,11 +3905,11 @@
               {
                 "when": "inline",
                 "label": "符合/带内",
-                "condition": "2.5万人 – 12.5万人",
+                "condition": "1万人 – 11万人",
                 "direction": "中性",
                 "bias": "中性",
                 "dir": "中性",
-                "text": "带内（2.5万人–12.5万人）→ 影响有限，偏中性/震荡。",
+                "text": "带内（1万人–11万人）→ 影响有限，偏中性/震荡。",
                 "level": "3,656 / 3,631",
                 "levels": [
                   3656,
@@ -3919,11 +3919,11 @@
               {
                 "when": "above",
                 "label": "高于预期",
-                "condition": "实际 > 12.5万人",
+                "condition": "实际 > 11万人",
                 "direction": "利空",
                 "bias": "利空",
                 "dir": "利空",
-                "text": "高于 12.5万人 → 利空。实际强于预期→美元与利率偏强。",
+                "text": "高于 11万人 → 利空。实际强于预期→美元与利率偏强。",
                 "level": "3,631",
                 "levels": [
                   3631
@@ -4278,13 +4278,13 @@
             "cbDecision": false,
             "event": "CPI年率",
             "forecast": "",
-            "previous": "3.7",
+            "previous": "",
             "actual": "",
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US111017:1799847000",
-            "titleRaw": "CPI同比",
-            "rawImportance": 3,
+            "titleRaw": "12月CPI同比",
+            "rawImportance": 4,
             "revised": "",
             "forecastSource": "wscn",
             "actualSource": "",
@@ -4304,7 +4304,7 @@
             "scoreEligible": true,
             "ratingLabel": "A",
             "forecastRaw": "",
-            "previousRaw": "3.7",
+            "previousRaw": "",
             "actualRaw": "",
             "scenarios": [],
             "goldBias": "高于预期→利空金价",
@@ -4893,7 +4893,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-25T00:15:02+00:00",
+      "asOf": "2026-12-25T00:45:02+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
@@ -5041,7 +5041,7 @@
         }
       ],
       "spot": 3636.98999,
-      "spotAt": "2026-12-25T00:14:41Z",
+      "spotAt": "2026-12-25T00:44:41Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "21:30",
@@ -5196,7 +5196,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 566098
+          "countdownSeconds": 564298
         },
         {
           "date": "2027-01-05",
@@ -5262,7 +5262,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 1003498
+          "countdownSeconds": 1001698
         },
         {
           "date": "2027-01-05",
@@ -5328,7 +5328,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 1003498
+          "countdownSeconds": 1001698
         }
       ],
       "lookbackHours": 120,
@@ -5337,5 +5337,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-25T00:15:07+00:00"
+  "publishedAt": "2026-12-25T00:45:05+00:00"
 }
