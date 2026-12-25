@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-25T15:45:07+00:00",
+  "asOf": "2026-12-25T16:15:06+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-24",
-      "fetchedAt": "2026-12-25T15:45:01+00:00",
+      "fetchedAt": "2026-12-25T16:15:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-25T15:45:03+00:00",
+      "asOf": "2026-12-25T16:15:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-25T15:45:03+00:00",
-      "fetchedAt": "2026-12-25T15:45:03+00:00",
+      "asOf": "2026-12-25T16:15:03+00:00",
+      "fetchedAt": "2026-12-25T16:15:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1108,8 +1108,8 @@
         ],
         "errors": [],
         "window": {
-          "start": "2026-12-18 00:00",
-          "end": "2027-01-16 00:00"
+          "start": "2026-12-19 00:00",
+          "end": "2027-01-17 00:00"
         },
         "upcomingCount": 40,
         "upcomingFeaturedCount": 17,
@@ -1125,287 +1125,16 @@
           "unit": "万人"
         },
         "sources": {
-          "wscn": 57,
+          "wscn": 54,
           "ff": 3,
           "wscnOk": true,
           "counts": {
-            "wscnTotal": 492,
-            "wscnKept": 57,
+            "wscnTotal": 450,
+            "wscnKept": 54,
             "ffKept": 3
           }
         },
         "items": [
-          {
-            "date": "2026-12-18",
-            "time": "23:00",
-            "timeLocal": "2026-12-18 23:00",
-            "timeServer": "17:00",
-            "dateServer": "2026-12-18",
-            "epoch": 1797606000,
-            "country": "USD",
-            "importance": 3,
-            "type": "通胀",
-            "cb": "",
-            "cbDecision": false,
-            "event": "密歇根1年通胀预期",
-            "forecast": "3.4",
-            "previous": "3.5",
-            "actual": "3.5",
-            "unit": "%",
-            "source": "wscn",
-            "uid": "wscn:US111024:1797606000",
-            "titleRaw": "12月密歇根大学1年通胀预期终值",
-            "rawImportance": 1,
-            "revised": "",
-            "forecastSource": "wscn",
-            "actualSource": "wscn",
-            "sourceUrl": "https://wallstreetcn.com/calendar/US111024/overview",
-            "origin": "wscn",
-            "ticker": "US111024",
-            "observationDate": "2026-12-01",
-            "period": "月",
-            "id": "umich_1y",
-            "tier": "A",
-            "tierLabel": "A · 重点",
-            "star": 4,
-            "higher": "neutral",
-            "threshold": 0.1,
-            "read": "通胀预期上行：若市场交易“加息预期”则利空金价，若交易“通胀对冲”则偏多，方向看当时美元和实际利率的反应确认。",
-            "watch": "看与初值的差异以及5年期是否同步。",
-            "scoreEligible": false,
-            "ratingLabel": "A",
-            "forecastRaw": "3.4",
-            "previousRaw": "3.5",
-            "actualRaw": "3.5",
-            "scenarios": [
-              {
-                "when": "below",
-                "label": "低于预期",
-                "condition": "实际 < 3.3%",
-                "direction": "待确认",
-                "bias": "待确认",
-                "dir": "待确认",
-                "text": "低于 3.3% → 待确认。方向取决于市场当时交易“加息预期”还是“通胀对冲”，看美元与实际利率反应。",
-                "level": "3,656 / 3,631",
-                "levels": [
-                  3656,
-                  3631
-                ]
-              },
-              {
-                "when": "inline",
-                "label": "符合/带内",
-                "condition": "3.3% – 3.5%",
-                "direction": "中性",
-                "bias": "中性",
-                "dir": "中性",
-                "text": "带内（3.3%–3.5%）→ 影响有限，偏中性/震荡。",
-                "level": "3,656 / 3,631",
-                "levels": [
-                  3656,
-                  3631
-                ]
-              },
-              {
-                "when": "above",
-                "label": "高于预期",
-                "condition": "实际 > 3.5%",
-                "direction": "待确认",
-                "bias": "待确认",
-                "dir": "待确认",
-                "text": "高于 3.5% → 待确认。方向取决于市场当时交易“加息预期”还是“通胀对冲”，看美元与实际利率反应。",
-                "level": "3,656 / 3,631",
-                "levels": [
-                  3656,
-                  3631
-                ]
-              }
-            ],
-            "goldBias": "方向有歧义/待确认",
-            "expectedMove": "未校准（样本不足）",
-            "confidence": "规则推演/未校准",
-            "confidenceNote": "规则推演/未校准"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "23:00",
-            "timeLocal": "2026-12-18 23:00",
-            "timeServer": "17:00",
-            "dateServer": "2026-12-18",
-            "epoch": 1797606000,
-            "country": "USD",
-            "importance": 3,
-            "type": "通胀",
-            "cb": "",
-            "cbDecision": false,
-            "event": "密歇根5年通胀预期",
-            "forecast": "3.2",
-            "previous": "3.2",
-            "actual": "3.2",
-            "unit": "%",
-            "source": "wscn",
-            "uid": "wscn:US111025:1797606000",
-            "titleRaw": "12月密歇根大学5年通胀预期终值",
-            "rawImportance": 1,
-            "revised": "",
-            "forecastSource": "wscn",
-            "actualSource": "wscn",
-            "sourceUrl": "https://wallstreetcn.com/calendar/US111025/overview",
-            "origin": "wscn",
-            "ticker": "US111025",
-            "observationDate": "2026-12-01",
-            "period": "月",
-            "id": "umich_5y",
-            "tier": "A",
-            "tierLabel": "A · 重点",
-            "star": 4,
-            "higher": "neutral",
-            "threshold": 0.1,
-            "read": "长期通胀预期是“锚”：明显上行会推高长端利率预期，通常压制金价；持续下行则给降息留空间。短线方向仍需看美元与实际利率确认。",
-            "watch": "看是否偏离3.2–3.3%的锚定区间。",
-            "scoreEligible": false,
-            "ratingLabel": "A",
-            "forecastRaw": "3.2",
-            "previousRaw": "3.2",
-            "actualRaw": "3.2",
-            "scenarios": [
-              {
-                "when": "below",
-                "label": "低于预期",
-                "condition": "实际 < 3.1%",
-                "direction": "待确认",
-                "bias": "待确认",
-                "dir": "待确认",
-                "text": "低于 3.1% → 待确认。方向取决于市场当时交易“加息预期”还是“通胀对冲”，看美元与实际利率反应。",
-                "level": "3,656 / 3,631",
-                "levels": [
-                  3656,
-                  3631
-                ]
-              },
-              {
-                "when": "inline",
-                "label": "符合/带内",
-                "condition": "3.1% – 3.3%",
-                "direction": "中性",
-                "bias": "中性",
-                "dir": "中性",
-                "text": "带内（3.1%–3.3%）→ 影响有限，偏中性/震荡。",
-                "level": "3,656 / 3,631",
-                "levels": [
-                  3656,
-                  3631
-                ]
-              },
-              {
-                "when": "above",
-                "label": "高于预期",
-                "condition": "实际 > 3.3%",
-                "direction": "待确认",
-                "bias": "待确认",
-                "dir": "待确认",
-                "text": "高于 3.3% → 待确认。方向取决于市场当时交易“加息预期”还是“通胀对冲”，看美元与实际利率反应。",
-                "level": "3,656 / 3,631",
-                "levels": [
-                  3656,
-                  3631
-                ]
-              }
-            ],
-            "goldBias": "方向有歧义/待确认",
-            "expectedMove": "未校准（样本不足）",
-            "confidence": "规则推演/未校准",
-            "confidenceNote": "规则推演/未校准"
-          },
-          {
-            "date": "2026-12-18",
-            "time": "23:00",
-            "timeLocal": "2026-12-18 23:00",
-            "timeServer": "17:00",
-            "dateServer": "2026-12-18",
-            "epoch": 1797606000,
-            "country": "USD",
-            "importance": 2,
-            "type": "景气/需求",
-            "cb": "",
-            "cbDecision": false,
-            "event": "密歇根消费者信心",
-            "forecast": "55.8",
-            "previous": "55.7",
-            "actual": "56.4",
-            "unit": "",
-            "source": "wscn",
-            "uid": "wscn:US151149:1797606000",
-            "titleRaw": "12月密歇根大学消费者信心指数终值",
-            "rawImportance": 2,
-            "revised": "",
-            "forecastSource": "wscn",
-            "actualSource": "wscn",
-            "sourceUrl": "https://wallstreetcn.com/calendar/US151149/overview",
-            "origin": "wscn",
-            "ticker": "US151149",
-            "observationDate": "2026-12-01",
-            "period": "月",
-            "id": "umich_sentiment",
-            "tier": "B",
-            "tierLabel": "B · 关注",
-            "star": 3,
-            "higher": "bearish",
-            "threshold": 1.0,
-            "read": "信心回升是“软着陆”组合，通常利空金价；信心弱而通胀预期高（滞胀）才最利多。",
-            "watch": "同批看1年和5年通胀预期。",
-            "scoreEligible": true,
-            "ratingLabel": "B",
-            "forecastRaw": "55.8",
-            "previousRaw": "55.7",
-            "actualRaw": "56.4",
-            "scenarios": [
-              {
-                "when": "below",
-                "label": "低于预期",
-                "condition": "实际 < 54.8",
-                "direction": "利多",
-                "bias": "利多",
-                "dir": "利多",
-                "text": "低于 54.8 → 利多。实际弱于预期→降息预期升温。",
-                "level": "3,656",
-                "levels": [
-                  3656
-                ]
-              },
-              {
-                "when": "inline",
-                "label": "符合/带内",
-                "condition": "54.8 – 56.8",
-                "direction": "中性",
-                "bias": "中性",
-                "dir": "中性",
-                "text": "带内（54.8–56.8）→ 影响有限，偏中性/震荡。",
-                "level": "3,656 / 3,631",
-                "levels": [
-                  3656,
-                  3631
-                ]
-              },
-              {
-                "when": "above",
-                "label": "高于预期",
-                "condition": "实际 > 56.8",
-                "direction": "利空",
-                "bias": "利空",
-                "dir": "利空",
-                "text": "高于 56.8 → 利空。实际强于预期→美元与利率偏强。",
-                "level": "3,631",
-                "levels": [
-                  3631
-                ]
-              }
-            ],
-            "goldBias": "高于预期→利空金价",
-            "expectedMove": "未校准（样本不足）",
-            "confidence": "规则推演/未校准",
-            "confidenceNote": "规则推演/未校准"
-          },
           {
             "date": "2026-12-21",
             "time": "09:00",
@@ -4934,7 +4663,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-25T15:45:03+00:00",
+      "asOf": "2026-12-25T16:15:03+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
@@ -5096,7 +4825,7 @@
         }
       ],
       "spot": 3636.98999,
-      "spotAt": "2026-12-25T15:44:42Z",
+      "spotAt": "2026-12-25T16:14:42Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "21:30",
@@ -5251,7 +4980,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 510297
+          "countdownSeconds": 508497
         },
         {
           "date": "2027-01-05",
@@ -5317,7 +5046,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 947697
+          "countdownSeconds": 945897
         },
         {
           "date": "2027-01-05",
@@ -5383,7 +5112,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 947697
+          "countdownSeconds": 945897
         }
       ],
       "lookbackHours": 120,
@@ -5392,5 +5121,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-25T15:45:07+00:00"
+  "publishedAt": "2026-12-25T16:15:06+00:00"
 }
