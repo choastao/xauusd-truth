@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-25T01:45:06+00:00",
+  "asOf": "2026-12-25T02:15:06+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-24",
-      "fetchedAt": "2026-12-25T01:45:01+00:00",
+      "fetchedAt": "2026-12-25T02:15:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-25T01:45:03+00:00",
+      "asOf": "2026-12-25T02:15:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-25T01:45:03+00:00",
-      "fetchedAt": "2026-12-25T01:45:03+00:00",
+      "asOf": "2026-12-25T02:15:03+00:00",
+      "fetchedAt": "2026-12-25T02:15:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1129,7 +1129,7 @@
           "ff": 3,
           "wscnOk": true,
           "counts": {
-            "wscnTotal": 468,
+            "wscnTotal": 484,
             "wscnKept": 57,
             "ffKept": 3
           }
@@ -1985,9 +1985,9 @@
             "cb": "",
             "cbDecision": false,
             "event": "初请失业金",
-            "forecast": "",
-            "previous": "",
-            "actual": "",
+            "forecast": "19",
+            "previous": "18.1",
+            "actual": "18.1",
             "unit": "万人",
             "source": "wscn",
             "uid": "wscn:US121055:1798032600",
@@ -1995,7 +1995,7 @@
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
-            "actualSource": "",
+            "actualSource": "wscn",
             "sourceUrl": "https://wallstreetcn.com/calendar/US121055/overview",
             "origin": "wscn",
             "ticker": "US121055",
@@ -2011,10 +2011,51 @@
             "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
             "scoreEligible": true,
             "ratingLabel": "A",
-            "forecastRaw": "",
-            "previousRaw": "",
-            "actualRaw": "",
-            "scenarios": [],
+            "forecastRaw": "19",
+            "previousRaw": "18.1",
+            "actualRaw": "18.1",
+            "scenarios": [
+              {
+                "when": "below",
+                "label": "低于预期",
+                "condition": "实际 < 18万人",
+                "direction": "利空",
+                "bias": "利空",
+                "dir": "利空",
+                "text": "低于 18万人 → 利空。实际弱于预期→该指标走弱对金价偏空。",
+                "level": "3,631",
+                "levels": [
+                  3631
+                ]
+              },
+              {
+                "when": "inline",
+                "label": "符合/带内",
+                "condition": "18万人 – 20万人",
+                "direction": "中性",
+                "bias": "中性",
+                "dir": "中性",
+                "text": "带内（18万人–20万人）→ 影响有限，偏中性/震荡。",
+                "level": "3,656 / 3,631",
+                "levels": [
+                  3656,
+                  3631
+                ]
+              },
+              {
+                "when": "above",
+                "label": "高于预期",
+                "condition": "实际 > 20万人",
+                "direction": "利多",
+                "bias": "利多",
+                "dir": "利多",
+                "text": "高于 20万人 → 利多。实际强于预期→该指标走强对金价偏多。",
+                "level": "3,656",
+                "levels": [
+                  3656
+                ]
+              }
+            ],
             "goldBias": "高于预期→利多金价",
             "expectedMove": "未校准（样本不足）",
             "confidence": "规则推演/未校准",
@@ -2301,8 +2342,8 @@
             "cbDecision": false,
             "event": "续请失业金",
             "forecast": "",
-            "previous": "",
-            "actual": "",
+            "previous": "168.3",
+            "actual": "165.2",
             "unit": "万人",
             "source": "wscn",
             "uid": "wscn:US121056:1798032600",
@@ -2310,7 +2351,7 @@
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
-            "actualSource": "",
+            "actualSource": "wscn",
             "sourceUrl": "https://wallstreetcn.com/calendar/US121056/overview",
             "origin": "wscn",
             "ticker": "US121056",
@@ -2327,8 +2368,8 @@
             "scoreEligible": true,
             "ratingLabel": "B",
             "forecastRaw": "",
-            "previousRaw": "",
-            "actualRaw": "",
+            "previousRaw": "168.3",
+            "actualRaw": "165.2",
             "scenarios": [],
             "goldBias": "高于预期→利多金价",
             "expectedMove": "未校准（样本不足）",
@@ -4893,12 +4934,12 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-25T01:45:03+00:00",
+      "asOf": "2026-12-25T02:15:03+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
       "headline": "明显偏多（强） · 置信度中高",
-      "why": "最近 5 个交易日已自动核对 9 条可计分数据。主要拖累：核心PCE年率 3.41%（预期 3.3%，利空）；PCE年率 3.8%（预期 3.7%，利空）。主要支撑：新屋销售 56.2万户（预期 65万户，利多）；核心资本品订单 -1.5%（预期 0.7%，利多）。",
+      "why": "最近 5 个交易日已自动核对 10 条可计分数据。主要拖累：核心PCE年率 3.41%（预期 3.3%，利空）；初请失业金 18.1万人（预期 19万人，利空）。主要支撑：新屋销售 56.2万户（预期 65万户，利多）；核心资本品订单 -1.5%（预期 0.7%，利多）。",
       "how": "以回调支撑、不追多为主。下一场重点：12/31 21:30 初请失业金（预期 19万人）。实际 < 18万人→利空；18万人 – 20万人→中性；实际 > 20万人→利多。关注位：上方 3,656 / 下方 3,631。",
       "action": "以回调支撑、不追多为主。",
       "levels": {
@@ -4910,8 +4951,8 @@
         ]
       },
       "invalidate": "若金价跌破 3,631，或后续核心数据明显强于预期，则当前“明显偏多”判断作废/降级。",
-      "score": 18.5,
-      "scoredCount": 9,
+      "score": 17.5,
+      "scoredCount": 10,
       "evidence": [
         {
           "event": "新屋销售",
@@ -4984,6 +5025,20 @@
           "star": 4.0
         },
         {
+          "event": "初请失业金",
+          "date": "2026-12-23",
+          "time": "21:30",
+          "actual": 18.1,
+          "forecast": 19.0,
+          "unit": "万人",
+          "deviation": -0.9,
+          "level": "噪音区",
+          "direction": "利空",
+          "score": -1.0,
+          "tier": "A",
+          "star": 4.0
+        },
+        {
           "event": "PCE年率",
           "date": "2026-12-23",
           "time": "21:30",
@@ -5041,7 +5096,7 @@
         }
       ],
       "spot": 3636.98999,
-      "spotAt": "2026-12-25T01:44:41Z",
+      "spotAt": "2026-12-25T02:14:41Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "21:30",
@@ -5196,7 +5251,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 560697
+          "countdownSeconds": 558897
         },
         {
           "date": "2027-01-05",
@@ -5262,7 +5317,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 998097
+          "countdownSeconds": 996297
         },
         {
           "date": "2027-01-05",
@@ -5328,7 +5383,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 998097
+          "countdownSeconds": 996297
         }
       ],
       "lookbackHours": 120,
@@ -5337,5 +5392,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-25T01:45:06+00:00"
+  "publishedAt": "2026-12-25T02:15:06+00:00"
 }
