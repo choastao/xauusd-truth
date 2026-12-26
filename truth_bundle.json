@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-26T07:15:10+00:00",
+  "asOf": "2026-12-26T07:30:26+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-24",
-      "fetchedAt": "2026-12-26T07:15:01+00:00",
+      "fetchedAt": "2026-12-26T07:30:02+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -26,7 +26,7 @@
     "positioning": {
       "status": "ok",
       "asOf": "2026-12-24",
-      "fetchedAt": "2026-12-26T01:15:03+00:00",
+      "fetchedAt": "2026-12-26T07:30:03+00:00",
       "source": "CFTC COT (weekly) + SPDR GLD (daily)",
       "frequency": "weekly+daily",
       "note": "COT 周度、GLD 日度，均有滞后；无公开实时全市场多空仓位。失败保留上次值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-26T07:15:03+00:00",
+      "asOf": "2026-12-26T07:30:07+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-26T07:15:03+00:00",
-      "fetchedAt": "2026-12-26T07:15:03+00:00",
+      "asOf": "2026-12-26T07:30:07+00:00",
+      "fetchedAt": "2026-12-26T07:30:07+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -4663,7 +4663,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-26T07:15:03+00:00",
+      "asOf": "2026-12-26T07:30:07+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
@@ -4825,7 +4825,7 @@
         }
       ],
       "spot": 3636.98999,
-      "spotAt": "2026-12-26T07:14:43Z",
+      "spotAt": "2026-12-26T07:29:43Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "21:30",
@@ -4980,7 +4980,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 454497
+          "countdownSeconds": 453593
         },
         {
           "date": "2027-01-05",
@@ -5046,7 +5046,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 891897
+          "countdownSeconds": 890993
         },
         {
           "date": "2027-01-05",
@@ -5112,7 +5112,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 891897
+          "countdownSeconds": 890993
         }
       ],
       "lookbackHours": 120,
@@ -5121,5 +5121,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-26T07:15:10+00:00"
+  "publishedAt": "2026-12-26T07:30:26+00:00"
 }
