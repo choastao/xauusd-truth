@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-27T01:15:06+00:00",
+  "asOf": "2026-12-27T01:45:05+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-24",
-      "fetchedAt": "2026-12-27T01:15:01+00:00",
+      "fetchedAt": "2026-12-27T01:45:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-27T01:15:03+00:00",
+      "asOf": "2026-12-27T01:45:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-27T01:15:03+00:00",
-      "fetchedAt": "2026-12-27T01:15:03+00:00",
+      "asOf": "2026-12-27T01:45:03+00:00",
+      "fetchedAt": "2026-12-27T01:45:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1111,9 +1111,9 @@
           "start": "2026-12-20 00:00",
           "end": "2027-01-18 00:00"
         },
-        "upcomingCount": 40,
+        "upcomingCount": 39,
         "upcomingFeaturedCount": 17,
-        "nextEventAt": "2026-12-27 09:30",
+        "nextEventAt": "2026-12-30 22:45",
         "nextFeaturedEvent": {
           "date": "2026-12-31",
           "time": "21:30",
@@ -2384,7 +2384,7 @@
             "event": "11月规模以上工业企业利润同比",
             "forecast": "",
             "previous": "20.1",
-            "actual": "",
+            "actual": "4.9",
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:CN141328:1798335000",
@@ -2392,7 +2392,7 @@
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
-            "actualSource": "",
+            "actualSource": "wscn",
             "sourceUrl": "https://wallstreetcn.com/calendar/CN141328/overview",
             "origin": "wscn",
             "ticker": "CN141328",
@@ -2410,7 +2410,7 @@
             "ratingLabel": "B",
             "forecastRaw": "",
             "previousRaw": "20.1",
-            "actualRaw": "",
+            "actualRaw": "4.9",
             "scenarios": [],
             "goldBias": "方向有歧义/待确认",
             "expectedMove": "未校准（样本不足）",
@@ -4663,7 +4663,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-27T01:15:03+00:00",
+      "asOf": "2026-12-27T01:45:03+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
@@ -4825,7 +4825,7 @@
         }
       ],
       "spot": 3636.98999,
-      "spotAt": "2026-12-27T01:14:45Z",
+      "spotAt": "2026-12-27T01:44:45Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "21:30",
@@ -4892,27 +4892,68 @@
         "expectedMove": "未校准（样本不足）"
       },
       "nextAnyEvent": {
-        "date": "2026-12-27",
-        "time": "09:30",
-        "timeLocal": "2026-12-27 09:30",
-        "epoch": 1798335000,
-        "country": "CNY",
-        "event": "11月规模以上工业企业利润同比",
-        "tier": "B",
-        "tierLabel": "B · 关注",
-        "importance": 3,
-        "forecast": "",
-        "previous": "20.1",
+        "date": "2026-12-30",
+        "time": "22:45",
+        "timeLocal": "2026-12-30 22:45",
+        "epoch": 1798641900,
+        "country": "USD",
+        "event": "芝加哥PMI",
+        "tier": "C",
+        "tierLabel": "C · 次要",
+        "importance": 2,
+        "forecast": "56",
+        "previous": "57.4",
         "actual": "",
-        "unit": "%",
-        "type": "其他",
+        "unit": "",
+        "type": "景气/需求",
         "cb": "",
         "cbDecision": false,
-        "id": "wscn_1600216",
+        "id": "chicago_pmi",
         "source": "wscn",
-        "read": "这条数据不是金价的主要驱动；只有明显偏离预期时才值得关注，强于预期通常推升美元与利率、压制金价，弱于预期相反。",
-        "watch": "看实际值相对预期的偏离幅度与美元/实际利率的反应。",
-        "scenarios": [],
+        "read": "区域制造业景气，权重较低；只有大幅偏离才会影响金价。",
+        "watch": "荣枯线50与是否明显超预期。",
+        "scenarios": [
+          {
+            "when": "below",
+            "label": "低于预期",
+            "condition": "实际 < 53",
+            "direction": "利多",
+            "bias": "利多",
+            "dir": "利多",
+            "text": "低于 53 → 利多。实际弱于预期→降息预期升温。",
+            "level": "3,656",
+            "levels": [
+              3656
+            ]
+          },
+          {
+            "when": "inline",
+            "label": "符合/带内",
+            "condition": "53 – 59",
+            "direction": "中性",
+            "bias": "中性",
+            "dir": "中性",
+            "text": "带内（53–59）→ 影响有限，偏中性/震荡。",
+            "level": "3,656 / 3,631",
+            "levels": [
+              3656,
+              3631
+            ]
+          },
+          {
+            "when": "above",
+            "label": "高于预期",
+            "condition": "实际 > 59",
+            "direction": "利空",
+            "bias": "利空",
+            "dir": "利空",
+            "text": "高于 59 → 利空。实际强于预期→美元与利率偏强。",
+            "level": "3,631",
+            "levels": [
+              3631
+            ]
+          }
+        ],
         "expectedMove": "未校准（样本不足）"
       },
       "nextEvents": [
@@ -4980,7 +5021,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 389697
+          "countdownSeconds": 387897
         },
         {
           "date": "2027-01-05",
@@ -5046,7 +5087,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 827097
+          "countdownSeconds": 825297
         },
         {
           "date": "2027-01-05",
@@ -5112,7 +5153,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 827097
+          "countdownSeconds": 825297
         }
       ],
       "lookbackHours": 120,
@@ -5121,5 +5162,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-27T01:15:06+00:00"
+  "publishedAt": "2026-12-27T01:45:05+00:00"
 }
