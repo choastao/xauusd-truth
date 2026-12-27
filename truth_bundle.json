@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-27T05:30:06+00:00",
+  "asOf": "2026-12-27T05:45:11+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-24",
-      "fetchedAt": "2026-12-27T05:30:01+00:00",
+      "fetchedAt": "2026-12-27T05:45:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-27T05:30:02+00:00",
+      "asOf": "2026-12-27T05:45:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-27T05:30:02+00:00",
-      "fetchedAt": "2026-12-27T05:30:02+00:00",
+      "asOf": "2026-12-27T05:45:03+00:00",
+      "fetchedAt": "2026-12-27T05:45:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1111,27 +1111,27 @@
           "start": "2026-12-20 00:00",
           "end": "2027-01-18 00:00"
         },
-        "upcomingCount": 39,
-        "upcomingFeaturedCount": 17,
-        "nextEventAt": "2026-12-30 22:45",
+        "upcomingCount": 41,
+        "upcomingFeaturedCount": 18,
+        "nextEventAt": "2026-12-28 07:50",
         "nextFeaturedEvent": {
           "date": "2026-12-31",
-          "time": "21:30",
+          "time": "03:00",
           "country": "USD",
-          "event": "初请失业金",
-          "tier": "A",
-          "forecast": "19",
-          "previous": "18.1",
-          "unit": "万人"
+          "event": "美联储利率决议/声明",
+          "tier": "S",
+          "forecast": "",
+          "previous": "",
+          "unit": ""
         },
         "sources": {
           "wscn": 54,
-          "ff": 3,
+          "ff": 2,
           "wscnOk": true,
           "counts": {
             "wscnTotal": 452,
             "wscnKept": 54,
-            "ffKept": 3
+            "ffKept": 2
           }
         },
         "items": [
@@ -1233,44 +1233,6 @@
           },
           {
             "date": "2026-12-22",
-            "time": "13:00",
-            "timeLocal": "2026-12-22 13:00",
-            "timeServer": "07:00",
-            "dateServer": "2026-12-22",
-            "epoch": 1797915600,
-            "country": "JPY",
-            "importance": 1,
-            "type": "通胀",
-            "cb": "BOJ",
-            "cbDecision": false,
-            "event": "BOJ Core CPI y/y",
-            "forecast": "",
-            "previous": "2.3%",
-            "actual": "",
-            "unit": "",
-            "source": "ff",
-            "uid": "ff:JPY:202612220000:BOJ Core CPI y/y",
-            "origin": "ff",
-            "titleRaw": "BOJ Core CPI y/y",
-            "id": "ff_boj_1797915600",
-            "tier": "C",
-            "tierLabel": "C · 次要",
-            "star": 2,
-            "higher": "neutral",
-            "threshold": null,
-            "read": "央行官员讲话/会议纪要：看措辞鹰鸽对利率路径的影响，通常没有可直接量化的阈值，主要影响事件前后的波动。",
-            "watch": "关注是否改变市场对下一次利率决定的定价；不猜方向，等美元与实际利率反应确认。",
-            "scoreEligible": false,
-            "expectedMove": "未校准（样本不足）",
-            "confidenceNote": "规则推演/未校准",
-            "forecastSource": "ff",
-            "actualSource": "",
-            "scenarios": [],
-            "goldBias": "央行讲话/会议：方向待确认",
-            "confidence": "规则推演/未校准"
-          },
-          {
-            "date": "2026-12-22",
             "time": "23:00",
             "timeLocal": "2026-12-22 23:00",
             "timeServer": "17:00",
@@ -1357,82 +1319,6 @@
             "expectedMove": "未校准（样本不足）",
             "confidence": "规则推演/未校准",
             "confidenceNote": "规则推演/未校准"
-          },
-          {
-            "date": "2026-12-23",
-            "time": "07:50",
-            "timeLocal": "2026-12-23 07:50",
-            "timeServer": "01:50",
-            "dateServer": "2026-12-23",
-            "epoch": 1797983400,
-            "country": "JPY",
-            "importance": 3,
-            "type": "央行",
-            "cb": "BOJ",
-            "cbDecision": true,
-            "event": "日本央行利率决议/声明",
-            "forecast": "",
-            "previous": "",
-            "actual": "",
-            "unit": "",
-            "source": "ff",
-            "uid": "ff:JPY:202612221850:Monetary Policy Meeting ",
-            "origin": "ff",
-            "titleRaw": "Monetary Policy Meeting Minutes",
-            "id": "ff_boj_1797983400",
-            "tier": "A",
-            "tierLabel": "A · 重点",
-            "star": 4,
-            "higher": "neutral",
-            "threshold": null,
-            "read": "央行利率决议/声明：偏鹰（更晚降息、更高利率、投票更鹰）→本币与收益率走强→金价承压；偏鸽→金价获得支撑。具体方向以美元与实际利率的即时反应为准。",
-            "watch": "看利率决定、投票比、声明措辞与发布会是否偏鹰/偏鸽；公布前后点差和波动可能放大。",
-            "scoreEligible": false,
-            "expectedMove": "未校准（样本不足）",
-            "confidenceNote": "规则推演/未校准",
-            "forecastSource": "ff",
-            "actualSource": "",
-            "scenarios": [
-              {
-                "when": "hawkish",
-                "label": "偏鹰",
-                "direction": "利空",
-                "bias": "利空",
-                "dir": "利空",
-                "text": "更晚降息/维持更高利率 → 本币与收益率走强 → 金价承压。",
-                "level": "3,631",
-                "levels": [
-                  3631
-                ]
-              },
-              {
-                "when": "inline",
-                "label": "符合预期",
-                "direction": "中性",
-                "bias": "中性",
-                "dir": "中性",
-                "text": "按原有路径定价，关注声明细节与发布会。",
-                "level": "3,656 / 3,631",
-                "levels": [
-                  3656,
-                  3631
-                ]
-              },
-              {
-                "when": "dovish",
-                "label": "偏鸽",
-                "direction": "利多",
-                "bias": "利多",
-                "dir": "利多",
-                "text": "降息预期前移 → 本币与收益率回落 → 金价获得支撑。",
-                "level": "3,656",
-                "levels": [
-                  3656
-                ]
-              }
-            ],
-            "goldBias": "央行决议：偏鹰利空 / 偏鸽利多",
-            "confidence": "规则推演/未校准"
           },
           {
             "date": "2026-12-23",
@@ -2284,44 +2170,6 @@
             "confidenceNote": "规则推演/未校准"
           },
           {
-            "date": "2026-12-24",
-            "time": "11:44",
-            "timeLocal": "2026-12-24 11:44",
-            "timeServer": "05:44",
-            "dateServer": "2026-12-24",
-            "epoch": 1798083840,
-            "country": "JPY",
-            "importance": 1,
-            "type": "政策",
-            "cb": "BOJ",
-            "cbDecision": false,
-            "event": "BOJ Gov Ueda Speaks",
-            "forecast": "",
-            "previous": "",
-            "actual": "",
-            "unit": "",
-            "source": "ff",
-            "uid": "ff:JPY:202612232244:BOJ Gov Ueda Speaks",
-            "origin": "ff",
-            "titleRaw": "BOJ Gov Ueda Speaks",
-            "id": "ff_boj_1798083840",
-            "tier": "C",
-            "tierLabel": "C · 次要",
-            "star": 2,
-            "higher": "neutral",
-            "threshold": null,
-            "read": "央行官员讲话/会议纪要：看措辞鹰鸽对利率路径的影响，通常没有可直接量化的阈值，主要影响事件前后的波动。",
-            "watch": "关注是否改变市场对下一次利率决定的定价；不猜方向，等美元与实际利率反应确认。",
-            "scoreEligible": false,
-            "expectedMove": "未校准（样本不足）",
-            "confidenceNote": "规则推演/未校准",
-            "forecastSource": "ff",
-            "actualSource": "",
-            "scenarios": [],
-            "goldBias": "央行讲话/会议：方向待确认",
-            "confidence": "规则推演/未校准"
-          },
-          {
             "date": "2026-12-25",
             "time": "07:30",
             "timeLocal": "2026-12-25 07:30",
@@ -2418,6 +2266,44 @@
             "confidenceNote": "规则推演/未校准"
           },
           {
+            "date": "2026-12-28",
+            "time": "07:50",
+            "timeLocal": "2026-12-28 07:50",
+            "timeServer": "01:50",
+            "dateServer": "2026-12-28",
+            "epoch": 1798415400,
+            "country": "JPY",
+            "importance": 1,
+            "type": "央行",
+            "cb": "BOJ",
+            "cbDecision": false,
+            "event": "BOJ Summary of Opinions",
+            "forecast": "",
+            "previous": "",
+            "actual": "",
+            "unit": "",
+            "source": "ff",
+            "uid": "ff:JPY:202612271850:BOJ Summary of Opinions",
+            "origin": "ff",
+            "titleRaw": "BOJ Summary of Opinions",
+            "id": "ff_boj_1798415400",
+            "tier": "C",
+            "tierLabel": "C · 次要",
+            "star": 2,
+            "higher": "neutral",
+            "threshold": null,
+            "read": "央行官员讲话/会议纪要：看措辞鹰鸽对利率路径的影响，通常没有可直接量化的阈值，主要影响事件前后的波动。",
+            "watch": "关注是否改变市场对下一次利率决定的定价；不猜方向，等美元与实际利率反应确认。",
+            "scoreEligible": false,
+            "expectedMove": "未校准（样本不足）",
+            "confidenceNote": "规则推演/未校准",
+            "forecastSource": "ff",
+            "actualSource": "",
+            "scenarios": [],
+            "goldBias": "央行讲话/会议：方向待确认",
+            "confidence": "规则推演/未校准"
+          },
+          {
             "date": "2026-12-30",
             "time": "22:45",
             "timeLocal": "2026-12-30 22:45",
@@ -2505,6 +2391,82 @@
             "expectedMove": "未校准（样本不足）",
             "confidence": "规则推演/未校准",
             "confidenceNote": "规则推演/未校准"
+          },
+          {
+            "date": "2026-12-31",
+            "time": "03:00",
+            "timeLocal": "2026-12-31 03:00",
+            "timeServer": "21:00",
+            "dateServer": "2026-12-30",
+            "epoch": 1798657200,
+            "country": "USD",
+            "importance": 3,
+            "type": "央行",
+            "cb": "FOMC",
+            "cbDecision": true,
+            "event": "美联储利率决议/声明",
+            "forecast": "",
+            "previous": "",
+            "actual": "",
+            "unit": "",
+            "source": "ff",
+            "uid": "ff:USD:202612301400:FOMC Meeting Minutes",
+            "origin": "ff",
+            "titleRaw": "FOMC Meeting Minutes",
+            "id": "ff_fomc_1798657200",
+            "tier": "S",
+            "tierLabel": "S · 核心",
+            "star": 5,
+            "higher": "neutral",
+            "threshold": null,
+            "read": "央行利率决议/声明：偏鹰（更晚降息、更高利率、投票更鹰）→本币与收益率走强→金价承压；偏鸽→金价获得支撑。具体方向以美元与实际利率的即时反应为准。",
+            "watch": "看利率决定、投票比、声明措辞与发布会是否偏鹰/偏鸽；公布前后点差和波动可能放大。",
+            "scoreEligible": false,
+            "expectedMove": "未校准（样本不足）",
+            "confidenceNote": "规则推演/未校准",
+            "forecastSource": "ff",
+            "actualSource": "",
+            "scenarios": [
+              {
+                "when": "hawkish",
+                "label": "偏鹰",
+                "direction": "利空",
+                "bias": "利空",
+                "dir": "利空",
+                "text": "更晚降息/维持更高利率 → 本币与收益率走强 → 金价承压。",
+                "level": "3,631",
+                "levels": [
+                  3631
+                ]
+              },
+              {
+                "when": "inline",
+                "label": "符合预期",
+                "direction": "中性",
+                "bias": "中性",
+                "dir": "中性",
+                "text": "按原有路径定价，关注声明细节与发布会。",
+                "level": "3,656 / 3,631",
+                "levels": [
+                  3656,
+                  3631
+                ]
+              },
+              {
+                "when": "dovish",
+                "label": "偏鸽",
+                "direction": "利多",
+                "bias": "利多",
+                "dir": "利多",
+                "text": "降息预期前移 → 本币与收益率回落 → 金价获得支撑。",
+                "level": "3,656",
+                "levels": [
+                  3656
+                ]
+              }
+            ],
+            "goldBias": "央行决议：偏鹰利空 / 偏鸽利多",
+            "confidence": "规则推演/未校准"
           },
           {
             "date": "2026-12-31",
@@ -4663,13 +4625,13 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-27T05:30:02+00:00",
+      "asOf": "2026-12-27T05:45:03+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
       "headline": "明显偏多（强） · 置信度中高",
       "why": "最近 5 个交易日已自动核对 10 条可计分数据。主要拖累：核心PCE年率 3.41%（预期 3.3%，利空）；初请失业金 18.1万人（预期 19万人，利空）。主要支撑：新屋销售 56.2万户（预期 65万户，利多）；核心资本品订单 -1.5%（预期 0.7%，利多）。",
-      "how": "以回调支撑、不追多为主。下一场重点：12/31 21:30 初请失业金（预期 19万人）。实际 < 18万人→利空；18万人 – 20万人→中性；实际 > 20万人→利多。关注位：上方 3,656 / 下方 3,631。",
+      "how": "以回调支撑、不追多为主。下一场重点：12/31 03:00 美联储利率决议/声明（预期未公布，公布后自动解读）。关注位：上方 3,656 / 下方 3,631。",
       "action": "以回调支撑、不追多为主。",
       "levels": {
         "above": 3656,
@@ -4825,37 +4787,36 @@
         }
       ],
       "spot": 3636.98999,
-      "spotAt": "2026-12-27T05:29:45Z",
+      "spotAt": "2026-12-27T05:44:45Z",
       "nextEvent": {
         "date": "2026-12-31",
-        "time": "21:30",
-        "timeLocal": "2026-12-31 21:30",
-        "epoch": 1798723800,
+        "time": "03:00",
+        "timeLocal": "2026-12-31 03:00",
+        "epoch": 1798657200,
         "country": "USD",
-        "event": "初请失业金",
-        "tier": "A",
-        "tierLabel": "A · 重点",
+        "event": "美联储利率决议/声明",
+        "tier": "S",
+        "tierLabel": "S · 核心",
         "importance": 3,
-        "forecast": "19",
-        "previous": "18.1",
+        "forecast": "",
+        "previous": "",
         "actual": "",
-        "unit": "万人",
-        "type": "就业",
-        "cb": "",
-        "cbDecision": false,
-        "id": "initial_claims",
-        "source": "wscn",
-        "read": "初请高于预期→就业转弱→降息预期前移→利多金价；低于预期（更强就业）→利空金价。",
-        "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
+        "unit": "",
+        "type": "央行",
+        "cb": "FOMC",
+        "cbDecision": true,
+        "id": "ff_fomc_1798657200",
+        "source": "ff",
+        "read": "央行利率决议/声明：偏鹰（更晚降息、更高利率、投票更鹰）→本币与收益率走强→金价承压；偏鸽→金价获得支撑。具体方向以美元与实际利率的即时反应为准。",
+        "watch": "看利率决定、投票比、声明措辞与发布会是否偏鹰/偏鸽；公布前后点差和波动可能放大。",
         "scenarios": [
           {
-            "when": "below",
-            "label": "低于预期",
-            "condition": "实际 < 18万人",
+            "when": "hawkish",
+            "label": "偏鹰",
             "direction": "利空",
             "bias": "利空",
             "dir": "利空",
-            "text": "低于 18万人 → 利空。实际弱于预期→该指标走弱对金价偏空。",
+            "text": "更晚降息/维持更高利率 → 本币与收益率走强 → 金价承压。",
             "level": "3,631",
             "levels": [
               3631
@@ -4863,12 +4824,11 @@
           },
           {
             "when": "inline",
-            "label": "符合/带内",
-            "condition": "18万人 – 20万人",
+            "label": "符合预期",
             "direction": "中性",
             "bias": "中性",
             "dir": "中性",
-            "text": "带内（18万人–20万人）→ 影响有限，偏中性/震荡。",
+            "text": "按原有路径定价，关注声明细节与发布会。",
             "level": "3,656 / 3,631",
             "levels": [
               3656,
@@ -4876,13 +4836,12 @@
             ]
           },
           {
-            "when": "above",
-            "label": "高于预期",
-            "condition": "实际 > 20万人",
+            "when": "dovish",
+            "label": "偏鸽",
             "direction": "利多",
             "bias": "利多",
             "dir": "利多",
-            "text": "高于 20万人 → 利多。实际强于预期→该指标走强对金价偏多。",
+            "text": "降息预期前移 → 本币与收益率回落 → 金价获得支撑。",
             "level": "3,656",
             "levels": [
               3656
@@ -4892,71 +4851,93 @@
         "expectedMove": "未校准（样本不足）"
       },
       "nextAnyEvent": {
-        "date": "2026-12-30",
-        "time": "22:45",
-        "timeLocal": "2026-12-30 22:45",
-        "epoch": 1798641900,
-        "country": "USD",
-        "event": "芝加哥PMI",
+        "date": "2026-12-28",
+        "time": "07:50",
+        "timeLocal": "2026-12-28 07:50",
+        "epoch": 1798415400,
+        "country": "JPY",
+        "event": "BOJ Summary of Opinions",
         "tier": "C",
         "tierLabel": "C · 次要",
-        "importance": 2,
-        "forecast": "56",
-        "previous": "57.4",
+        "importance": 1,
+        "forecast": "",
+        "previous": "",
         "actual": "",
         "unit": "",
-        "type": "景气/需求",
-        "cb": "",
+        "type": "央行",
+        "cb": "BOJ",
         "cbDecision": false,
-        "id": "chicago_pmi",
-        "source": "wscn",
-        "read": "区域制造业景气，权重较低；只有大幅偏离才会影响金价。",
-        "watch": "荣枯线50与是否明显超预期。",
-        "scenarios": [
-          {
-            "when": "below",
-            "label": "低于预期",
-            "condition": "实际 < 53",
-            "direction": "利多",
-            "bias": "利多",
-            "dir": "利多",
-            "text": "低于 53 → 利多。实际弱于预期→降息预期升温。",
-            "level": "3,656",
-            "levels": [
-              3656
-            ]
-          },
-          {
-            "when": "inline",
-            "label": "符合/带内",
-            "condition": "53 – 59",
-            "direction": "中性",
-            "bias": "中性",
-            "dir": "中性",
-            "text": "带内（53–59）→ 影响有限，偏中性/震荡。",
-            "level": "3,656 / 3,631",
-            "levels": [
-              3656,
-              3631
-            ]
-          },
-          {
-            "when": "above",
-            "label": "高于预期",
-            "condition": "实际 > 59",
-            "direction": "利空",
-            "bias": "利空",
-            "dir": "利空",
-            "text": "高于 59 → 利空。实际强于预期→美元与利率偏强。",
-            "level": "3,631",
-            "levels": [
-              3631
-            ]
-          }
-        ],
+        "id": "ff_boj_1798415400",
+        "source": "ff",
+        "read": "央行官员讲话/会议纪要：看措辞鹰鸽对利率路径的影响，通常没有可直接量化的阈值，主要影响事件前后的波动。",
+        "watch": "关注是否改变市场对下一次利率决定的定价；不猜方向，等美元与实际利率反应确认。",
+        "scenarios": [],
         "expectedMove": "未校准（样本不足）"
       },
       "nextEvents": [
+        {
+          "date": "2026-12-31",
+          "time": "03:00",
+          "timeLocal": "2026-12-31 03:00",
+          "epoch": 1798657200,
+          "country": "USD",
+          "event": "美联储利率决议/声明",
+          "tier": "S",
+          "tierLabel": "S · 核心",
+          "importance": 3,
+          "forecast": "",
+          "previous": "",
+          "actual": "",
+          "unit": "",
+          "type": "央行",
+          "cb": "FOMC",
+          "cbDecision": true,
+          "id": "ff_fomc_1798657200",
+          "source": "ff",
+          "read": "央行利率决议/声明：偏鹰（更晚降息、更高利率、投票更鹰）→本币与收益率走强→金价承压；偏鸽→金价获得支撑。具体方向以美元与实际利率的即时反应为准。",
+          "watch": "看利率决定、投票比、声明措辞与发布会是否偏鹰/偏鸽；公布前后点差和波动可能放大。",
+          "scenarios": [
+            {
+              "when": "hawkish",
+              "label": "偏鹰",
+              "direction": "利空",
+              "bias": "利空",
+              "dir": "利空",
+              "text": "更晚降息/维持更高利率 → 本币与收益率走强 → 金价承压。",
+              "level": "3,631",
+              "levels": [
+                3631
+              ]
+            },
+            {
+              "when": "inline",
+              "label": "符合预期",
+              "direction": "中性",
+              "bias": "中性",
+              "dir": "中性",
+              "text": "按原有路径定价，关注声明细节与发布会。",
+              "level": "3,656 / 3,631",
+              "levels": [
+                3656,
+                3631
+              ]
+            },
+            {
+              "when": "dovish",
+              "label": "偏鸽",
+              "direction": "利多",
+              "bias": "利多",
+              "dir": "利多",
+              "text": "降息预期前移 → 本币与收益率回落 → 金价获得支撑。",
+              "level": "3,656",
+              "levels": [
+                3656
+              ]
+            }
+          ],
+          "expectedMove": "未校准（样本不足）",
+          "countdownSeconds": 306897
+        },
         {
           "date": "2026-12-31",
           "time": "21:30",
@@ -5021,7 +5002,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 374398
+          "countdownSeconds": 373497
         },
         {
           "date": "2027-01-05",
@@ -5087,73 +5068,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 811798
-        },
-        {
-          "date": "2027-01-05",
-          "time": "23:00",
-          "timeLocal": "2027-01-05 23:00",
-          "epoch": 1799161200,
-          "country": "USD",
-          "event": "JOLTS职位空缺",
-          "tier": "A",
-          "tierLabel": "A · 重点",
-          "importance": 3,
-          "forecast": "761.5",
-          "previous": "773.9",
-          "actual": "",
-          "unit": "万人",
-          "type": "就业",
-          "cb": "",
-          "cbDecision": false,
-          "id": "jolts",
-          "source": "wscn",
-          "read": "职位空缺高→劳动力需求强→利率预期偏紧→利空金价；明显回落→利多。",
-          "watch": "同时看职位空缺/失业人数比。",
-          "scenarios": [
-            {
-              "when": "below",
-              "label": "低于预期",
-              "condition": "实际 < 756.5万人",
-              "direction": "利多",
-              "bias": "利多",
-              "dir": "利多",
-              "text": "低于 756.5万人 → 利多。实际弱于预期→降息预期升温。",
-              "level": "3,656",
-              "levels": [
-                3656
-              ]
-            },
-            {
-              "when": "inline",
-              "label": "符合/带内",
-              "condition": "756.5万人 – 766.5万人",
-              "direction": "中性",
-              "bias": "中性",
-              "dir": "中性",
-              "text": "带内（756.5万人–766.5万人）→ 影响有限，偏中性/震荡。",
-              "level": "3,656 / 3,631",
-              "levels": [
-                3656,
-                3631
-              ]
-            },
-            {
-              "when": "above",
-              "label": "高于预期",
-              "condition": "实际 > 766.5万人",
-              "direction": "利空",
-              "bias": "利空",
-              "dir": "利空",
-              "text": "高于 766.5万人 → 利空。实际强于预期→美元与利率偏强。",
-              "level": "3,631",
-              "levels": [
-                3631
-              ]
-            }
-          ],
-          "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 811798
+          "countdownSeconds": 810897
         }
       ],
       "lookbackHours": 120,
@@ -5162,5 +5077,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-27T05:30:06+00:00"
+  "publishedAt": "2026-12-27T05:45:11+00:00"
 }
