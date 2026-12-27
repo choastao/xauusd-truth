@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-27T14:45:06+00:00",
+  "asOf": "2026-12-27T15:15:10+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-24",
-      "fetchedAt": "2026-12-27T14:45:01+00:00",
+      "fetchedAt": "2026-12-27T15:15:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -26,7 +26,7 @@
     "positioning": {
       "status": "ok",
       "asOf": "2026-12-24",
-      "fetchedAt": "2026-12-27T08:45:03+00:00",
+      "fetchedAt": "2026-12-27T15:15:02+00:00",
       "source": "CFTC COT (weekly) + SPDR GLD (daily)",
       "frequency": "weekly+daily",
       "note": "COT 周度、GLD 日度，均有滞后；无公开实时全市场多空仓位。失败保留上次值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-27T14:45:03+00:00",
+      "asOf": "2026-12-27T15:15:08+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-27T14:45:03+00:00",
-      "fetchedAt": "2026-12-27T14:45:03+00:00",
+      "asOf": "2026-12-27T15:15:08+00:00",
+      "fetchedAt": "2026-12-27T15:15:08+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -4625,12 +4625,12 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-27T14:45:03+00:00",
+      "asOf": "2026-12-27T15:15:08+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
       "headline": "明显偏多（强） · 置信度中高",
-      "why": "最近 5 个交易日已自动核对 10 条可计分数据。主要拖累：核心PCE年率 3.41%（预期 3.3%，利空）；初请失业金 18.1万人（预期 19万人，利空）。主要支撑：新屋销售 56.2万户（预期 65万户，利多）；核心资本品订单 -1.5%（预期 0.7%，利多）。",
+      "why": "最近 5 个交易日已自动核对 9 条可计分数据。主要拖累：核心PCE年率 3.41%（预期 3.3%，利空）；初请失业金 18.1万人（预期 19万人，利空）。主要支撑：新屋销售 56.2万户（预期 65万户，利多）；核心资本品订单 -1.5%（预期 0.7%，利多）。",
       "how": "以回调支撑、不追多为主。下一场重点：12/31 03:00 美联储利率决议/声明（预期未公布，公布后自动解读）。关注位：上方 3,656 / 下方 3,631。",
       "action": "以回调支撑、不追多为主。",
       "levels": {
@@ -4642,8 +4642,8 @@
         ]
       },
       "invalidate": "若金价跌破 3,631，或后续核心数据明显强于预期，则当前“明显偏多”判断作废/降级。",
-      "score": 17.5,
-      "scoredCount": 10,
+      "score": 11.5,
+      "scoredCount": 9,
       "evidence": [
         {
           "event": "新屋销售",
@@ -4681,20 +4681,6 @@
           "forecast": -0.7,
           "unit": "%",
           "deviation": -0.9,
-          "level": "冲击级",
-          "direction": "利多",
-          "score": 6.0,
-          "tier": "B",
-          "star": 3.0
-        },
-        {
-          "event": "谘商会消费者信心",
-          "date": "2026-12-22",
-          "time": "23:00",
-          "actual": 92.2,
-          "forecast": 101.8,
-          "unit": "",
-          "deviation": -9.6,
           "level": "冲击级",
           "direction": "利多",
           "score": 6.0,
@@ -4787,7 +4773,7 @@
         }
       ],
       "spot": 3636.98999,
-      "spotAt": "2026-12-27T14:44:46Z",
+      "spotAt": "2026-12-27T15:14:46Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "03:00",
@@ -4936,7 +4922,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 274497
+          "countdownSeconds": 272692
         },
         {
           "date": "2026-12-31",
@@ -5002,7 +4988,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 341097
+          "countdownSeconds": 339292
         },
         {
           "date": "2027-01-05",
@@ -5068,7 +5054,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 778497
+          "countdownSeconds": 776692
         }
       ],
       "lookbackHours": 120,
@@ -5077,5 +5063,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-27T14:45:06+00:00"
+  "publishedAt": "2026-12-27T15:15:10+00:00"
 }
