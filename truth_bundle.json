@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-28T15:45:08+00:00",
+  "asOf": "2026-12-28T16:00:22+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-28",
-      "fetchedAt": "2026-12-28T15:45:01+00:00",
+      "fetchedAt": "2026-12-28T16:00:02+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-28T15:45:03+00:00",
+      "asOf": "2026-12-28T16:00:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-28T15:45:03+00:00",
-      "fetchedAt": "2026-12-28T15:45:03+00:00",
+      "asOf": "2026-12-28T16:00:03+00:00",
+      "fetchedAt": "2026-12-28T16:00:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1108,8 +1108,8 @@
         ],
         "errors": [],
         "window": {
-          "start": "2026-12-21 00:00",
-          "end": "2027-01-19 00:00"
+          "start": "2026-12-22 00:00",
+          "end": "2027-01-20 00:00"
         },
         "upcomingCount": 45,
         "upcomingFeaturedCount": 18,
@@ -1125,112 +1125,16 @@
           "unit": ""
         },
         "sources": {
-          "wscn": 59,
+          "wscn": 57,
           "ff": 2,
           "wscnOk": true,
           "counts": {
-            "wscnTotal": 478,
-            "wscnKept": 59,
+            "wscnTotal": 482,
+            "wscnKept": 57,
             "ffKept": 2
           }
         },
         "items": [
-          {
-            "date": "2026-12-21",
-            "time": "09:00",
-            "timeLocal": "2026-12-21 09:00",
-            "timeServer": "03:00",
-            "dateServer": "2026-12-21",
-            "epoch": 1797814800,
-            "country": "CNY",
-            "importance": 3,
-            "type": "其他",
-            "cb": "",
-            "cbDecision": false,
-            "event": "12月一年期贷款市场报价利率(LPR)",
-            "forecast": "",
-            "previous": "3",
-            "actual": "3",
-            "unit": "%",
-            "source": "wscn",
-            "uid": "wscn:CN191480:1797814800",
-            "titleRaw": "12月一年期贷款市场报价利率(LPR)",
-            "rawImportance": 3,
-            "revised": "",
-            "forecastSource": "wscn",
-            "actualSource": "wscn",
-            "sourceUrl": "https://wallstreetcn.com/calendar/CN191480/overview",
-            "origin": "wscn",
-            "ticker": "CN191480",
-            "observationDate": "2026-12-21",
-            "period": "月",
-            "id": "wscn_1600162",
-            "tier": "B",
-            "tierLabel": "B · 关注",
-            "star": 3,
-            "higher": "neutral",
-            "threshold": null,
-            "read": "这条数据不是金价的主要驱动；只有明显偏离预期时才值得关注，强于预期通常推升美元与利率、压制金价，弱于预期相反。",
-            "watch": "看实际值相对预期的偏离幅度与美元/实际利率的反应。",
-            "scoreEligible": false,
-            "ratingLabel": "B",
-            "forecastRaw": "",
-            "previousRaw": "3",
-            "actualRaw": "3",
-            "scenarios": [],
-            "goldBias": "方向有歧义/待确认",
-            "expectedMove": "未校准（样本不足）",
-            "confidence": "规则推演/未校准",
-            "confidenceNote": "规则推演/未校准"
-          },
-          {
-            "date": "2026-12-21",
-            "time": "09:00",
-            "timeLocal": "2026-12-21 09:00",
-            "timeServer": "03:00",
-            "dateServer": "2026-12-21",
-            "epoch": 1797814800,
-            "country": "CNY",
-            "importance": 3,
-            "type": "其他",
-            "cb": "",
-            "cbDecision": false,
-            "event": "12月五年期贷款市场报价利率(LPR)",
-            "forecast": "",
-            "previous": "3.5",
-            "actual": "3.5",
-            "unit": "%",
-            "source": "wscn",
-            "uid": "wscn:CN191481:1797814800",
-            "titleRaw": "12月五年期贷款市场报价利率(LPR)",
-            "rawImportance": 3,
-            "revised": "",
-            "forecastSource": "wscn",
-            "actualSource": "wscn",
-            "sourceUrl": "https://wallstreetcn.com/calendar/CN191481/overview",
-            "origin": "wscn",
-            "ticker": "CN191481",
-            "observationDate": "2026-12-21",
-            "period": "月",
-            "id": "wscn_1600163",
-            "tier": "B",
-            "tierLabel": "B · 关注",
-            "star": 3,
-            "higher": "neutral",
-            "threshold": null,
-            "read": "这条数据不是金价的主要驱动；只有明显偏离预期时才值得关注，强于预期通常推升美元与利率、压制金价，弱于预期相反。",
-            "watch": "看实际值相对预期的偏离幅度与美元/实际利率的反应。",
-            "scoreEligible": false,
-            "ratingLabel": "B",
-            "forecastRaw": "",
-            "previousRaw": "3.5",
-            "actualRaw": "3.5",
-            "scenarios": [],
-            "goldBias": "方向有歧义/待确认",
-            "expectedMove": "未校准（样本不足）",
-            "confidence": "规则推演/未校准",
-            "confidenceNote": "规则推演/未校准"
-          },
           {
             "date": "2026-12-22",
             "time": "23:00",
@@ -4865,7 +4769,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-28T15:45:03+00:00",
+      "asOf": "2026-12-28T16:00:03+00:00",
       "stance": "中性震荡",
       "strength": "—",
       "confidence": "低",
@@ -4885,8 +4789,8 @@
       "score": 0,
       "scoredCount": 0,
       "evidence": [],
-      "spot": 3595.790039,
-      "spotAt": "2026-12-28T15:44:52Z",
+      "spot": 3592.350098,
+      "spotAt": "2026-12-28T15:59:52Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "03:00",
@@ -5076,7 +4980,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 184497
+          "countdownSeconds": 183597
         },
         {
           "date": "2026-12-31",
@@ -5142,7 +5046,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 251097
+          "countdownSeconds": 250197
         },
         {
           "date": "2027-01-05",
@@ -5208,7 +5112,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 688497
+          "countdownSeconds": 687597
         }
       ],
       "lookbackHours": 120,
@@ -5217,5 +5121,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-28T15:45:08+00:00"
+  "publishedAt": "2026-12-28T16:00:23+00:00"
 }
