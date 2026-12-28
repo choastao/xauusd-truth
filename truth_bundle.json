@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-28T14:45:08+00:00",
+  "asOf": "2026-12-28T15:15:13+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
-      "asOf": "2026-12-24",
-      "fetchedAt": "2026-12-28T14:45:01+00:00",
+      "asOf": "2026-12-28",
+      "fetchedAt": "2026-12-28T15:15:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
       "data": {
-        "dxy": 106.21,
+        "dxy": 106.36,
         "us10y": 5.04,
         "real10y": 2.87,
-        "dxyDate": "2026-12-24",
+        "dxyDate": "2026-12-28",
         "treasuryDate": "2026-12-24",
         "fxSource": "https://api.frankfurter.dev/v1/latest?from=USD&to=EUR,JPY,GBP,CAD,SEK,CHF",
         "treasurySource": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily-treasury-rates.csv/2026/all?type=daily_treasury_yield_curve&field_tdr_date_value=2026&page&_format=csv",
@@ -1080,35 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-28T16:45:03",
+      "asOf": "2026-12-28T15:15:08+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
-      "items": [
-        {
-          "timestamp": "2026-12-28T16:45:03",
-          "key": "evt:2026-12-28:16:30:政策:POST",
-          "severity": "INFO",
-          "category": "EVENT_POST",
-          "message": "President Trump Speaks（政策）刚发布 15 分钟。若价格正在单边急变，先人工确认，不要追单/补仓；事件级暂停需要单独回测验证。",
-          "level": null,
-          "surge": null,
-          "spread": null,
-          "eventWindow": {
-            "date": "2026-12-28",
-            "time": "16:30",
-            "event": "President Trump Speaks",
-            "type": "政策",
-            "importance": 2,
-            "minutesToEvent": -15.1,
-            "phase": "post"
-          }
-        }
-      ]
+      "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-28T14:45:03+00:00",
-      "fetchedAt": "2026-12-28T14:45:03+00:00",
+      "asOf": "2026-12-28T15:15:08+00:00",
+      "fetchedAt": "2026-12-28T15:15:08+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -4885,12 +4865,12 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-28T14:45:03+00:00",
-      "stance": "明显偏多",
-      "strength": "强",
+      "asOf": "2026-12-28T15:15:08+00:00",
+      "stance": "中性震荡",
+      "strength": "—",
       "confidence": "低",
-      "headline": "明显偏多（强） · 置信度低",
-      "why": "最近 5 个交易日已自动核对 1 条可计分数据。主要支撑：新屋销售 56.2万户（预期 65万户，利多）。",
+      "headline": "中性震荡 · 置信度低",
+      "why": "最近 5 个交易日已自动核对 0 条可计分数据。数据整体符合预期，方向信号不强。",
       "how": "依据不足，先观望、不追方向。下一场重点：12/31 03:00 美联储利率决议/声明（预期未公布，公布后自动解读）。关注位：上方 3,631 / 下方 3,571。当前数据不足，不把规则得分当作概率。",
       "action": "依据不足，先观望、不追方向。",
       "levels": {
@@ -4901,27 +4881,12 @@
           3631
         ]
       },
-      "invalidate": "若金价跌破 3,571，或后续核心数据明显强于预期，则当前“明显偏多”判断作废/降级。",
-      "score": 6.0,
-      "scoredCount": 1,
-      "evidence": [
-        {
-          "event": "新屋销售",
-          "date": "2026-12-23",
-          "time": "23:00",
-          "actual": 56.2,
-          "forecast": 65.0,
-          "unit": "万户",
-          "deviation": -8.8,
-          "level": "冲击级",
-          "direction": "利多",
-          "score": 6.0,
-          "tier": "B",
-          "star": 3.0
-        }
-      ],
-      "spot": 3585.590088,
-      "spotAt": "2026-12-28T14:44:52Z",
+      "invalidate": "若有效站上 3,631 或跌破 3,571，则当前震荡判断作废。",
+      "score": 0,
+      "scoredCount": 0,
+      "evidence": [],
+      "spot": 3592.199951,
+      "spotAt": "2026-12-28T15:14:52Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "03:00",
@@ -5111,7 +5076,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 188097
+          "countdownSeconds": 186292
         },
         {
           "date": "2026-12-31",
@@ -5177,7 +5142,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 254697
+          "countdownSeconds": 252892
         },
         {
           "date": "2027-01-05",
@@ -5243,7 +5208,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 692097
+          "countdownSeconds": 690292
         }
       ],
       "lookbackHours": 120,
@@ -5252,5 +5217,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-28T14:45:08+00:00"
+  "publishedAt": "2026-12-28T15:15:13+00:00"
 }
