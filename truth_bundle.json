@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-27T23:45:06+00:00",
+  "asOf": "2026-12-28T00:15:06+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-24",
-      "fetchedAt": "2026-12-27T23:45:01+00:00",
+      "fetchedAt": "2026-12-28T00:15:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,35 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-27T23:45:03+00:00",
+      "asOf": "2026-12-28T02:15:02",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
-      "items": []
+      "items": [
+        {
+          "timestamp": "2026-12-28T02:15:02",
+          "key": "evt:2026-12-28:01:50:央行:POST",
+          "severity": "INFO",
+          "category": "EVENT_POST",
+          "message": "BOJ Summary of Opinions（央行）刚发布 25 分钟。若价格正在单边急变，先人工确认，不要追单/补仓；事件级暂停需要单独回测验证。",
+          "level": null,
+          "surge": null,
+          "spread": null,
+          "eventWindow": {
+            "date": "2026-12-28",
+            "time": "01:50",
+            "event": "BOJ Summary of Opinions",
+            "type": "央行",
+            "importance": 2,
+            "minutesToEvent": -25.0,
+            "phase": "post"
+          }
+        }
+      ]
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-27T23:45:03+00:00",
-      "fetchedAt": "2026-12-27T23:45:03+00:00",
+      "asOf": "2026-12-28T00:15:02+00:00",
+      "fetchedAt": "2026-12-28T00:15:02+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1111,9 +1131,9 @@
           "start": "2026-12-21 00:00",
           "end": "2027-01-19 00:00"
         },
-        "upcomingCount": 46,
+        "upcomingCount": 45,
         "upcomingFeaturedCount": 18,
-        "nextEventAt": "2026-12-28 07:50",
+        "nextEventAt": "2026-12-30 22:45",
         "nextFeaturedEvent": {
           "date": "2026-12-31",
           "time": "03:00",
@@ -4865,7 +4885,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-27T23:45:03+00:00",
+      "asOf": "2026-12-28T00:15:02+00:00",
       "stance": "明显偏多",
       "strength": "强",
       "confidence": "中高",
@@ -5012,8 +5032,8 @@
           "star": 5.0
         }
       ],
-      "spot": 3623.340088,
-      "spotAt": "2026-12-27T23:44:47Z",
+      "spot": 3620.5,
+      "spotAt": "2026-12-28T00:14:47Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "03:00",
@@ -5077,27 +5097,68 @@
         "expectedMove": "未校准（样本不足）"
       },
       "nextAnyEvent": {
-        "date": "2026-12-28",
-        "time": "07:50",
-        "timeLocal": "2026-12-28 07:50",
-        "epoch": 1798415400,
-        "country": "JPY",
-        "event": "BOJ Summary of Opinions",
+        "date": "2026-12-30",
+        "time": "22:45",
+        "timeLocal": "2026-12-30 22:45",
+        "epoch": 1798641900,
+        "country": "USD",
+        "event": "芝加哥PMI",
         "tier": "C",
         "tierLabel": "C · 次要",
-        "importance": 1,
-        "forecast": "",
-        "previous": "",
+        "importance": 2,
+        "forecast": "56",
+        "previous": "57.4",
         "actual": "",
         "unit": "",
-        "type": "央行",
-        "cb": "BOJ",
+        "type": "景气/需求",
+        "cb": "",
         "cbDecision": false,
-        "id": "ff_boj_1798415400",
-        "source": "ff",
-        "read": "央行官员讲话/会议纪要：看措辞鹰鸽对利率路径的影响，通常没有可直接量化的阈值，主要影响事件前后的波动。",
-        "watch": "关注是否改变市场对下一次利率决定的定价；不猜方向，等美元与实际利率反应确认。",
-        "scenarios": [],
+        "id": "chicago_pmi",
+        "source": "wscn",
+        "read": "区域制造业景气，权重较低；只有大幅偏离才会影响金价。",
+        "watch": "荣枯线50与是否明显超预期。",
+        "scenarios": [
+          {
+            "when": "below",
+            "label": "低于预期",
+            "condition": "实际 < 53",
+            "direction": "利多",
+            "bias": "利多",
+            "dir": "利多",
+            "text": "低于 53 → 利多。实际弱于预期→降息预期升温。",
+            "level": "3,631",
+            "levels": [
+              3631
+            ]
+          },
+          {
+            "when": "inline",
+            "label": "符合/带内",
+            "condition": "53 – 59",
+            "direction": "中性",
+            "bias": "中性",
+            "dir": "中性",
+            "text": "带内（53–59）→ 影响有限，偏中性/震荡。",
+            "level": "3,631 / 3,571",
+            "levels": [
+              3631,
+              3571
+            ]
+          },
+          {
+            "when": "above",
+            "label": "高于预期",
+            "condition": "实际 > 59",
+            "direction": "利空",
+            "bias": "利空",
+            "dir": "利空",
+            "text": "高于 59 → 利空。实际强于预期→美元与利率偏强。",
+            "level": "3,571",
+            "levels": [
+              3571
+            ]
+          }
+        ],
         "expectedMove": "未校准（样本不足）"
       },
       "nextEvents": [
@@ -5162,7 +5223,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 242097
+          "countdownSeconds": 240298
         },
         {
           "date": "2026-12-31",
@@ -5228,7 +5289,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 308697
+          "countdownSeconds": 306898
         },
         {
           "date": "2027-01-05",
@@ -5294,7 +5355,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 746097
+          "countdownSeconds": 744298
         }
       ],
       "lookbackHours": 120,
@@ -5303,5 +5364,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-27T23:45:06+00:00"
+  "publishedAt": "2026-12-28T00:15:06+00:00"
 }
