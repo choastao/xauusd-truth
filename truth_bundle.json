@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-28T13:15:09+00:00",
+  "asOf": "2026-12-28T13:45:07+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-24",
-      "fetchedAt": "2026-12-28T13:15:01+00:00",
+      "fetchedAt": "2026-12-28T13:45:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-28T13:15:03+00:00",
+      "asOf": "2026-12-28T13:45:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-28T13:15:03+00:00",
-      "fetchedAt": "2026-12-28T13:15:03+00:00",
+      "asOf": "2026-12-28T13:45:03+00:00",
+      "fetchedAt": "2026-12-28T13:45:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -4865,14 +4865,14 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-28T13:15:03+00:00",
+      "asOf": "2026-12-28T13:45:03+00:00",
       "stance": "明显偏多",
       "strength": "强",
-      "confidence": "中高",
-      "headline": "明显偏多（强） · 置信度中高",
-      "why": "最近 5 个交易日已自动核对 9 条可计分数据。主要拖累：核心PCE年率 3.41%（预期 3.3%，利空）；初请失业金 18.1万人（预期 19万人，利空）。主要支撑：新屋销售 56.2万户（预期 65万户，利多）；核心资本品订单 -1.5%（预期 0.7%，利多）。",
-      "how": "以回调支撑、不追多为主。下一场重点：12/31 03:00 美联储利率决议/声明（预期未公布，公布后自动解读）。关注位：上方 3,631 / 下方 3,571。",
-      "action": "以回调支撑、不追多为主。",
+      "confidence": "低",
+      "headline": "明显偏多（强） · 置信度低",
+      "why": "最近 5 个交易日已自动核对 1 条可计分数据。主要支撑：新屋销售 56.2万户（预期 65万户，利多）。",
+      "how": "依据不足，先观望、不追方向。下一场重点：12/31 03:00 美联储利率决议/声明（预期未公布，公布后自动解读）。关注位：上方 3,631 / 下方 3,571。当前数据不足，不把规则得分当作概率。",
+      "action": "依据不足，先观望、不追方向。",
       "levels": {
         "above": 3631,
         "below": 3571,
@@ -4882,8 +4882,8 @@
         ]
       },
       "invalidate": "若金价跌破 3,571，或后续核心数据明显强于预期，则当前“明显偏多”判断作废/降级。",
-      "score": 11.5,
-      "scoredCount": 9,
+      "score": 6.0,
+      "scoredCount": 1,
       "evidence": [
         {
           "event": "新屋销售",
@@ -4898,122 +4898,10 @@
           "score": 6.0,
           "tier": "B",
           "star": 3.0
-        },
-        {
-          "event": "核心资本品订单",
-          "date": "2026-12-23",
-          "time": "21:30",
-          "actual": -1.5,
-          "forecast": 0.7,
-          "unit": "%",
-          "deviation": -2.2,
-          "level": "冲击级",
-          "direction": "利多",
-          "score": 6.0,
-          "tier": "B",
-          "star": 3.0
-        },
-        {
-          "event": "耐用品订单月率",
-          "date": "2026-12-23",
-          "time": "21:30",
-          "actual": -1.6,
-          "forecast": -0.7,
-          "unit": "%",
-          "deviation": -0.9,
-          "level": "冲击级",
-          "direction": "利多",
-          "score": 6.0,
-          "tier": "B",
-          "star": 3.0
-        },
-        {
-          "event": "核心PCE年率",
-          "date": "2026-12-23",
-          "time": "21:30",
-          "actual": 3.41,
-          "forecast": 3.3,
-          "unit": "%",
-          "deviation": 0.11,
-          "level": "有效偏离",
-          "direction": "利空",
-          "score": -4.0,
-          "tier": "A",
-          "star": 4.0
-        },
-        {
-          "event": "初请失业金",
-          "date": "2026-12-23",
-          "time": "21:30",
-          "actual": 18.1,
-          "forecast": 19.0,
-          "unit": "万人",
-          "deviation": -0.9,
-          "level": "噪音区",
-          "direction": "利空",
-          "score": -1.0,
-          "tier": "A",
-          "star": 4.0
-        },
-        {
-          "event": "PCE年率",
-          "date": "2026-12-23",
-          "time": "21:30",
-          "actual": 3.8,
-          "forecast": 3.7,
-          "unit": "%",
-          "deviation": 0.1,
-          "level": "噪音区",
-          "direction": "利空",
-          "score": -0.75,
-          "tier": "B",
-          "star": 3.0
-        },
-        {
-          "event": "PCE月率",
-          "date": "2026-12-23",
-          "time": "21:30",
-          "actual": 0.1,
-          "forecast": 0.0,
-          "unit": "%",
-          "deviation": 0.1,
-          "level": "噪音区",
-          "direction": "利空",
-          "score": -0.75,
-          "tier": "B",
-          "star": 3.0
-        },
-        {
-          "event": "GDP(季环比)",
-          "date": "2026-12-23",
-          "time": "21:30",
-          "actual": 4.3,
-          "forecast": 4.3,
-          "unit": "%",
-          "deviation": 0.0,
-          "level": "噪音区",
-          "direction": "中性",
-          "score": 0.0,
-          "tier": "B",
-          "star": 3.0
-        },
-        {
-          "event": "核心PCE月率",
-          "date": "2026-12-23",
-          "time": "21:30",
-          "actual": 0.2,
-          "forecast": 0.2,
-          "unit": "%",
-          "deviation": 0.0,
-          "level": "噪音区",
-          "direction": "中性",
-          "score": 0.0,
-          "tier": "S",
-          "star": 5.0
         }
       ],
-      "spot": 3593.340088,
-      "spotAt": "2026-12-28T13:14:52Z",
+      "spot": 3590.649902,
+      "spotAt": "2026-12-28T13:44:52Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "03:00",
@@ -5203,7 +5091,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 193497
+          "countdownSeconds": 191697
         },
         {
           "date": "2026-12-31",
@@ -5269,7 +5157,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 260097
+          "countdownSeconds": 258297
         },
         {
           "date": "2027-01-05",
@@ -5335,7 +5223,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 697497
+          "countdownSeconds": 695697
         }
       ],
       "lookbackHours": 120,
@@ -5344,5 +5232,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-28T13:15:09+00:00"
+  "publishedAt": "2026-12-28T13:45:08+00:00"
 }
