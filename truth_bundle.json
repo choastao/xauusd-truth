@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-31T00:45:09+00:00",
+  "asOf": "2026-12-31T01:15:12+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-30",
-      "fetchedAt": "2026-12-31T00:45:01+00:00",
+      "fetchedAt": "2026-12-31T01:15:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -26,38 +26,55 @@
     "positioning": {
       "status": "ok",
       "asOf": "2026-12-29",
-      "fetchedAt": "2026-12-30T19:00:02+00:00",
+      "fetchedAt": "2026-12-31T01:15:02+00:00",
       "source": "CFTC COT (weekly) + SPDR GLD (daily)",
       "frequency": "weekly+daily",
       "note": "COT 周度、GLD 日度，均有滞后；无公开实时全市场多空仓位。失败保留上次值并标 stale。",
       "data": {
         "cotGold": {
           "status": "ok",
-          "asOf": "2026-12-21",
+          "asOf": "2026-12-28",
           "frequency": "weekly",
           "source": "CFTC Disaggregated Futures Only (72hh-3qpy), contract 088691",
           "sourceUrl": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json",
-          "lagDays": 9,
+          "lagDays": 3,
           "lagNote": "COT 为周度数据（通常周二持仓、周五 15:30 ET 发布），约 3 天滞后；仅作拥挤度/背景，不是实时仓位。",
           "data": {
             "latest": {
-              "date": "2026-12-21",
-              "openInterest": 370718,
-              "managedMoneyLong": 129294,
-              "managedMoneyShort": 23643,
-              "managedMoneyNet": 105651,
-              "managedMoneyNetPctOI": 28.5,
-              "swapLong": 21819,
-              "swapShort": 213165,
-              "prodMercLong": 14914,
-              "prodMercShort": 15765,
-              "nonReptLong": 42156,
-              "nonReptShort": 19772,
-              "changeManagedMoneyLong": -1937,
-              "changeManagedMoneyShort": -678,
-              "changeOpenInterest": 5397
+              "date": "2026-12-28",
+              "openInterest": 370175,
+              "managedMoneyLong": 127759,
+              "managedMoneyShort": 23286,
+              "managedMoneyNet": 104473,
+              "managedMoneyNetPctOI": 28.22,
+              "swapLong": 22958,
+              "swapShort": 213848,
+              "prodMercLong": 17228,
+              "prodMercShort": 16323,
+              "nonReptLong": 43066,
+              "nonReptShort": 19140,
+              "changeManagedMoneyLong": -1535,
+              "changeManagedMoneyShort": -357,
+              "changeOpenInterest": -543
             },
             "history": [
+              {
+                "date": "2026-12-28",
+                "openInterest": 370175,
+                "managedMoneyLong": 127759,
+                "managedMoneyShort": 23286,
+                "managedMoneyNet": 104473,
+                "managedMoneyNetPctOI": 28.22,
+                "swapLong": 22958,
+                "swapShort": 213848,
+                "prodMercLong": 17228,
+                "prodMercShort": 16323,
+                "nonReptLong": 43066,
+                "nonReptShort": 19140,
+                "changeManagedMoneyLong": -1535,
+                "changeManagedMoneyShort": -357,
+                "changeOpenInterest": -543
+              },
               {
                 "date": "2026-12-21",
                 "openInterest": 370718,
@@ -924,26 +941,9 @@
                 "changeManagedMoneyLong": 12380,
                 "changeManagedMoneyShort": 848,
                 "changeOpenInterest": 39339
-              },
-              {
-                "date": "2026-01-06",
-                "openInterest": 488116,
-                "managedMoneyLong": 146445,
-                "managedMoneyShort": 23232,
-                "managedMoneyNet": 123213,
-                "managedMoneyNetPctOI": 25.24,
-                "swapLong": 37456,
-                "swapShort": 258949,
-                "prodMercLong": 13454,
-                "prodMercShort": 63996,
-                "nonReptLong": 60118,
-                "nonReptShort": 15715,
-                "changeManagedMoneyLong": -2197,
-                "changeManagedMoneyShort": 630,
-                "changeOpenInterest": 6250
               }
             ],
-            "netPercentile": 25.6,
+            "netPercentile": 24.4,
             "netPercentileSample": 156,
             "positioningLabel": "中性",
             "weeksReturned": 156
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-31T00:45:03+00:00",
+      "asOf": "2026-12-31T01:15:08+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-31T00:45:03+00:00",
-      "fetchedAt": "2026-12-31T00:45:03+00:00",
+      "asOf": "2026-12-31T01:15:08+00:00",
+      "fetchedAt": "2026-12-31T01:15:08+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1129,7 +1129,7 @@
           "ff": 2,
           "wscnOk": true,
           "counts": {
-            "wscnTotal": 496,
+            "wscnTotal": 494,
             "wscnKept": 59,
             "ffKept": 2
           }
@@ -1446,14 +1446,14 @@
             "type": "景气/需求",
             "cb": "",
             "cbDecision": false,
-            "event": "官方制造业PMI",
+            "event": "12月官方制造业PMI",
             "forecast": "",
             "previous": "49.4",
             "actual": "",
             "unit": "",
             "source": "wscn",
             "uid": "wscn:CN151359:1798680600",
-            "titleRaw": "官方制造业PMI",
+            "titleRaw": "12月官方制造业PMI",
             "rawImportance": 4,
             "revised": "",
             "forecastSource": "wscn",
@@ -4537,7 +4537,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-31T00:45:03+00:00",
+      "asOf": "2026-12-31T01:15:08+00:00",
       "stance": "中性震荡",
       "strength": "—",
       "confidence": "低",
@@ -4557,8 +4557,8 @@
       "score": 0,
       "scoredCount": 0,
       "evidence": [],
-      "spot": 3524.300049,
-      "spotAt": "2026-12-31T00:44:56Z",
+      "spot": 3520.01001,
+      "spotAt": "2026-12-31T01:14:56Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "21:30",
@@ -4630,7 +4630,7 @@
         "timeLocal": "2026-12-31 09:30",
         "epoch": 1798680600,
         "country": "CNY",
-        "event": "官方制造业PMI",
+        "event": "12月官方制造业PMI",
         "tier": "B",
         "tierLabel": "B · 关注",
         "importance": 3,
@@ -4713,7 +4713,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 45897
+          "countdownSeconds": 44092
         },
         {
           "date": "2027-01-05",
@@ -4779,7 +4779,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 483297
+          "countdownSeconds": 481492
         },
         {
           "date": "2027-01-05",
@@ -4845,7 +4845,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 483297
+          "countdownSeconds": 481492
         }
       ],
       "lookbackHours": 120,
@@ -4854,5 +4854,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-31T00:45:09+00:00"
+  "publishedAt": "2026-12-31T01:15:12+00:00"
 }
