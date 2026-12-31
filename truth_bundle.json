@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-31T01:15:12+00:00",
+  "asOf": "2026-12-31T01:30:08+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-30",
-      "fetchedAt": "2026-12-31T01:15:01+00:00",
+      "fetchedAt": "2026-12-31T01:30:02+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-31T01:15:08+00:00",
+      "asOf": "2026-12-31T01:30:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-31T01:15:08+00:00",
-      "fetchedAt": "2026-12-31T01:15:08+00:00",
+      "asOf": "2026-12-31T01:30:03+00:00",
+      "fetchedAt": "2026-12-31T01:30:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1111,9 +1111,9 @@
           "start": "2026-12-24 00:00",
           "end": "2027-01-22 00:00"
         },
-        "upcomingCount": 56,
+        "upcomingCount": 55,
         "upcomingFeaturedCount": 18,
-        "nextEventAt": "2026-12-31 09:30",
+        "nextEventAt": "2026-12-31 21:30",
         "nextFeaturedEvent": {
           "date": "2026-12-31",
           "time": "21:30",
@@ -4537,7 +4537,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-31T01:15:08+00:00",
+      "asOf": "2026-12-31T01:30:03+00:00",
       "stance": "中性震荡",
       "strength": "—",
       "confidence": "低",
@@ -4557,8 +4557,8 @@
       "score": 0,
       "scoredCount": 0,
       "evidence": [],
-      "spot": 3520.01001,
-      "spotAt": "2026-12-31T01:14:56Z",
+      "spot": 3523.639893,
+      "spotAt": "2026-12-31T01:29:56Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "21:30",
@@ -4626,26 +4626,67 @@
       },
       "nextAnyEvent": {
         "date": "2026-12-31",
-        "time": "09:30",
-        "timeLocal": "2026-12-31 09:30",
-        "epoch": 1798680600,
-        "country": "CNY",
-        "event": "12月官方制造业PMI",
-        "tier": "B",
-        "tierLabel": "B · 关注",
+        "time": "21:30",
+        "timeLocal": "2026-12-31 21:30",
+        "epoch": 1798723800,
+        "country": "USD",
+        "event": "初请失业金",
+        "tier": "A",
+        "tierLabel": "A · 重点",
         "importance": 3,
-        "forecast": "",
-        "previous": "49.4",
+        "forecast": "19",
+        "previous": "18.1",
         "actual": "",
-        "unit": "",
-        "type": "景气/需求",
+        "unit": "万人",
+        "type": "就业",
         "cb": "",
         "cbDecision": false,
-        "id": "wscn_1605577",
+        "id": "initial_claims",
         "source": "wscn",
-        "read": "这条数据不是金价的主要驱动；只有明显偏离预期时才值得关注，强于预期通常推升美元与利率、压制金价，弱于预期相反。",
-        "watch": "看实际值相对预期的偏离幅度与美元/实际利率的反应。",
-        "scenarios": [],
+        "read": "初请高于预期→就业转弱→降息预期前移→利多金价；低于预期（更强就业）→利空金价。",
+        "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
+        "scenarios": [
+          {
+            "when": "below",
+            "label": "低于预期",
+            "condition": "实际 < 18万人",
+            "direction": "利空",
+            "bias": "利空",
+            "dir": "利空",
+            "text": "低于 18万人 → 利空。实际弱于预期→该指标走弱对金价偏空。",
+            "level": "3,500",
+            "levels": [
+              3500
+            ]
+          },
+          {
+            "when": "inline",
+            "label": "符合/带内",
+            "condition": "18万人 – 20万人",
+            "direction": "中性",
+            "bias": "中性",
+            "dir": "中性",
+            "text": "带内（18万人–20万人）→ 影响有限，偏中性/震荡。",
+            "level": "3,571 / 3,500",
+            "levels": [
+              3571,
+              3500
+            ]
+          },
+          {
+            "when": "above",
+            "label": "高于预期",
+            "condition": "实际 > 20万人",
+            "direction": "利多",
+            "bias": "利多",
+            "dir": "利多",
+            "text": "高于 20万人 → 利多。实际强于预期→该指标走强对金价偏多。",
+            "level": "3,571",
+            "levels": [
+              3571
+            ]
+          }
+        ],
         "expectedMove": "未校准（样本不足）"
       },
       "nextEvents": [
@@ -4713,7 +4754,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 44092
+          "countdownSeconds": 43197
         },
         {
           "date": "2027-01-05",
@@ -4779,7 +4820,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 481492
+          "countdownSeconds": 480597
         },
         {
           "date": "2027-01-05",
@@ -4845,7 +4886,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 481492
+          "countdownSeconds": 480597
         }
       ],
       "lookbackHours": 120,
@@ -4854,5 +4895,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-31T01:15:12+00:00"
+  "publishedAt": "2026-12-31T01:30:08+00:00"
 }
