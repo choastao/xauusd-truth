@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-31T05:15:08+00:00",
+  "asOf": "2026-12-31T05:45:08+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-30",
-      "fetchedAt": "2026-12-31T05:15:01+00:00",
+      "fetchedAt": "2026-12-31T05:45:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-31T05:15:02+00:00",
+      "asOf": "2026-12-31T05:45:03+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-31T05:15:02+00:00",
-      "fetchedAt": "2026-12-31T05:15:02+00:00",
+      "asOf": "2026-12-31T05:45:03+00:00",
+      "fetchedAt": "2026-12-31T05:45:03+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1111,7 +1111,7 @@
           "start": "2026-12-24 00:00",
           "end": "2027-01-22 00:00"
         },
-        "upcomingCount": 55,
+        "upcomingCount": 56,
         "upcomingFeaturedCount": 18,
         "nextEventAt": "2026-12-31 21:30",
         "nextFeaturedEvent": {
@@ -1125,12 +1125,12 @@
           "unit": "万人"
         },
         "sources": {
-          "wscn": 59,
+          "wscn": 60,
           "ff": 2,
           "wscnOk": true,
           "counts": {
             "wscnTotal": 498,
-            "wscnKept": 59,
+            "wscnKept": 60,
             "ffKept": 2
           }
         },
@@ -1288,7 +1288,7 @@
             "unit": "",
             "source": "wscn",
             "uid": "wscn:US151159:1798641900",
-            "titleRaw": "芝加哥PMI",
+            "titleRaw": "12月芝加哥PMI",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -1320,9 +1320,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "低于 53 → 利多。实际弱于预期→降息预期升温。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               },
               {
@@ -1333,10 +1333,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（53–59）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -1347,9 +1347,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "高于 59 → 利空。实际强于预期→美元与利率偏强。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               }
             ],
@@ -1400,9 +1400,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "更晚降息/维持更高利率 → 本币与收益率走强 → 金价承压。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               },
               {
@@ -1412,10 +1412,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "按原有路径定价，关注声明细节与发布会。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -1425,9 +1425,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "降息预期前移 → 本币与收益率回落 → 金价获得支撑。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               }
             ],
@@ -1501,7 +1501,7 @@
             "unit": "万人",
             "source": "wscn",
             "uid": "wscn:US121055:1798723800",
-            "titleRaw": "首次申请失业救济人数(万人)",
+            "titleRaw": "12月26日当周首次申请失业救济人数(万人)",
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
@@ -1533,9 +1533,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "低于 18万人 → 利空。实际弱于预期→该指标走弱对金价偏空。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               },
               {
@@ -1546,10 +1546,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（18万人–20万人）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -1560,9 +1560,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "高于 20万人 → 利多。实际强于预期→该指标走强对金价偏多。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               }
             ],
@@ -1590,7 +1590,7 @@
             "unit": "万人",
             "source": "wscn",
             "uid": "wscn:US121056:1798723800",
-            "titleRaw": "续请失业救济人数(万人)",
+            "titleRaw": "12月19日当周续请失业救济人数(万人)",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -1622,9 +1622,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "低于 163.5万人 → 利空。实际弱于预期→该指标走弱对金价偏空。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               },
               {
@@ -1635,10 +1635,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（163.5万人–167.5万人）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -1649,9 +1649,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "高于 167.5万人 → 利多。实际强于预期→该指标走强对金价偏多。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               }
             ],
@@ -1672,14 +1672,14 @@
             "type": "景气/需求",
             "cb": "",
             "cbDecision": false,
-            "event": "RatingDog制造业PMI",
+            "event": "12月RatingDog制造业PMI",
             "forecast": "",
             "previous": "51.6",
             "actual": "",
             "unit": "",
             "source": "wscn",
             "uid": "wscn:CN151371:1799027100",
-            "titleRaw": "RatingDog制造业PMI",
+            "titleRaw": "12月RatingDog制造业PMI",
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
@@ -1720,14 +1720,14 @@
             "type": "景气/需求",
             "cb": "",
             "cbDecision": false,
-            "event": "制造业PMI",
+            "event": "12月制造业PMI终值",
             "forecast": "52.1",
             "previous": "52.1",
             "actual": "",
             "unit": "",
             "source": "wscn",
             "uid": "wscn:EA192084:1799053200",
-            "titleRaw": "制造业PMI",
+            "titleRaw": "12月制造业PMI终值",
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
@@ -1775,7 +1775,7 @@
             "unit": "",
             "source": "wscn",
             "uid": "wscn:US151144:1799073900",
-            "titleRaw": "标普全球制造业PMI",
+            "titleRaw": "12月标普全球制造业PMI终值",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -1807,9 +1807,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "低于 51.3 → 利多。实际弱于预期→降息预期升温。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               },
               {
@@ -1820,10 +1820,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（51.3–53.3）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -1834,9 +1834,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "高于 53.3 → 利空。实际强于预期→美元与利率偏强。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               }
             ],
@@ -1896,9 +1896,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "低于 54.2 → 利多。实际弱于预期→降息预期升温。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               },
               {
@@ -1909,10 +1909,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（54.2–56.2）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -1923,9 +1923,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "高于 56.2 → 利空。实际强于预期→美元与利率偏强。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               }
             ],
@@ -1985,9 +1985,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "低于 758.3万人 → 利多。实际弱于预期→降息预期升温。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               },
               {
@@ -1998,10 +1998,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（758.3万人–768.3万人）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -2012,9 +2012,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "高于 768.3万人 → 利空。实际强于预期→美元与利率偏强。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               }
             ],
@@ -2074,9 +2074,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "低于 1.3万人 → 利多。实际弱于预期→降息预期升温。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               },
               {
@@ -2087,10 +2087,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（1.3万人–7.3万人）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -2101,9 +2101,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "高于 7.3万人 → 利空。实际强于预期→美元与利率偏强。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               }
             ],
@@ -2131,7 +2131,7 @@
             "unit": "",
             "source": "wscn",
             "uid": "wscn:US151145:1799246700",
-            "titleRaw": "标普全球服务业PMI",
+            "titleRaw": "12月标普全球服务业PMI终值",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -2163,9 +2163,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "低于 50.7 → 利多。实际弱于预期→降息预期升温。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               },
               {
@@ -2176,10 +2176,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（50.7–52.7）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -2190,9 +2190,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "高于 52.7 → 利空。实际强于预期→美元与利率偏强。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               }
             ],
@@ -2316,7 +2316,7 @@
             "unit": "万人",
             "source": "wscn",
             "uid": "wscn:US121055:1799328600",
-            "titleRaw": "首次申请失业救济人数(万人)",
+            "titleRaw": "1月2日当周首次申请失业救济人数(万人)",
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
@@ -2364,7 +2364,7 @@
             "unit": "万人",
             "source": "wscn",
             "uid": "wscn:US121056:1799328600",
-            "titleRaw": "续请失业救济人数(万人)",
+            "titleRaw": "12月26日当周续请失业救济人数(万人)",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -2444,9 +2444,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "低于 54.2 → 利多。实际弱于预期→降息预期升温。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               },
               {
@@ -2457,10 +2457,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（54.2–56.2）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -2471,12 +2471,60 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "高于 56.2 → 利空。实际强于预期→美元与利率偏强。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               }
             ],
+            "goldBias": "高于预期→利空金价",
+            "expectedMove": "未校准（样本不足）",
+            "confidence": "规则推演/未校准",
+            "confidenceNote": "规则推演/未校准"
+          },
+          {
+            "date": "2027-01-07",
+            "time": "23:00",
+            "timeLocal": "2027-01-07 23:00",
+            "timeServer": "17:00",
+            "dateServer": "2027-01-07",
+            "epoch": 1799334000,
+            "country": "USD",
+            "importance": 2,
+            "type": "需求",
+            "cb": "",
+            "cbDecision": false,
+            "event": "核心资本品订单",
+            "forecast": "",
+            "previous": "-1.5",
+            "actual": "",
+            "unit": "%",
+            "source": "wscn",
+            "uid": "wscn:US141109:1799334000",
+            "titleRaw": "11月扣除飞机非国防资本耐用品订单环比终值",
+            "rawImportance": 2,
+            "revised": "",
+            "forecastSource": "wscn",
+            "actualSource": "",
+            "sourceUrl": "https://wallstreetcn.com/calendar/US141109/overview",
+            "origin": "wscn",
+            "ticker": "US141109",
+            "observationDate": "2026-11-01",
+            "period": "月",
+            "id": "core_capex",
+            "tier": "B",
+            "tierLabel": "B · 关注",
+            "star": 3,
+            "higher": "bearish",
+            "threshold": 0.3,
+            "read": "企业投资的前瞻读数，强于预期→增长偏强→利空金价。",
+            "watch": "飞机订单会扭曲整体耐用品数据。",
+            "scoreEligible": true,
+            "ratingLabel": "B",
+            "forecastRaw": "",
+            "previousRaw": "-1.5",
+            "actualRaw": "",
+            "scenarios": [],
             "goldBias": "高于预期→利空金价",
             "expectedMove": "未校准（样本不足）",
             "confidence": "规则推演/未校准",
@@ -2501,7 +2549,7 @@
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US121050:1799415000",
-            "titleRaw": "失业率",
+            "titleRaw": "12月失业率",
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
@@ -2533,9 +2581,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "低于 4% → 利空。实际弱于预期→该指标走弱对金价偏空。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               },
               {
@@ -2546,10 +2594,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（4%–4.2%）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -2560,9 +2608,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "高于 4.2% → 利多。实际强于预期→该指标走强对金价偏多。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               }
             ],
@@ -2590,7 +2638,7 @@
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US121067:1799415000",
-            "titleRaw": "平均每小时工资同比",
+            "titleRaw": "12月平均每小时工资同比",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -2622,9 +2670,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "低于 3.1% → 利多。实际弱于预期→降息预期升温。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               },
               {
@@ -2635,10 +2683,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（3.1%–3.3%）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -2649,9 +2697,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "高于 3.3% → 利空。实际强于预期→美元与利率偏强。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               }
             ],
@@ -2679,7 +2727,7 @@
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US121068:1799415000",
-            "titleRaw": "平均每小时工资环比",
+            "titleRaw": "12月平均每小时工资环比",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -2711,9 +2759,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "低于 0.2% → 利多。实际弱于预期→降息预期升温。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               },
               {
@@ -2724,10 +2772,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（0.2%–0.4%）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -2738,9 +2786,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "高于 0.4% → 利空。实际强于预期→美元与利率偏强。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               }
             ],
@@ -2800,9 +2848,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "低于 2.3万人 → 利多。实际弱于预期→降息预期升温。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               },
               {
@@ -2813,10 +2861,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（2.3万人–12.3万人）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -2827,9 +2875,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "高于 12.3万人 → 利空。实际强于预期→美元与利率偏强。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               }
             ],
@@ -2857,7 +2905,7 @@
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US111024:1799420400",
-            "titleRaw": "密歇根大学1年通胀预期",
+            "titleRaw": "1月密歇根大学1年通胀预期初值",
             "rawImportance": 1,
             "revised": "",
             "forecastSource": "wscn",
@@ -2905,7 +2953,7 @@
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US111025:1799420400",
-            "titleRaw": "密歇根大学5年通胀预期",
+            "titleRaw": "1月密歇根大学5年通胀预期初值",
             "rawImportance": 1,
             "revised": "",
             "forecastSource": "wscn",
@@ -2953,7 +3001,7 @@
             "unit": "",
             "source": "wscn",
             "uid": "wscn:US151149:1799420400",
-            "titleRaw": "密歇根大学消费者信心指数",
+            "titleRaw": "1月密歇根大学消费者信心指数初值",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -2985,9 +3033,9 @@
                 "bias": "利多",
                 "dir": "利多",
                 "text": "低于 54 → 利多。实际弱于预期→降息预期升温。",
-                "level": "3,631",
+                "level": "3,571",
                 "levels": [
-                  3631
+                  3571
                 ]
               },
               {
@@ -2998,10 +3046,10 @@
                 "bias": "中性",
                 "dir": "中性",
                 "text": "带内（54–56）→ 影响有限，偏中性/震荡。",
-                "level": "3,631 / 3,571",
+                "level": "3,571 / 3,500",
                 "levels": [
-                  3631,
-                  3571
+                  3571,
+                  3500
                 ]
               },
               {
@@ -3012,9 +3060,9 @@
                 "bias": "利空",
                 "dir": "利空",
                 "text": "高于 56 → 利空。实际强于预期→美元与利率偏强。",
-                "level": "3,571",
+                "level": "3,500",
                 "levels": [
-                  3571
+                  3500
                 ]
               }
             ],
@@ -3330,7 +3378,7 @@
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US111044:1799847000",
-            "titleRaw": "CPI环比",
+            "titleRaw": "12月CPI环比",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -3378,7 +3426,7 @@
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US111018:1799847000",
-            "titleRaw": "核心CPI同比",
+            "titleRaw": "12月核心CPI同比",
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
@@ -3426,7 +3474,7 @@
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US111045:1799847000",
-            "titleRaw": "核心CPI环比",
+            "titleRaw": "12月核心CPI环比",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -3570,7 +3618,7 @@
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US111048:1799933400",
-            "titleRaw": "PPI环比",
+            "titleRaw": "12月PPI环比",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -3618,7 +3666,7 @@
             "unit": "万人",
             "source": "wscn",
             "uid": "wscn:US121055:1799933400",
-            "titleRaw": "首次申请失业救济人数(万人)",
+            "titleRaw": "1月9日当周首次申请失业救济人数(万人)",
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
@@ -3666,7 +3714,7 @@
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US111049:1799933400",
-            "titleRaw": "核心PPI环比",
+            "titleRaw": "12月核心PPI环比",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -3714,7 +3762,7 @@
             "unit": "万人",
             "source": "wscn",
             "uid": "wscn:US121056:1799933400",
-            "titleRaw": "续请失业救济人数(万人)",
+            "titleRaw": "1月2日当周续请失业救济人数(万人)",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -3762,7 +3810,7 @@
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US171210:1800019800",
-            "titleRaw": "零售销售(除汽车与汽油)环比",
+            "titleRaw": "12月零售销售(除汽车与汽油)环比",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -3810,7 +3858,7 @@
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US171206:1800019800",
-            "titleRaw": "零售销售环比",
+            "titleRaw": "12月零售销售环比",
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
@@ -3858,7 +3906,7 @@
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:US141097:1800022500",
-            "titleRaw": "工业产出环比",
+            "titleRaw": "12月工业产出环比",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -4379,14 +4427,14 @@
             "type": "其他",
             "cb": "",
             "cbDecision": false,
-            "event": "一年期贷款市场报价利率(LPR)",
+            "event": "1月一年期贷款市场报价利率(LPR)",
             "forecast": "",
             "previous": "3",
             "actual": "",
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:CN191480:1800406800",
-            "titleRaw": "一年期贷款市场报价利率(LPR)",
+            "titleRaw": "1月一年期贷款市场报价利率(LPR)",
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
@@ -4427,14 +4475,14 @@
             "type": "其他",
             "cb": "",
             "cbDecision": false,
-            "event": "五年期贷款市场报价利率(LPR)",
+            "event": "1月五年期贷款市场报价利率(LPR)",
             "forecast": "",
             "previous": "3.5",
             "actual": "",
             "unit": "%",
             "source": "wscn",
             "uid": "wscn:CN191481:1800406800",
-            "titleRaw": "五年期贷款市场报价利率(LPR)",
+            "titleRaw": "1月五年期贷款市场报价利率(LPR)",
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
@@ -4482,7 +4530,7 @@
             "unit": "万户",
             "source": "wscn",
             "uid": "wscn:US161163:1800451800",
-            "titleRaw": "新屋开工(万户)",
+            "titleRaw": "12月新屋开工(万户)",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -4530,7 +4578,7 @@
             "unit": "万户",
             "source": "wscn",
             "uid": "wscn:US161161:1800451800",
-            "titleRaw": "营建许可(万户)",
+            "titleRaw": "12月营建许可初值(万户)",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -4578,7 +4626,7 @@
             "unit": "万人",
             "source": "wscn",
             "uid": "wscn:US121055:1800538200",
-            "titleRaw": "首次申请失业救济人数(万人)",
+            "titleRaw": "1月16日当周首次申请失业救济人数(万人)",
             "rawImportance": 3,
             "revised": "",
             "forecastSource": "wscn",
@@ -4626,7 +4674,7 @@
             "unit": "万人",
             "source": "wscn",
             "uid": "wscn:US121056:1800538200",
-            "titleRaw": "续请失业救济人数(万人)",
+            "titleRaw": "1月9日当周续请失业救济人数(万人)",
             "rawImportance": 2,
             "revised": "",
             "forecastSource": "wscn",
@@ -4660,28 +4708,28 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-31T05:15:02+00:00",
+      "asOf": "2026-12-31T05:45:03+00:00",
       "stance": "中性震荡",
       "strength": "—",
       "confidence": "低",
       "headline": "中性震荡 · 置信度低",
       "why": "最近 5 个交易日已自动核对 0 条可计分数据。数据整体符合预期，方向信号不强。",
-      "how": "依据不足，先观望、不追方向。下一场重点：12/31 21:30 初请失业金（预期 19万人）。实际 < 18万人→利空；18万人 – 20万人→中性；实际 > 20万人→利多。关注位：上方 3,631 / 下方 3,571。当前数据不足，不把规则得分当作概率。",
+      "how": "依据不足，先观望、不追方向。下一场重点：12/31 21:30 初请失业金（预期 19万人）。实际 < 18万人→利空；18万人 – 20万人→中性；实际 > 20万人→利多。关注位：上方 3,571 / 下方 3,500。当前数据不足，不把规则得分当作概率。",
       "action": "依据不足，先观望、不追方向。",
       "levels": {
-        "above": 3631,
-        "below": 3571,
+        "above": 3571,
+        "below": 3500,
         "range": [
-          3571,
-          3631
+          3500,
+          3571
         ]
       },
-      "invalidate": "若有效站上 3,631 或跌破 3,571，则当前震荡判断作废。",
+      "invalidate": "若有效站上 3,571 或跌破 3,500，则当前震荡判断作废。",
       "score": 0,
       "scoredCount": 0,
       "evidence": [],
-      "spot": 3571.649902,
-      "spotAt": "2026-12-31T05:14:57Z",
+      "spot": 3565.050049,
+      "spotAt": "2026-12-31T05:44:57Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "21:30",
@@ -4712,9 +4760,9 @@
             "bias": "利空",
             "dir": "利空",
             "text": "低于 18万人 → 利空。实际弱于预期→该指标走弱对金价偏空。",
-            "level": "3,571",
+            "level": "3,500",
             "levels": [
-              3571
+              3500
             ]
           },
           {
@@ -4725,10 +4773,10 @@
             "bias": "中性",
             "dir": "中性",
             "text": "带内（18万人–20万人）→ 影响有限，偏中性/震荡。",
-            "level": "3,631 / 3,571",
+            "level": "3,571 / 3,500",
             "levels": [
-              3631,
-              3571
+              3571,
+              3500
             ]
           },
           {
@@ -4739,9 +4787,9 @@
             "bias": "利多",
             "dir": "利多",
             "text": "高于 20万人 → 利多。实际强于预期→该指标走强对金价偏多。",
-            "level": "3,631",
+            "level": "3,571",
             "levels": [
-              3631
+              3571
             ]
           }
         ],
@@ -4777,9 +4825,9 @@
             "bias": "利空",
             "dir": "利空",
             "text": "低于 18万人 → 利空。实际弱于预期→该指标走弱对金价偏空。",
-            "level": "3,571",
+            "level": "3,500",
             "levels": [
-              3571
+              3500
             ]
           },
           {
@@ -4790,10 +4838,10 @@
             "bias": "中性",
             "dir": "中性",
             "text": "带内（18万人–20万人）→ 影响有限，偏中性/震荡。",
-            "level": "3,631 / 3,571",
+            "level": "3,571 / 3,500",
             "levels": [
-              3631,
-              3571
+              3571,
+              3500
             ]
           },
           {
@@ -4804,9 +4852,9 @@
             "bias": "利多",
             "dir": "利多",
             "text": "高于 20万人 → 利多。实际强于预期→该指标走强对金价偏多。",
-            "level": "3,631",
+            "level": "3,571",
             "levels": [
-              3631
+              3571
             ]
           }
         ],
@@ -4843,9 +4891,9 @@
               "bias": "利空",
               "dir": "利空",
               "text": "低于 18万人 → 利空。实际弱于预期→该指标走弱对金价偏空。",
-              "level": "3,571",
+              "level": "3,500",
               "levels": [
-                3571
+                3500
               ]
             },
             {
@@ -4856,10 +4904,10 @@
               "bias": "中性",
               "dir": "中性",
               "text": "带内（18万人–20万人）→ 影响有限，偏中性/震荡。",
-              "level": "3,631 / 3,571",
+              "level": "3,571 / 3,500",
               "levels": [
-                3631,
-                3571
+                3571,
+                3500
               ]
             },
             {
@@ -4870,14 +4918,14 @@
               "bias": "利多",
               "dir": "利多",
               "text": "高于 20万人 → 利多。实际强于预期→该指标走强对金价偏多。",
-              "level": "3,631",
+              "level": "3,571",
               "levels": [
-                3631
+                3571
               ]
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 29698
+          "countdownSeconds": 27897
         },
         {
           "date": "2027-01-05",
@@ -4909,9 +4957,9 @@
               "bias": "利多",
               "dir": "利多",
               "text": "低于 54.2 → 利多。实际弱于预期→降息预期升温。",
-              "level": "3,631",
+              "level": "3,571",
               "levels": [
-                3631
+                3571
               ]
             },
             {
@@ -4922,10 +4970,10 @@
               "bias": "中性",
               "dir": "中性",
               "text": "带内（54.2–56.2）→ 影响有限，偏中性/震荡。",
-              "level": "3,631 / 3,571",
+              "level": "3,571 / 3,500",
               "levels": [
-                3631,
-                3571
+                3571,
+                3500
               ]
             },
             {
@@ -4936,14 +4984,14 @@
               "bias": "利空",
               "dir": "利空",
               "text": "高于 56.2 → 利空。实际强于预期→美元与利率偏强。",
-              "level": "3,571",
+              "level": "3,500",
               "levels": [
-                3571
+                3500
               ]
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 467098
+          "countdownSeconds": 465297
         },
         {
           "date": "2027-01-05",
@@ -4975,9 +5023,9 @@
               "bias": "利多",
               "dir": "利多",
               "text": "低于 758.3万人 → 利多。实际弱于预期→降息预期升温。",
-              "level": "3,631",
+              "level": "3,571",
               "levels": [
-                3631
+                3571
               ]
             },
             {
@@ -4988,10 +5036,10 @@
               "bias": "中性",
               "dir": "中性",
               "text": "带内（758.3万人–768.3万人）→ 影响有限，偏中性/震荡。",
-              "level": "3,631 / 3,571",
+              "level": "3,571 / 3,500",
               "levels": [
-                3631,
-                3571
+                3571,
+                3500
               ]
             },
             {
@@ -5002,14 +5050,14 @@
               "bias": "利空",
               "dir": "利空",
               "text": "高于 768.3万人 → 利空。实际强于预期→美元与利率偏强。",
-              "level": "3,571",
+              "level": "3,500",
               "levels": [
-                3571
+                3500
               ]
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 467098
+          "countdownSeconds": 465297
         }
       ],
       "lookbackHours": 120,
@@ -5018,5 +5066,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-31T05:15:08+00:00"
+  "publishedAt": "2026-12-31T05:45:08+00:00"
 }
