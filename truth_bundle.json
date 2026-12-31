@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2026-12-31T07:15:10+00:00",
+  "asOf": "2026-12-31T07:45:19+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-30",
-      "fetchedAt": "2026-12-31T07:15:01+00:00",
+      "fetchedAt": "2026-12-31T07:45:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -25,8 +25,8 @@
     },
     "positioning": {
       "status": "ok",
-      "asOf": "2026-12-29",
-      "fetchedAt": "2026-12-31T01:15:02+00:00",
+      "asOf": "2026-12-30",
+      "fetchedAt": "2026-12-31T07:45:02+00:00",
       "source": "CFTC COT (weekly) + SPDR GLD (daily)",
       "frequency": "weekly+daily",
       "note": "COT 周度、GLD 日度，均有滞后；无公开实时全市场多空仓位。失败保留上次值并标 stale。",
@@ -951,23 +951,33 @@
         },
         "gld": {
           "status": "ok",
-          "asOf": "2026-12-29",
+          "asOf": "2026-12-30",
           "frequency": "daily",
           "source": "World Gold Trust Services, SPDR Gold Shares historical data",
           "sourceUrl": "https://gateway.pipeworx.io/v1/tools/gld_holdings",
           "lagNote": "GLD 持仓为赞助商每交易日披露（通常在下一交易日早晨更新），日频、非实时；仅作配置资金背景。",
           "data": {
             "latest": {
-              "date": "2026-12-29",
-              "tonnes": 1035.5,
-              "ounces": 33292411,
-              "nav_per_share": 327.293,
-              "closing_price": 324.24,
-              "premium_discount": -0.0465,
-              "share_volume": 7351437,
-              "total_nav_usd": 118938268716
+              "date": "2026-12-30",
+              "tonnes": 1034.36,
+              "ounces": 33255777,
+              "nav_per_share": 325.4068,
+              "closing_price": 322.23,
+              "premium_discount": -0.0471,
+              "share_volume": 6293101,
+              "total_nav_usd": 118122651045
             },
             "rows": [
+              {
+                "date": "2026-12-30",
+                "tonnes": 1034.36,
+                "ounces": 33255777,
+                "nav_per_share": 325.4068,
+                "closing_price": 322.23,
+                "premium_discount": -0.0471,
+                "share_volume": 6293101,
+                "total_nav_usd": 118122651045
+              },
               {
                 "date": "2026-12-29",
                 "tonnes": 1035.5,
@@ -1057,21 +1067,11 @@
                 "premium_discount": 0.1102,
                 "share_volume": 8245622,
                 "total_nav_usd": 120130524627
-              },
-              {
-                "date": "2026-12-15",
-                "tonnes": 1028.74,
-                "ounces": 33074867,
-                "nav_per_share": 338.5219,
-                "closing_price": 339.13,
-                "premium_discount": -0.0866,
-                "share_volume": 6640001,
-                "total_nav_usd": 122172560406
               }
             ],
-            "tonnesChangeOverWindow": 6.76,
-            "windowNote": "Tonnes at 2026-12-29 minus tonnes at 2026-12-15; negative means net redemptions.",
-            "latestDatePublished": "2026-12-29",
+            "tonnesChangeOverWindow": 5.62,
+            "windowNote": "Tonnes at 2026-12-30 minus tonnes at 2026-12-16; negative means net redemptions.",
+            "latestDatePublished": "2026-12-30",
             "firstDatePublished": "2004-11-18"
           }
         },
@@ -1080,15 +1080,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2026-12-31T07:15:03+00:00",
+      "asOf": "2026-12-31T07:45:12+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
       "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2026-12-31T07:15:03+00:00",
-      "fetchedAt": "2026-12-31T07:15:03+00:00",
+      "asOf": "2026-12-31T07:45:12+00:00",
+      "fetchedAt": "2026-12-31T07:45:12+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -4708,7 +4708,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2026-12-31T07:15:03+00:00",
+      "asOf": "2026-12-31T07:45:12+00:00",
       "stance": "中性震荡",
       "strength": "—",
       "confidence": "低",
@@ -4728,8 +4728,8 @@
       "score": 0,
       "scoredCount": 0,
       "evidence": [],
-      "spot": 3567.669922,
-      "spotAt": "2026-12-31T07:14:57Z",
+      "spot": 3560.860107,
+      "spotAt": "2026-12-31T07:44:57Z",
       "nextEvent": {
         "date": "2026-12-31",
         "time": "21:30",
@@ -4925,7 +4925,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 22497
+          "countdownSeconds": 20688
         },
         {
           "date": "2027-01-05",
@@ -4991,7 +4991,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 459897
+          "countdownSeconds": 458088
         },
         {
           "date": "2027-01-05",
@@ -5057,7 +5057,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 459897
+          "countdownSeconds": 458088
         }
       ],
       "lookbackHours": 120,
@@ -5066,5 +5066,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2026-12-31T07:15:10+00:00"
+  "publishedAt": "2026-12-31T07:45:20+00:00"
 }
