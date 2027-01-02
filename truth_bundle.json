@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2027-01-02T13:45:29+00:00",
+  "asOf": "2027-01-02T14:00:37+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-31",
-      "fetchedAt": "2027-01-02T13:45:01+00:00",
+      "fetchedAt": "2027-01-02T14:00:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -25,7 +25,7 @@
         ],
         "errors": [
           "US10Y: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily: HTTP Error 404: Not Found; https://api.allorigins.win/raw?url=https%3A%2F%2Fhome.treasury.gov%2Fresource-ce: HTTP Error 520: <none>; https://api.codetabs.com/v1/proxy?quest=https%3A%2F%2Fhome.treasury.gov%2Fresour: HTTP Error 521: <none>",
-          "REAL10Y: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily: HTTP Error 404: Not Found; https://api.allorigins.win/raw?url=https%3A%2F%2Fhome.treasury.gov%2Fresource-ce: no dated treasury row; https://api.codetabs.com/v1/proxy?quest=https%3A%2F%2Fhome.treasury.gov%2Fresour: HTTP Error 521: <none>"
+          "REAL10Y: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily: HTTP Error 404: Not Found; https://api.allorigins.win/raw?url=https%3A%2F%2Fhome.treasury.gov%2Fresource-ce: HTTP Error 520: <none>; https://api.codetabs.com/v1/proxy?quest=https%3A%2F%2Fhome.treasury.gov%2Fresour: HTTP Error 521: <none>"
         ]
       }
     },
@@ -1086,15 +1086,35 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2027-01-02T13:45:26+00:00",
+      "asOf": "2027-01-02T16:00:34",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
-      "items": []
+      "items": [
+        {
+          "timestamp": "2027-01-02T16:00:34",
+          "key": "evt:2027-01-02:16:00:政策:POST",
+          "severity": "INFO",
+          "category": "EVENT_POST",
+          "message": "President Trump Speaks（政策）刚发布 1 分钟。若价格正在单边急变，先人工确认，不要追单/补仓；事件级暂停需要单独回测验证。",
+          "level": null,
+          "surge": null,
+          "spread": null,
+          "eventWindow": {
+            "date": "2027-01-02",
+            "time": "16:00",
+            "event": "President Trump Speaks",
+            "type": "政策",
+            "importance": 2,
+            "minutesToEvent": -0.6,
+            "phase": "post"
+          }
+        }
+      ]
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2027-01-02T13:45:26+00:00",
-      "fetchedAt": "2027-01-02T13:45:26+00:00",
+      "asOf": "2027-01-02T14:00:34+00:00",
+      "fetchedAt": "2027-01-02T14:00:34+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -1117,7 +1137,7 @@
           "start": "2026-12-26 00:00",
           "end": "2027-01-24 00:00"
         },
-        "upcomingCount": 60,
+        "upcomingCount": 59,
         "upcomingFeaturedCount": 19,
         "nextEventAt": "2027-01-04 09:45",
         "nextFeaturedEvent": {
@@ -1131,12 +1151,12 @@
           "unit": ""
         },
         "sources": {
-          "wscn": 65,
+          "wscn": 64,
           "ff": 2,
           "wscnOk": true,
           "counts": {
-            "wscnTotal": 539,
-            "wscnKept": 65,
+            "wscnTotal": 537,
+            "wscnKept": 64,
             "ffKept": 2
           }
         },
@@ -2168,27 +2188,27 @@
             "epoch": 1799294520,
             "country": "CNY",
             "importance": 3,
-            "type": "通胀",
+            "type": "其他",
             "cb": "",
             "cbDecision": false,
-            "event": "12月CPI同比",
+            "event": "12月外汇储备(亿美元)",
             "forecast": "",
-            "previous": "0.6",
+            "previous": "33841.3",
             "actual": "",
-            "unit": "%",
+            "unit": "亿美元",
             "source": "wscn",
-            "uid": "wscn:CN111275:1799294520",
-            "titleRaw": "12月CPI同比",
-            "rawImportance": 3,
+            "uid": "wscn:CN191467:1799294520",
+            "titleRaw": "12月外汇储备(亿美元)",
+            "rawImportance": 4,
             "revised": "",
             "forecastSource": "wscn",
             "actualSource": "",
-            "sourceUrl": "https://wallstreetcn.com/calendar/CN111275/overview",
+            "sourceUrl": "https://wallstreetcn.com/calendar/CN191467/overview",
             "origin": "wscn",
-            "ticker": "CN111275",
+            "ticker": "CN191467",
             "observationDate": "2026-12-01",
             "period": "月",
-            "id": "wscn_1614045",
+            "id": "wscn_1614043",
             "tier": "B",
             "tierLabel": "B · 关注",
             "star": 3,
@@ -2199,55 +2219,7 @@
             "scoreEligible": false,
             "ratingLabel": "B",
             "forecastRaw": "",
-            "previousRaw": "0.6",
-            "actualRaw": "",
-            "scenarios": [],
-            "goldBias": "方向有歧义/待确认",
-            "expectedMove": "未校准（样本不足）",
-            "confidence": "规则推演/未校准",
-            "confidenceNote": "规则推演/未校准"
-          },
-          {
-            "date": "2027-01-07",
-            "time": "12:02",
-            "timeLocal": "2027-01-07 12:02",
-            "timeServer": "06:02",
-            "dateServer": "2027-01-07",
-            "epoch": 1799294520,
-            "country": "CNY",
-            "importance": 3,
-            "type": "通胀",
-            "cb": "",
-            "cbDecision": false,
-            "event": "12月PPI同比",
-            "forecast": "",
-            "previous": "5.3",
-            "actual": "",
-            "unit": "%",
-            "source": "wscn",
-            "uid": "wscn:CN111291:1799294520",
-            "titleRaw": "12月PPI同比",
-            "rawImportance": 3,
-            "revised": "",
-            "forecastSource": "wscn",
-            "actualSource": "",
-            "sourceUrl": "https://wallstreetcn.com/calendar/CN111291/overview",
-            "origin": "wscn",
-            "ticker": "CN111291",
-            "observationDate": "2026-12-01",
-            "period": "月",
-            "id": "wscn_1614044",
-            "tier": "B",
-            "tierLabel": "B · 关注",
-            "star": 3,
-            "higher": "neutral",
-            "threshold": null,
-            "read": "这条数据不是金价的主要驱动；只有明显偏离预期时才值得关注，强于预期通常推升美元与利率、压制金价，弱于预期相反。",
-            "watch": "看实际值相对预期的偏离幅度与美元/实际利率的反应。",
-            "scoreEligible": false,
-            "ratingLabel": "B",
-            "forecastRaw": "",
-            "previousRaw": "5.3",
+            "previousRaw": "33841.3",
             "actualRaw": "",
             "scenarios": [],
             "goldBias": "方向有歧义/待确认",
@@ -3049,7 +3021,7 @@
             "source": "wscn",
             "uid": "wscn:CN111275:1799458200",
             "titleRaw": "12月CPI同比",
-            "rawImportance": 3,
+            "rawImportance": 4,
             "revised": "",
             "forecastSource": "wscn",
             "actualSource": "",
@@ -3097,7 +3069,7 @@
             "source": "wscn",
             "uid": "wscn:CN111291:1799458200",
             "titleRaw": "12月PPI同比",
-            "rawImportance": 3,
+            "rawImportance": 4,
             "revised": "",
             "forecastSource": "wscn",
             "actualSource": "",
@@ -3126,12 +3098,12 @@
             "confidenceNote": "规则推演/未校准"
           },
           {
-            "date": "2027-01-09",
+            "date": "2027-01-11",
             "time": "12:02",
-            "timeLocal": "2027-01-09 12:02",
+            "timeLocal": "2027-01-11 12:02",
             "timeServer": "06:02",
-            "dateServer": "2027-01-09",
-            "epoch": 1799467320,
+            "dateServer": "2027-01-11",
+            "epoch": 1799640120,
             "country": "CNY",
             "importance": 3,
             "type": "其他",
@@ -3143,7 +3115,7 @@
             "actual": "",
             "unit": "%",
             "source": "wscn",
-            "uid": "wscn:CN191442:1799467320",
+            "uid": "wscn:CN191442:1799640120",
             "titleRaw": "12月M2货币供应同比",
             "rawImportance": 3,
             "revised": "",
@@ -3174,12 +3146,12 @@
             "confidenceNote": "规则推演/未校准"
           },
           {
-            "date": "2027-01-09",
+            "date": "2027-01-11",
             "time": "12:02",
-            "timeLocal": "2027-01-09 12:02",
+            "timeLocal": "2027-01-11 12:02",
             "timeServer": "06:02",
-            "dateServer": "2027-01-09",
-            "epoch": 1799467320,
+            "dateServer": "2027-01-11",
+            "epoch": 1799640120,
             "country": "CNY",
             "importance": 3,
             "type": "其他",
@@ -3191,7 +3163,7 @@
             "actual": "",
             "unit": "亿人民币",
             "source": "wscn",
-            "uid": "wscn:CN131335:1799467320",
+            "uid": "wscn:CN131335:1799640120",
             "titleRaw": "1至12月新增人民币贷款(亿人民币)",
             "rawImportance": 3,
             "revised": "",
@@ -3222,12 +3194,12 @@
             "confidenceNote": "规则推演/未校准"
           },
           {
-            "date": "2027-01-09",
+            "date": "2027-01-11",
             "time": "12:02",
-            "timeLocal": "2027-01-09 12:02",
+            "timeLocal": "2027-01-11 12:02",
             "timeServer": "06:02",
-            "dateServer": "2027-01-09",
-            "epoch": 1799467320,
+            "dateServer": "2027-01-11",
+            "epoch": 1799640120,
             "country": "CNY",
             "importance": 3,
             "type": "其他",
@@ -3239,7 +3211,7 @@
             "actual": "",
             "unit": "亿人民币",
             "source": "wscn",
-            "uid": "wscn:CN131334:1799467320",
+            "uid": "wscn:CN131334:1799640120",
             "titleRaw": "1至12月社会融资规模增量(亿人民币)",
             "rawImportance": 3,
             "revised": "",
@@ -4954,7 +4926,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2027-01-02T13:45:26+00:00",
+      "asOf": "2027-01-02T14:00:34+00:00",
       "stance": "偏空",
       "strength": "弱",
       "confidence": "低",
@@ -5004,7 +4976,7 @@
         }
       ],
       "spot": 3577.629883,
-      "spotAt": "2027-01-02T13:45:01Z",
+      "spotAt": "2027-01-02T14:00:31Z",
       "nextEvent": {
         "date": "2027-01-05",
         "time": "23:00",
@@ -5159,7 +5131,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 263674
+          "countdownSeconds": 262766
         },
         {
           "date": "2027-01-05",
@@ -5225,7 +5197,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 263674
+          "countdownSeconds": 262766
         },
         {
           "date": "2027-01-07",
@@ -5250,7 +5222,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 431074
+          "countdownSeconds": 430166
         }
       ],
       "lookbackHours": 120,
@@ -5259,5 +5231,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2027-01-02T13:45:29+00:00"
+  "publishedAt": "2027-01-02T14:00:37+00:00"
 }
