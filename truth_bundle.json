@@ -1,13 +1,13 @@
 {
   "schemaVersion": 1,
-  "asOf": "2027-01-02T14:00:37+00:00",
+  "asOf": "2027-01-02T14:15:50+00:00",
   "source": "dsh-local/truth_bundle.py",
   "status": "ok",
   "items": {
     "macro": {
       "status": "ok",
       "asOf": "2026-12-31",
-      "fetchedAt": "2027-01-02T14:00:01+00:00",
+      "fetchedAt": "2027-01-02T14:15:01+00:00",
       "source": "Frankfurter/ECB 日频参考汇率(ICE公式估算) + 美国财政部日频 CSV",
       "frequency": "daily",
       "note": "DXY 为 ECB 参考汇率按 ICE 公式估算、非 ICE 官方盘中指数；10Y/实际利率为财政部日频数据。失败时保留上次成功值并标 stale。",
@@ -24,8 +24,8 @@
           "real10y"
         ],
         "errors": [
-          "US10Y: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily: HTTP Error 404: Not Found; https://api.allorigins.win/raw?url=https%3A%2F%2Fhome.treasury.gov%2Fresource-ce: HTTP Error 520: <none>; https://api.codetabs.com/v1/proxy?quest=https%3A%2F%2Fhome.treasury.gov%2Fresour: HTTP Error 521: <none>",
-          "REAL10Y: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily: HTTP Error 404: Not Found; https://api.allorigins.win/raw?url=https%3A%2F%2Fhome.treasury.gov%2Fresource-ce: HTTP Error 520: <none>; https://api.codetabs.com/v1/proxy?quest=https%3A%2F%2Fhome.treasury.gov%2Fresour: HTTP Error 521: <none>"
+          "US10Y: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily: HTTP Error 404: Not Found; https://api.allorigins.win/raw?url=https%3A%2F%2Fhome.treasury.gov%2Fresource-ce: HTTP Error 522: <none>; https://api.codetabs.com/v1/proxy?quest=https%3A%2F%2Fhome.treasury.gov%2Fresour: HTTP Error 521: <none>",
+          "REAL10Y: https://home.treasury.gov/resource-center/data-chart-center/interest-rates/daily: HTTP Error 404: Not Found; https://api.allorigins.win/raw?url=https%3A%2F%2Fhome.treasury.gov%2Fresource-ce: The read operation timed out; https://api.codetabs.com/v1/proxy?quest=https%3A%2F%2Fhome.treasury.gov%2Fresour: HTTP Error 521: <none>"
         ]
       }
     },
@@ -1086,35 +1086,15 @@
     },
     "alerts": {
       "status": "ok",
-      "asOf": "2027-01-02T16:00:34",
+      "asOf": "2027-01-02T14:15:47+00:00",
       "source": "dsh-local/oneway_alert.py",
       "frequency": "realtime",
-      "items": [
-        {
-          "timestamp": "2027-01-02T16:00:34",
-          "key": "evt:2027-01-02:16:00:政策:POST",
-          "severity": "INFO",
-          "category": "EVENT_POST",
-          "message": "President Trump Speaks（政策）刚发布 1 分钟。若价格正在单边急变，先人工确认，不要追单/补仓；事件级暂停需要单独回测验证。",
-          "level": null,
-          "surge": null,
-          "spread": null,
-          "eventWindow": {
-            "date": "2027-01-02",
-            "time": "16:00",
-            "event": "President Trump Speaks",
-            "type": "政策",
-            "importance": 2,
-            "minutesToEvent": -0.6,
-            "phase": "post"
-          }
-        }
-      ]
+      "items": []
     },
     "calendar": {
       "status": "ok",
-      "asOf": "2027-01-02T14:00:34+00:00",
-      "fetchedAt": "2027-01-02T14:00:34+00:00",
+      "asOf": "2027-01-02T14:15:47+00:00",
+      "fetchedAt": "2027-01-02T14:15:47+00:00",
       "source": "华尔街见闻宏观日历(WSCN) + ForexFactory(央行/非美补充)",
       "frequency": "event-calendar",
       "note": "未来约 21 天 + 最近 7 天复盘；事件时间在北京时间；actual/forecast/previous 自动抓取，不需要手动输入；解读/评级/情景由 DSH 规则生成，仅作条件推演，不自动计分、不自动开平仓。",
@@ -2193,7 +2173,7 @@
             "cbDecision": false,
             "event": "12月外汇储备(亿美元)",
             "forecast": "",
-            "previous": "33841.3",
+            "previous": "",
             "actual": "",
             "unit": "亿美元",
             "source": "wscn",
@@ -2219,7 +2199,7 @@
             "scoreEligible": false,
             "ratingLabel": "B",
             "forecastRaw": "",
-            "previousRaw": "33841.3",
+            "previousRaw": "",
             "actualRaw": "",
             "scenarios": [],
             "goldBias": "方向有歧义/待确认",
@@ -2473,8 +2453,8 @@
             "cb": "",
             "cbDecision": false,
             "event": "失业率",
-            "forecast": "4.1",
-            "previous": "4",
+            "forecast": "4.5",
+            "previous": "",
             "actual": "",
             "unit": "%",
             "source": "wscn",
@@ -2482,7 +2462,7 @@
             "titleRaw": "12月失业率",
             "rawImportance": 3,
             "revised": "",
-            "forecastSource": "wscn",
+            "forecastSource": "static-fallback",
             "actualSource": "",
             "sourceUrl": "https://wallstreetcn.com/calendar/US121050/overview",
             "origin": "wscn",
@@ -2499,18 +2479,18 @@
             "watch": "与参与率、薪资同看，参与率下降带来的失业率上升含金量不同。",
             "scoreEligible": true,
             "ratingLabel": "A",
-            "forecastRaw": "4.1",
-            "previousRaw": "4",
+            "forecastRaw": "",
+            "previousRaw": "",
             "actualRaw": "",
             "scenarios": [
               {
                 "when": "below",
                 "label": "低于预期",
-                "condition": "实际 < 4%",
+                "condition": "实际 < 4.4%",
                 "direction": "利空",
                 "bias": "利空",
                 "dir": "利空",
-                "text": "低于 4% → 利空。实际弱于预期→该指标走弱对金价偏空。",
+                "text": "低于 4.4% → 利空。实际弱于预期→该指标走弱对金价偏空。",
                 "level": "3,571",
                 "levels": [
                   3571
@@ -2519,11 +2499,11 @@
               {
                 "when": "inline",
                 "label": "符合/带内",
-                "condition": "4% – 4.2%",
+                "condition": "4.4% – 4.6%",
                 "direction": "中性",
                 "bias": "中性",
                 "dir": "中性",
-                "text": "带内（4%–4.2%）→ 影响有限，偏中性/震荡。",
+                "text": "带内（4.4%–4.6%）→ 影响有限，偏中性/震荡。",
                 "level": "3,631 / 3,571",
                 "levels": [
                   3631,
@@ -2533,11 +2513,11 @@
               {
                 "when": "above",
                 "label": "高于预期",
-                "condition": "实际 > 4.2%",
+                "condition": "实际 > 4.6%",
                 "direction": "利多",
                 "bias": "利多",
                 "dir": "利多",
-                "text": "高于 4.2% → 利多。实际强于预期→该指标走强对金价偏多。",
+                "text": "高于 4.6% → 利多。实际强于预期→该指标走强对金价偏多。",
                 "level": "3,631",
                 "levels": [
                   3631
@@ -2740,8 +2720,8 @@
             "cb": "",
             "cbDecision": false,
             "event": "非农就业人数",
-            "forecast": "7.3",
-            "previous": "-0.6",
+            "forecast": "6.0",
+            "previous": "",
             "actual": "",
             "unit": "万人",
             "source": "wscn",
@@ -2749,7 +2729,7 @@
             "titleRaw": "12月非农就业人口变动(万人)",
             "rawImportance": 4,
             "revised": "",
-            "forecastSource": "wscn",
+            "forecastSource": "static-fallback",
             "actualSource": "",
             "sourceUrl": "https://wallstreetcn.com/calendar/US121058/overview",
             "origin": "wscn",
@@ -2766,18 +2746,18 @@
             "watch": "先看前两个月修正，再看失业率和平均时薪。",
             "scoreEligible": true,
             "ratingLabel": "S",
-            "forecastRaw": "7.3",
-            "previousRaw": "-0.6",
+            "forecastRaw": "",
+            "previousRaw": "",
             "actualRaw": "",
             "scenarios": [
               {
                 "when": "below",
                 "label": "低于预期",
-                "condition": "实际 < 2.3万人",
+                "condition": "实际 < 1万人",
                 "direction": "利多",
                 "bias": "利多",
                 "dir": "利多",
-                "text": "低于 2.3万人 → 利多。实际弱于预期→降息预期升温。",
+                "text": "低于 1万人 → 利多。实际弱于预期→降息预期升温。",
                 "level": "3,631",
                 "levels": [
                   3631
@@ -2786,11 +2766,11 @@
               {
                 "when": "inline",
                 "label": "符合/带内",
-                "condition": "2.3万人 – 12.3万人",
+                "condition": "1万人 – 11万人",
                 "direction": "中性",
                 "bias": "中性",
                 "dir": "中性",
-                "text": "带内（2.3万人–12.3万人）→ 影响有限，偏中性/震荡。",
+                "text": "带内（1万人–11万人）→ 影响有限，偏中性/震荡。",
                 "level": "3,631 / 3,571",
                 "levels": [
                   3631,
@@ -2800,11 +2780,11 @@
               {
                 "when": "above",
                 "label": "高于预期",
-                "condition": "实际 > 12.3万人",
+                "condition": "实际 > 11万人",
                 "direction": "利空",
                 "bias": "利空",
                 "dir": "利空",
-                "text": "高于 12.3万人 → 利空。实际强于预期→美元与利率偏强。",
+                "text": "高于 11万人 → 利空。实际强于预期→美元与利率偏强。",
                 "level": "3,571",
                 "levels": [
                   3571
@@ -3015,7 +2995,7 @@
             "cbDecision": false,
             "event": "12月CPI同比",
             "forecast": "",
-            "previous": "0.6",
+            "previous": "",
             "actual": "",
             "unit": "%",
             "source": "wscn",
@@ -3041,7 +3021,7 @@
             "scoreEligible": false,
             "ratingLabel": "B",
             "forecastRaw": "",
-            "previousRaw": "0.6",
+            "previousRaw": "",
             "actualRaw": "",
             "scenarios": [],
             "goldBias": "方向有歧义/待确认",
@@ -3063,7 +3043,7 @@
             "cbDecision": false,
             "event": "12月PPI同比",
             "forecast": "",
-            "previous": "5.3",
+            "previous": "",
             "actual": "",
             "unit": "%",
             "source": "wscn",
@@ -3089,7 +3069,7 @@
             "scoreEligible": false,
             "ratingLabel": "B",
             "forecastRaw": "",
-            "previousRaw": "5.3",
+            "previousRaw": "",
             "actualRaw": "",
             "scenarios": [],
             "goldBias": "方向有歧义/待确认",
@@ -4926,7 +4906,7 @@
     },
     "brief": {
       "status": "ok",
-      "asOf": "2027-01-02T14:00:34+00:00",
+      "asOf": "2027-01-02T14:15:47+00:00",
       "stance": "偏空",
       "strength": "弱",
       "confidence": "低",
@@ -4976,7 +4956,7 @@
         }
       ],
       "spot": 3577.629883,
-      "spotAt": "2027-01-02T14:00:31Z",
+      "spotAt": "2027-01-02T14:15:31Z",
       "nextEvent": {
         "date": "2027-01-05",
         "time": "23:00",
@@ -5131,7 +5111,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 262766
+          "countdownSeconds": 261853
         },
         {
           "date": "2027-01-05",
@@ -5197,7 +5177,7 @@
             }
           ],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 262766
+          "countdownSeconds": 261853
         },
         {
           "date": "2027-01-07",
@@ -5222,7 +5202,7 @@
           "watch": "单周噪音大，看四周均值与续请；同时留意房屋开工等组合读数。",
           "scenarios": [],
           "expectedMove": "未校准（样本不足）",
-          "countdownSeconds": 430166
+          "countdownSeconds": 429253
         }
       ],
       "lookbackHours": 120,
@@ -5231,5 +5211,5 @@
       "spotFresh": true
     }
   },
-  "publishedAt": "2027-01-02T14:00:37+00:00"
+  "publishedAt": "2027-01-02T14:15:50+00:00"
 }
